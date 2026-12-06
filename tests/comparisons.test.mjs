@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {sortRows} from '../lib/table-sort.ts';
+import {peersFor,stats,cohortGroups} from '../lib/analytics.ts';
+const horse=(id,more={})=>({id,sale:'NCHA',event_id:'ncha-2026',sale_year:2026,discipline:'Cutting',name:'Horse '+id,year:2025,sex:'mare',amount_usd:20000,rna:false,withdrawn:false,...more});
+test('numeric column sorting toggles directions and keeps missing values last',()=>{const rows=[{n:null},{n:100},{n:20},{n:undefined}];const cols={n:r=>r.n};assert.deepEqual(sortRows(rows,'n:asc',cols).map(r=>r.n),[20,100,null,undefined]);assert.deepEqual(sortRows(rows,'n:desc',cols).map(r=>r.n),[100,20,null,undefined]);assert.equal(rows[0].n,null)});
+test('text sorting is natural and stable for tied values',()=>{const rows=[{name:'Hip 10',id:1},{name:'Hip 2',id:2},{name:'Hip 2',id:3}];assert.deepEqual(sortRows(rows,'name:asc',{name:r=>r.name}).map(r=>r.id),[2,3,1])});
+test('peer benchmark excludes the subject, RNA, other ages, sexes, years, and events',()=>{const subject=horse('1');const rows=[subject,horse('2'),horse('3',{amount_usd:40000}),horse('4',{rna:true}),horse('5',{year:2024}),horse('6',{sex:'stallion'}),horse('7',{sale_year:2027,year:2026}),horse('8',{event_id:'other'})];const peers=peersFor(subject,rows);assert.deepEqual(peers.map(h=>h.id),['2','3']);assert.equal(stats(peers).median,30000)});
+test('unknown age or sex and embryos have no peer benchmark',()=>{for(const subject of [horse('1',{year:null}),horse('1',{sex:null}),horse('1',{name:'EMBRYO'})])assert.equal(peersFor(subject,[horse('2')]).length,0)});
+test('minimum samples filter comparison groups without changing catalog totals',()=>{const rows=[horse('1'),horse('2'),horse('3',{sex:'stallion'})];const groups=cohortGroups(rows).filter(g=>g.sold>=2);assert.equal(groups.length,1);assert.equal(groups[0].sold,2);assert.equal(stats(rows).sold,3)});

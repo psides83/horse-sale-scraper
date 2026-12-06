@@ -140,3 +140,36 @@ python3 scripts/refresh_sales.py --event nrcha-2026
 
 The workflow is prepared locally; GitHub and Vercel setup must be completed before
 it can run. Vercel docs: https://vercel.com/docs/deploy-hooks
+
+### Comparing and sorting
+
+Click a table column header to sort; click again to reverse the direction. The
+active header has an up/down icon and an accessible `aria-sort` state. Sorting
+applies to the complete filtered dataset before catalog pagination; CSV exports
+follow that order. Missing values stay last in both directions. All tables use
+header sorting, including rankings, age/sex cohorts, and yearly/event history.
+
+Minimum sold sample defaults to 1. Raise it to hide small bloodline/consignor and
+age/sex groups and to withhold under-sized peer benchmarks. This control does not
+change catalog rows, global KPIs, or historical totals. Shared/saved research links
+retain the threshold, table sort directions, and trend event selection.
+
+Lot details and side-by-side comparisons show peer median/mean from other sold
+horses of the same age and sex in that event and sale year. The subject is excluded.
+These benchmarks use the full event catalog independently of current filters;
+RNA bids, embryos, unknown ages/sexes, and other event/year records are excluded.
+
+### Sale selection
+
+The dashboard initially shows the first registered sale event (currently NCHA
+Futurity Sales 2026), rather than aggregated data. The prominent Sale event control
+switches between exact events, including their year. Enable **Combine sales** to
+select multiple events explicitly; at least one sale must stay selected.
+
+Charts, headline statistics, rankings, filter options, outlier flags, catalog rows,
+and CSV exports use only the selected event(s). Every lot retains its source sale
+name, event ID, and year, including in combined views and CSV downloads. Changing
+sales clears catalog filters and pagination to avoid carrying incompatible values
+into the new event. Reset filters keeps the chosen sales. Shared and saved views
+preserve both selected event IDs and single/combined mode. Older explicitly shared
+all-sales URLs still restore their intended combined view.

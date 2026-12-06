@@ -14,3 +14,15 @@ export function outlierIds(horses:Horse[]){
  const q1=quantile(.25),q3=quantile(.75),iqr=q3-q1;
  return new Set(horses.filter(h=>status(h)==='Sold'&&(h.amount_usd!>q3+1.5*iqr||h.amount_usd!<q1-1.5*iqr)).map(horseKey));
 }
+
+/** Compare against other sold lots in the same event, sale year, age, and sex. */
+export function peersFor(horse:Horse,horses:Horse[]){
+ const a=age(horse);
+ if(a==='Unknown'||a==='Embryo'||!horse.sex)return [];
+ return horses.filter(h=>horseKey(h)!==horseKey(horse)&&status(h)==='Sold'&&
+  (horse.event_id?h.event_id===horse.event_id:h.sale===horse.sale)&&
+  (h.sale_year??2026)===(horse.sale_year??2026)&&h.discipline===horse.discipline&&age(h)===a&&h.sex===horse.sex);
+}
+export function cohortGroups(horses:Horse[]){
+ return groups(horses,h=>`${h.sale} · ${h.sale_year??2026} · age ${age(h)} · ${h.sex||'unknown sex'}`);
+}
