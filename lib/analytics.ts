@@ -1,0 +1,16 @@
+export type Horse = {id:string; sale:string; event_id?:string; sale_year?:number; discipline?:string; name:string|null; consignor:string|null; catalog_url:string|null; description:string|null; year:number|null; color:string|null; sex:string|null; pedigree:string|null; sire:string|null; dam:string|null; dam_sire:string|null; sale_result:string|null; amount_usd:number|null; rna:boolean; withdrawn:boolean; card_text:string};
+export const status=(h:Horse)=>h.withdrawn?'Withdrawn':h.rna?'RNA':h.amount_usd!==null?'Sold':'Unreported';
+export const age=(h:Horse)=>h.name?.toUpperCase()==='EMBRYO'?'Embryo':h.year===null?'Unknown':h.year>(h.sale_year??2026)?'Unknown':String((h.sale_year??2026)-h.year);
+export const money=(v:number)=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(v);
+export const compact=(v:number)=>new Intl.NumberFormat('en-US',{notation:'compact',maximumFractionDigits:1}).format(v);
+export function stats(horses:Horse[]){ const sold=horses.filter(h=>status(h)==='Sold'); const prices=sold.map(h=>h.amount_usd!).sort((a,b)=>a-b); const total=prices.reduce((a,b)=>a+b,0); const rna=horses.filter(h=>status(h)==='RNA').length; return {sold:sold.length,rna,total,average:prices.length?total/prices.length:0,median:prices.length?(prices[Math.floor((prices.length-1)/2)]+prices[Math.floor(prices.length/2)])/2:0,top:prices.at(-1)||0,clearance:sold.length+rna?sold.length/(sold.length+rna)*100:0,reported:sold.length+rna}; }
+export function groups(horses:Horse[],key:(h:Horse)=>string){const map=new Map<string,Horse[]>(); for(const h of horses){const k=key(h);map.set(k,[...(map.get(k)||[]),h]);}return [...map].map(([name,rows])=>({name,lots:rows.length,...stats(rows)}));}
+
+export const horseKey=(h:Horse)=>`${h.event_id||`${h.sale}-${h.sale_year??2026}`}:${h.id}`;
+export function outlierIds(horses:Horse[]){
+ const prices=horses.filter(h=>status(h)==='Sold').map(h=>h.amount_usd!).sort((a,b)=>a-b);
+ if(prices.length<4)return new Set<string>();
+ const quantile=(p:number)=>{const i=(prices.length-1)*p,lo=Math.floor(i);return prices[lo]+(prices[Math.ceil(i)]-prices[lo])*(i-lo)};
+ const q1=quantile(.25),q3=quantile(.75),iqr=q3-q1;
+ return new Set(horses.filter(h=>status(h)==='Sold'&&(h.amount_usd!>q3+1.5*iqr||h.amount_usd!<q1-1.5*iqr)).map(horseKey));
+}

@@ -1,0 +1,142 @@
+# Western Performance Horse Sales
+
+Exports every card from Western Bloodstock's NCHA and NRCHA catalogs.
+Requires Python 3.8+; no packages to install.
+
+```sh
+python3 scrape.py
+python3 scrape.py --url https://westernbloodstock.com/consignor-nrc/
+```
+
+The first command saves `data/ncha-2026-sale.json`; the second saves
+`data/nrcha-2026-sale.json`.
+
+The JSON is an object keyed by hip/lot number. Each record also has that number
+as its string `id`. Fields include consignor, horse name, catalog link, description,
+year, color, sex, full pedigree, sire, dam, dam's sire, original sale result,
+numeric USD amount, RNA flag, withdrawal flag, and the original card text.
+Video/photo badges and media are omitted. Missing values are `null`; an RNA flag
+of `false` does not establish that a horse sold. Embryo lots have a year but no
+color or sex. Withdrawn lots retain the limited information shown on their cards.
+
+If the site blocks direct requests, save the complete catalog HTML from a browser
+and parse it locally:
+
+```sh
+python3 scrape.py --html catalog.html
+python3 scrape.py --url https://westernbloodstock.com/consignor-nrc/ --html nrcha-catalog.html
+```
+
+Optional: `--url URL` and `--output PATH`. The scraper rejects missing cards,
+missing IDs, and duplicate IDs before replacing the output. It requests only the
+catalog page; it does not crawl linked horse detail pages.
+
+The included exports were collected December 5, 2026 from the browser DOM:
+NCHA contains 1,364 lots (59 withdrawn), and NRCHA contains 296 lots (20 withdrawn).
+Direct HTTP requests were blocked in the collection environment, so the scraper
+ran against complete browser HTML snapshots.
+
+## Sale analytics dashboard
+
+Next.js 16, React 19, Tailwind CSS 4, and Recharts. Uses both JSON exports directly;
+restart/rebuild after refreshing the data for a production deployment.
+
+```sh
+npm install
+npm run dev
+```
+
+Open http://127.0.0.1:3000. Node.js 22+ recommended.
+
+- Overview: sold gross, median, mean, highest price, clearance, price distribution,
+  age values, outcome breakdown, and sale comparison.
+- Bloodlines and consignors: rankings by median or gross, with sample sizes.
+- Explore: combined filters for sale, calendar age, sex, result, sire, consignor,
+  color, and amount; search names, hips, dams, and dams' sires.
+- Select up to four horses for comparison; open full lot details and original entries.
+- Download the entire filtered selection as CSV, independently of pagination.
+
+Age is 2026 minus birth year, following January 1 horse age conventions. Embryos
+are separate. Sold statistics exclude RNA bids, withdrawals, and unreported lots.
+Clearance is sold / (sold + RNA), so it reflects reported outcomes only. Data is a
+snapshot, not a live feed. No buyer fees or commissions are included.
+
+The scraper now extracts descriptions and pedigrees from their own HTML elements
+to avoid confusing consignor numbers or parenthesized agent names with horse data.
+
+```sh
+npm test
+npm run typecheck
+npm run build
+npm start
+```
+
+The production build uses webpack for compatibility with restricted local process
+permissions. The app is local and has not been published to a hosting service.
+
+## Western Performance Horse Sales
+
+Project/package name: `western-performance-horse-sales`.
+Requested GitHub repository name: `wester-performance-horse-sales`.
+
+### Adding events, disciplines, and historical years
+
+Register each event in `data/sales.json` with a unique `id`, stable `series`,
+`name`, `year`, `discipline`, `source`, JSON `file`, and `last_scraped` date.
+The site loads every registered file automatically. IDs inside each JSON stay
+as hip numbers; browser identity includes the event ID to avoid collisions.
+The age formula uses each event's sale year. Other providers may require a new
+HTML parser; registration alone supports the current Western Bloodstock format.
+
+Keep one JSON per event per year. Never replace a historical file with next year's
+catalog. The refresh script checks the page's displayed consignment year before
+writing. Rolling URLs may stop serving older years; those historical snapshots
+should then be kept locally and omitted from future refresh selections.
+
+Market trends include catalog counts, sold counts, sold/catalog ratio, RNA,
+unreported results, gross, median, mean, and consecutive-year price changes.
+Charts appear when two years are available. There is currently only a 2026 baseline.
+Sire, dam, and dam-sire groups include every sample size, with single-sale notes.
+Outlier labels use the 1.5× IQR rule on all loaded sold prices, require at least four
+sold observations, and do not remove any prices from statistics.
+
+Favorites, current comparison selections, and named research views persist in
+localStorage on the visitor's browser. Sharing copies filters and comparison IDs
+into the URL. Browser-local favorites are not shared. There are no accounts or
+cross-device synchronization. Use a deployed URL for links other people can open.
+
+### Manual scrape → GitHub commit → Vercel deployment
+
+1. Create the GitHub repository and push this project to its default branch.
+2. Import it into Vercel as a Next.js project. Use Node 22, `npm run build`, and
+   the repository root. Public site access requires no app login; ensure Vercel
+   deployment protection is configured for the intended public production access.
+3. In Vercel, create a production-branch **Deploy Hook** under project settings
+   → Git → Deploy Hooks. Store its URL as a GitHub Actions repository secret named
+   `VERCEL_DEPLOY_HOOK`. Treat the URL as a secret; do not commit it.
+4. In GitHub Actions, select **Refresh sale data** → **Run workflow**. Choose `all`
+   or an event ID such as `ncha-2026`; leave deployment checked to request a build.
+   There is deliberately no schedule.
+
+The workflow attempts HTTP fetching, then Chromium through Python Playwright if
+needed. It validates all selected catalogs before replacing files, rejects major
+count/result regressions, runs Python and JS tests and a production build, commits
+only `data/`, pushes, and POSTs the Vercel hook. The hook builds the latest commit
+on its configured branch. The workflow confirms the request was accepted; Vercel's
+dashboard provides the final deployment status. An ordinary Git integration may
+also auto-deploy the commit, so enable only one deployment trigger if duplicates
+occur. Repository branch protections must allow this workflow's data commit.
+If the hook is missing, data still commits but the deployment step fails clearly;
+rerun after configuring the secret. A source block or CAPTCHA fails the job without
+overwriting the datasets.
+
+Local refresh (after installing Playwright from PyPI and its Chromium browser):
+
+```sh
+python3 -m pip install playwright
+python3 -m playwright install chromium
+python3 scripts/refresh_sales.py --event nrcha-2026
+```
+
+The workflow is prepared locally; GitHub and Vercel setup must be completed before
+it can run. Vercel docs: https://vercel.com/docs/deploy-hooks

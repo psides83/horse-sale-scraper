@@ -1,0 +1,75 @@
+name: Refresh sale data
+on:
+  workflow_dispatch:
+    inputs:
+      event:
+        description: Event ID from data/sales.json, or all
+        default: all
+        required: true
+        type: string
+      deploy:
+        description: Trigger the Vercel production deploy hook after committing
+        default: true
+        type: boolean
+permissions:
+  contents: write
+concurrency:
+  group: refresh-sale-data
+  cancel-in-progress: false
+jobs:
+  refresh:
+    # Production data updates are allowed only from the default branch.
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: python -m pip install playwright
+      - run: python -m playwright install --with-deps chromium
+      - run: npm ci
+      - name: Scrape and validate selected sales
+        env:
+          SALE_EVENT: ${{ inputs.event }}
+        run: python scripts/refresh_sales.py --event "$SALE_EVENT"
+      - run: python -m unittest discover -s tests -p "test_*.py"
+      - run: npm test
+      - run: npm run build
+      - name: Commit updated data
+        id: commit
+        run: |
+          git add data/
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh performance horse sale data"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Trigger Vercel production deployment
+        if: inputs.deploy && steps.commit.outputs.changed == 'true'
+        env:
+          VERCEL_DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$VERCEL_DEPLOY_HOOK" ]; then
+            echo "::error::Add the VERCEL_DEPLOY_HOOK repository secret or rerun with deployment disabled. Data was committed."
+            exit 1
+          fi
+          python - <<'PY'
+          import json, os, urllib.request
+          request = urllib.request.Request(os.environ["VERCEL_DEPLOY_HOOK"], method="POST")
+          with urllib.request.urlopen(request, timeout=60) as response:
+              result = json.load(response)
+          job = result.get("job", {})
+          if not job.get("id"):
+              raise RuntimeError("Vercel did not return a deployment job")
+          print("Vercel accepted the deployment request. Check Vercel for the final build status.")
+          PY
