@@ -173,3 +173,47 @@ sales clears catalog filters and pagination to avoid carrying incompatible value
 into the new event. Reset filters keeps the chosen sales. Shared and saved views
 preserve both selected event IDs and single/combined mode. Older explicitly shared
 all-sales URLs still restore their intended combined view.
+
+### Bloodline profiles
+
+Open a sire, dam, or dam's sire name in the rankings or a horse's pedigree details,
+or use **Explore profiles**. Dedicated `/bloodlines` URLs retain the pedigree role,
+name, and explicit single/combined sale selection. Names match exactly after case
+and whitespace normalization; similar names are never merged automatically.
+
+Each profile offers sold-only median/mean/gross/top price, clearance and outcome
+coverage, a price distribution, yearly results and trends, other-parent crosses,
+and sortable/paginated offspring appearances. Age, sex, outcome, and text filters
+apply to profile figures. CSV exports follow the complete filtered sort order.
+Crosses and pedigree links open related profiles; horse names open details with
+the original result, source link, and same-age/sex peer benchmark.
+
+A profile starts with all matching appearances in the selected sales, independently
+of the dashboard's other filters. Profile sharing includes its name, role, and
+sale selection; offspring filters can be set on the destination. Counts represent
+sale appearances, not verified unique lifetime progeny. Withdrawals without pedigree
+fields cannot be assigned to a bloodline. Limited sold samples are labeled. Yearly
+charts show a baseline until multiple selected sale years are available.
+
+`next.config.mjs` explicitly includes `data/*.json` in the server trace for the
+profile route so Vercel can load registered event files at runtime.
+
+### Comparable-horse finder
+
+Open any named horse from the dashboard or a bloodline profile. The finder starts
+with all five traits required: age, sex, sire, discipline, and sale year. It uses
+only the selected sale catalogs, independently of other active catalog filters.
+Toggle traits individually or choose any sire to broaden explicitly; matching is
+never loosened automatically. Missing values never count as matching traits.
+
+Results show the five-trait match count, matching traits, sale/hip, age, sex, sire,
+discipline, year, actual outcome and amount. Headers sort the complete results
+before pagination. Click a comparable's name to inspect it as the next reference.
+Sold + RNA is the default; sold-only and unreported-inclusive views are available.
+Sold-only medians/means respect the dashboard's minimum sample control, while the
+rows remain inspectable. RNA bids never contribute to the sold-price summary.
+
+The reference appearance and all case/whitespace-normalized appearances of its
+registered name are excluded, as are embryos and withdrawn cards. Other horses'
+repeat appearances remain individually identified by event/hip. These comparisons
+do not account for uncollected training, earnings, condition, or fees.

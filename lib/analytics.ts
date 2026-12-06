@@ -26,3 +26,32 @@ export function peersFor(horse:Horse,horses:Horse[]){
 export function cohortGroups(horses:Horse[]){
  return groups(horses,h=>`${h.sale} · ${h.sale_year??2026} · age ${age(h)} · ${h.sex||'unknown sex'}`);
 }
+
+export type ComparableCriteria={age:boolean;sex:boolean;sire:boolean;discipline:boolean;year:boolean};
+export type ComparableResult='reported'|'sold'|'all';
+export const exactComparableCriteria:ComparableCriteria={age:true,sex:true,sire:true,discipline:true,year:true};
+const normalizedTrait=(value:string|null|undefined)=>value?.trim().replace(/\s+/g,' ').toUpperCase()||null;
+export function comparableTraits(subject:Horse,candidate:Horse):ComparableCriteria{
+ const sameKnown=(a:string|null|undefined,b:string|null|undefined)=>!!normalizedTrait(a)&&normalizedTrait(a)===normalizedTrait(b);
+ const subjectAge=age(subject),candidateAge=age(candidate);
+ return {
+  age:/^\d+$/.test(subjectAge)&&subjectAge===candidateAge,
+  sex:sameKnown(subject.sex,candidate.sex),
+  sire:sameKnown(subject.sire,candidate.sire),
+  discipline:sameKnown(subject.discipline,candidate.discipline),
+  year:subject.sale_year!==undefined&&subject.sale_year===candidate.sale_year,
+ };
+}
+export function comparableCandidates(subject:Horse,horses:Horse[],criteria:ComparableCriteria=exactComparableCriteria,result:ComparableResult='reported'){
+ const subjectName=normalizedTrait(subject.name);
+ if(!subjectName||subjectName==='EMBRYO'||age(subject)==='Embryo')return [];
+ return horses.filter(h=>{
+  // A repeat sale of the reference horse is history, not a comparable horse.
+  if(horseKey(h)===horseKey(subject)||normalizedTrait(h.name)===subjectName||!h.name||age(h)==='Embryo'||h.withdrawn)return false;
+  if(result==='sold'&&status(h)!=='Sold')return false;
+  if(result==='reported'&&!['Sold','RNA'].includes(status(h)))return false;
+  const matches=comparableTraits(subject,h);
+  return (Object.keys(criteria) as (keyof ComparableCriteria)[]).every(k=>!criteria[k]||matches[k]);
+ }).map(h=>{const matches=comparableTraits(subject,h);return {horse:h,matches,score:Object.values(matches).filter(Boolean).length}})
+ .sort((a,b)=>b.score-a.score||horseKey(a.horse).localeCompare(horseKey(b.horse),undefined,{numeric:true}));
+}

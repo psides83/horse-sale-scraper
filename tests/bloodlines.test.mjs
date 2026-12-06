@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {bloodlineLots,bloodlineUrl,normalizeBloodline} from '../lib/bloodlines.ts';
+import {stats} from '../lib/analytics.ts';
+import {selectedSaleHorses} from '../lib/sale-selection.ts';
+const horse=(id,more={})=>({id,event_id:'ncha-2026',sale:'NCHA',sale_year:2026,sire:'A SIRE',dam:'A DAM',dam_sire:'GRANDSIRE',amount_usd:10000,rna:false,withdrawn:false,...more});
+test('bloodline matching is exact, case and whitespace normalized',()=>{const rows=[horse('1'),horse('2',{sire:' a   sire '}),horse('3',{sire:'A SIRE JR'}),horse('4',{sire:null})];assert.deepEqual(bloodlineLots(rows,'sire','A SIRE').map(h=>h.id),['1','2']);assert.equal(bloodlineLots(rows,'sire','').length,0);assert.equal(normalizeBloodline(' a  sire '),'A SIRE')});
+test('sire, dam, and maternal grandsire relationships are not mixed',()=>{const rows=[horse('1'),horse('2',{sire:'A DAM',dam:'OTHER',dam_sire:'OTHER'})];assert.deepEqual(bloodlineLots(rows,'dam','A DAM').map(h=>h.id),['1']);assert.equal(bloodlineLots(rows,'dam_sire','GRANDSIRE').length,1)});
+test('profile totals respect sale scope and exclude RNA bids',()=>{const rows=[horse('1'),horse('2',{amount_usd:900000,rna:true}),horse('3',{event_id:'nrcha-2026',amount_usd:100000}),horse('4',{amount_usd:null})];const lots=bloodlineLots(selectedSaleHorses(rows,['ncha-2026']),'sire','A SIRE');assert.equal(lots.length,3);assert.equal(stats(lots).sold,1);assert.equal(stats(lots).median,10000);assert.equal(stats(lots).total,10000);assert.equal(stats(lots).clearance,50)});
+test('profile URLs round-trip punctuation and explicit multi-sale context',()=>{const url=new URL(bloodlineUrl('dam',"DOC'S A/B & C",['ncha-2026','nrcha-2026'],'combined'),'https://example.com');assert.equal(url.searchParams.get('name'),"DOC'S A/B & C");assert.equal(url.searchParams.get('kind'),'dam');assert.equal(url.searchParams.get('saleIds'),'ncha-2026,nrcha-2026');assert.equal(url.searchParams.get('saleMode'),'combined')});
