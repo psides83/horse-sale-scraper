@@ -238,3 +238,22 @@ Preview the selection without network requests or file updates:
 ```sh
 python3 scripts/refresh_sales.py --event ncha-2026 --dry-run
 ```
+
+### Mobile verification
+
+The mobile audit covered 320×568, 375×812, 390×844, 430×932, and 768×1024
+browser viewports, with a 1280×900 desktop regression check. It checked dashboard
+and profile page containment, charts, sale selection, filters, saved-view form,
+header sorting, comparable criteria, both lot-detail dialogs, menu dismissal,
+and CSV export. Analytical tables remain horizontally scrollable within their
+containers; the page and dialogs no longer inherit their full table widths.
+
+The mobile drawer has a close control, outside-tap/Escape dismissal, focus
+containment, background interaction/scroll locking, and cleanup when switching
+to desktop. Form controls use 16px text and at least 44px height on phones; key
+controls and comparison checkboxes have larger touch targets. Dialog headers
+keep the close control reachable while scrolling. Narrow pagination and forms wrap.
+
+These checks were made in the local browser, not on physical iOS/Android devices.
+Native on-screen keyboards, device-specific safe areas, and Safari behavior still
+benefit from real-device testing.
