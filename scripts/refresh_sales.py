@@ -30,7 +30,9 @@ def fetch(url):
     try:
         with urlopen(Request(url, headers={"User-Agent": "WesternPerformanceHorseSales/1.0"}), timeout=60) as response:
             html = response.read().decode("utf-8")
-        parse_catalog(html, url)
+        # Raw HTML can contain cards whose useful fields are added by JavaScript.
+        # A card count alone does not establish that the response is usable.
+        validate(parse_catalog(html, url), {})
         return html
     except Exception as error:
         print(f"Direct fetch unavailable ({type(error).__name__}); trying Chromium for {url}")
@@ -43,7 +45,9 @@ def fetch(url):
                 if response is None or response.status >= 400:
                     raise RuntimeError("Catalog returned an HTTP error in the browser")
                 page.locator(".salelist").first.wait_for(timeout=30000)
-                return page.content()
+                html = page.content()
+                validate(parse_catalog(html, url), {})
+                return html
             finally:
                 browser.close()
 
@@ -56,8 +60,9 @@ def validate(records, previous):
     for lot_id, horse in records.items():
         if horse["id"] != lot_id:
             raise ValueError("Lot ID mismatch")
-        if not horse["withdrawn"] and not all(horse.get(k) for k in ("name", "consignor", "description", "pedigree", "year")):
-            raise ValueError(f"Missing core fields on hip {lot_id}")
+        missing = [k for k in ("name", "consignor", "description", "pedigree", "year") if not horse.get(k)]
+        if not horse["withdrawn"] and missing:
+            raise ValueError(f"Missing core fields on hip {lot_id}: {', '.join(missing)}")
     old_results = sum(h.get("sale_result") is not None for h in previous.values())
     new_results = sum(h.get("sale_result") is not None for h in records.values())
     if old_results and new_results < old_results * .8:

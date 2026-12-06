@@ -33,6 +33,40 @@ class Node:
                     return found
         return None
 
+    def descendants(self):
+        yield self
+        for child in self.children:
+            if isinstance(child, Node):
+                yield from child.descendants()
+
+
+def text_after(card, marker, stop_tag=None):
+    """Collect text after a semantic node, including optional wrapper elements."""
+    parts = []
+    started = False
+    stopped = False
+
+    def visit(item):
+        nonlocal started, stopped
+        if stopped:
+            return
+        if item is marker:
+            started = True
+            return
+        if isinstance(item, str):
+            if started:
+                parts.append(item)
+            return
+        if started and stop_tag and item.tag == stop_tag:
+            stopped = True
+            return
+        for child in item.children:
+            visit(child)
+
+    if marker is not None:
+        visit(card)
+    return clean(" ".join(parts))
+
 
 class CatalogParser(HTMLParser):
     VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
@@ -81,7 +115,8 @@ def parse_catalog(html, url=URL):
 
         hip = field("wb-lot-hip")
         raw = clean(card.text())
-        match = re.search(r"\b(?:Hip\s+)?(\d+)\b", hip or raw, re.I)
+        # Raw cards begin with the hip; JS-enhanced cards move it into a span.
+        match = re.search(r"\b(?:Hip\s+)?(\d+)\b", hip, re.I) if hip else re.match(r"^(\d+)\b", raw)
         if not match:
             raise ValueError(f"Card has no hip/lot number: {raw}")
         lot_id = match[1]
@@ -93,21 +128,30 @@ def parse_catalog(html, url=URL):
             media.children.clear()
         name = field("HorseName")
         name_node = card.find("HorseName")
+        catalog_url = None
+        if name_node:
+            href = name_node.attrs.get("href", "")
+            horse_id = re.search(r"[?&]HorseID=(\d+)", href, re.I)
+            catalog_url = urljoin(url, "?HorseID=" + horse_id[1] if horse_id else href)
         consigned = field("wb-lot-cons")
-        result = field("wb-lot-result")
+        if not consigned:
+            consigned = next((clean(n.text()) for n in card.descendants()
+                              if n.tag == "strong" and re.match(r"^Consigned\s+by\b", clean(n.text()), re.I)), None)
+        pedigree_node = next((n for n in card.descendants() if n.tag == "em"), None)
+        result = field("wb-lot-result") or text_after(card, pedigree_node) or None
         raw = clean(card.text())
-        # Description is a direct text child after the name, never a lot ID or consignor.
-        description_text = clean(" ".join(c for c in card.children if isinstance(c, str)))
+        # Start after the horse name so a hip or consignor number cannot be a year.
+        description_text = text_after(card, name_node, stop_tag="em")
         description = re.search(r"\b((?:19|20)\d{2})\s+(.+?)\s+(stallion|mare|gelding|colt|filly)\b", description_text, re.I)
         year_only = re.search(r"\b((?:19|20)\d{2})\b", description_text)
-        pedigree_text = " ".join(c.text() for c in card.children if isinstance(c, Node) and c.tag == "em")
+        pedigree_text = pedigree_node.text() if pedigree_node else ""
         pedigree = re.search(r"\((.+?)\s+x\s+(.+?),\s*by\s+(.+?)\)", clean(pedigree_text), re.I)
         amount = re.search(r"\$([\d,]+(?:\.\d+)?)", result or "")
         records[lot_id] = {
             "id": lot_id,
             "consignor": re.sub(r"^Consigned by\s+", "", consigned, flags=re.I) if consigned else None,
             "name": name,
-            "catalog_url": urljoin(url, name_node.attrs.get("href", "")) if name_node else None,
+            "catalog_url": catalog_url,
             "description": description.group(0) if description else year_only[0] if year_only else None,
             "year": int(description[1]) if description else int(year_only[1]) if year_only else None,
             "color": description[2] if description else None,

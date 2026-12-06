@@ -257,3 +257,18 @@ keep the close control reachable while scrolling. Narrow pagination and forms wr
 These checks were made in the local browser, not on physical iOS/Android devices.
 Native on-screen keyboards, device-specific safe areas, and Safari behavior still
 benefit from real-device testing.
+
+### Raw catalog HTML and rendered-browser fallback
+
+The source website uses JavaScript to add the `wb-lot-cons`, `wb-lot-hip`, and
+`wb-lot-result` classes. A normal HTTP fetch receives the original card markup,
+where the hip is leading text, the consignor is a strong element, and the result
+is text after the pedigree. The parser supports both formats, including nested
+wrappers, and reads birth-year text only after the horse name. Legacy horse links
+are rebased to the current sale URL by their HorseID, matching the site's behavior.
+
+The refresh command validates core fields on the HTTP response before accepting
+it. If they are incomplete, it tries the rendered browser response and validates
+that too. Validation errors list the missing fields and affected hip. No selected
+dataset is replaced until every selected sale passes validation. Workflow setup
+actions use v7 (Node 24 runtime) to avoid the Node 20 deprecation warning.
