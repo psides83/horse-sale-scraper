@@ -1,4 +1,24 @@
 [
-  {"id":"ncha-2026","series":"NCHA","name":"NCHA Futurity Sales","year":2026,"discipline":"Cutting","source":"https://westernbloodstock.com/consignor-fut/","file":"ncha-2026-sale.json","last_scraped":"2026-12-05"},
-  {"id":"nrcha-2026","series":"NRCHA","name":"NRCHA Snaffle Bit Futurity Sales","year":2026,"discipline":"Reined cow horse","source":"https://westernbloodstock.com/consignor-nrc/","file":"nrcha-2026-sale.json","last_scraped":"2026-12-05"}
+  {
+    "id": "ncha-2026",
+    "series": "NCHA",
+    "name": "NCHA Futurity Sales",
+    "year": 2026,
+    "discipline": "Cutting",
+    "source": "https://westernbloodstock.com/consignor-fut/",
+    "file": "ncha-2026-sale.json",
+    "last_scraped": "2026-12-05",
+    "refresh_status": "active"
+  },
+  {
+    "id": "nrcha-2026",
+    "series": "NRCHA",
+    "name": "NRCHA Snaffle Bit Futurity Sales",
+    "year": 2026,
+    "discipline": "Reined cow horse",
+    "source": "https://westernbloodstock.com/consignor-nrc/",
+    "file": "nrcha-2026-sale.json",
+    "last_scraped": "2026-12-05",
+    "refresh_status": "complete"
+  }
 ]

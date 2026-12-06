@@ -114,8 +114,8 @@ cross-device synchronization. Use a deployed URL for links other people can open
 3. In Vercel, create a production-branch **Deploy Hook** under project settings
    → Git → Deploy Hooks. Store its URL as a GitHub Actions repository secret named
    `VERCEL_DEPLOY_HOOK`. Treat the URL as a secret; do not commit it.
-4. In GitHub Actions, select **Refresh sale data** → **Run workflow**. Choose `all`
-   or an event ID such as `ncha-2026`; leave deployment checked to request a build.
+4. In GitHub Actions, select **Refresh sale data** → **Run workflow**. Choose `ncha-2026`
+   or `all-active` to refresh every active event; leave deployment checked to request a build.
    There is deliberately no schedule.
 
 The workflow attempts HTTP fetching, then Chromium through Python Playwright if
@@ -135,7 +135,7 @@ Local refresh (after installing Playwright from PyPI and its Chromium browser):
 ```sh
 python3 -m pip install playwright
 python3 -m playwright install chromium
-python3 scripts/refresh_sales.py --event nrcha-2026
+python3 scripts/refresh_sales.py --event ncha-2026
 ```
 
 The workflow is prepared locally; GitHub and Vercel setup must be completed before
@@ -217,3 +217,24 @@ The reference appearance and all case/whitespace-normalized appearances of its
 registered name are excluded, as are embryos and withdrawn cards. Other horses'
 repeat appearances remain individually identified by event/hip. These comparisons
 do not account for uncollected training, earnings, condition, or fees.
+
+### Completed sales and selective refreshes
+
+The manual action's sale dropdown defaults to `ncha-2026`. `all-active` refreshes
+only events whose `refresh_status` is `active`. NRCHA 2026 is marked `complete`:
+its saved catalog remains available on the site but is excluded from future
+refreshes. Explicitly requesting a completed event fails before fetching data.
+The legacy `all` CLI value also means active sales only.
+
+Mark a finished sale `"refresh_status": "complete"` in `data/sales.json` to freeze
+it. New events should specify `"refresh_status": "active"`; older registry entries
+without this field are treated as active. Add each new active ID to the workflow's
+`inputs.event.options` list as well (GitHub choice lists are static). Do not add
+completed events to the dropdown. The `all-active` option automatically includes
+newly registered active events even before adding an individual dropdown option.
+
+Preview the selection without network requests or file updates:
+
+```sh
+python3 scripts/refresh_sales.py --event ncha-2026 --dry-run
+```

@@ -5,7 +5,6 @@ import json
 import re
 from html.parser import HTMLParser
 import sys
-import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -13,6 +12,18 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scrape import parse_catalog
+
+
+def select_events(events, selection):
+    """Completed catalogs are immutable through the refresh command."""
+    if selection in ("all-active", "all"):
+        return [event for event in events if event.get("refresh_status", "active") == "active"]
+    chosen = [event for event in events if event["id"] == selection]
+    if not chosen:
+        raise ValueError(f"Unknown event ID: {selection}")
+    if chosen[0].get("refresh_status", "active") != "active":
+        raise ValueError(f"{selection} is complete and will not be scraped again")
+    return chosen
 
 
 def fetch(url):
@@ -55,13 +66,22 @@ def validate(records, previous):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--event", default="all", help="Registered event ID, or all")
+    parser.add_argument("--event", default="all-active", help="Active event ID, or all-active (completed sales are excluded)")
+    parser.add_argument("--dry-run", action="store_true", help="Show selected active sales without fetching or changing files")
     args = parser.parse_args()
     registry_path = ROOT / "data" / "sales.json"
     events = json.loads(registry_path.read_text())
-    chosen = [e for e in events if args.event == "all" or e["id"] == args.event]
+    try:
+        chosen = select_events(events, args.event)
+    except ValueError as error:
+        parser.error(str(error))
     if not chosen:
-        parser.error("Unknown event ID")
+        print("No active sales selected; no files changed.")
+        return
+    if args.dry_run:
+        for event in chosen:
+            print(f"Would refresh {event['id']}: {event['name']} ({event['year']})")
+        return
     updates = []
     for event in chosen:
         if Path(event["file"]).name != event["file"]:

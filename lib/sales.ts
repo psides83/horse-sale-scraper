@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import type { Horse } from './analytics';
-export type SaleEvent = {id:string;series:string;name:string;year:number;discipline:string;source:string;file:string;last_scraped:string};
+export type SaleEvent = {id:string;series:string;name:string;year:number;discipline:string;source:string;file:string;last_scraped:string;refresh_status?:'active'|'complete'};
 export function loadSales(){
  const directory=path.join(process.cwd(),'data');
  const events=JSON.parse(readFileSync(path.join(directory,'sales.json'),'utf8')) as SaleEvent[];

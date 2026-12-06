@@ -3,10 +3,13 @@ on:
   workflow_dispatch:
     inputs:
       event:
-        description: Event ID from data/sales.json, or all
-        default: all
+        description: Sale to update (completed sales are excluded)
+        default: ncha-2026
         required: true
-        type: string
+        type: choice
+        options:
+          - ncha-2026
+          - all-active
       deploy:
         description: Trigger the Vercel production deploy hook after committing
         default: true
@@ -27,6 +30,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Preview selected active sales
+        env:
+          SALE_EVENT: ${{ inputs.event }}
+        run: python scripts/refresh_sales.py --event "$SALE_EVENT" --dry-run
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
