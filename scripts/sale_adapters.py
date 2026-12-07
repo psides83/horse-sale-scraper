@@ -35,8 +35,8 @@ def sex_name(value):
 def apply_result(record, amount, buyer):
     label = clean(buyer).strip(' ,.-').upper()
     record["source_outcome"] = clean(buyer)
-    record["withdrawn"] = label in {"OUT", "OUT OF SALE", "WITHDRAWN"}
-    record["rna"] = label in {"RNA", "PASS OUT", "NO SALE", "PO", "OWNER RETAINED"}
+    record["withdrawn"] = label in {"OUT", "OUT OF SALE", "WITHDRAWN", "NO SHOW"}
+    record["rna"] = label in {"RNA", "PASS OUT", "NO SALE", "PO", "OWNER RETAINED", "REPURCHASE"}
     record["buyer_name"] = None if record["rna"] or record["withdrawn"] else clean(buyer) or None
     price = clean(amount).replace('$', '').replace(',', '')
     if price and not re.fullmatch(r"\d+(?:\.\d+)?", price):
@@ -202,6 +202,34 @@ def extract_pdf_tables(pdf):
 
 
 def scrape_external(event, downloader=download):
+    if event['source_kind'] in {'nrha_2024_pdf', 'nrha_2025_csv'}:
+        import pdfplumber
+        from scripts.nrha_history import parse_2024_pdf, parse_2025_csv, parse_catalog_headers
+        catalog_html=downloader(event['catalog_source']).decode('utf-8-sig')
+        if event['catalog_title'] not in clean(catalog_html):
+            raise ValueError('Historical NRHA catalog title/year mismatch')
+        catalog=parse_qdata(catalog_html,event['catalog_source'])
+        if event['source_kind']=='nrha_2024_pdf':
+            with pdfplumber.open(io.BytesIO(downloader(event['results_source']))) as pdf:
+                records=parse_2024_pdf(pdf,event['results_source'],catalog)
+        else:
+            with pdfplumber.open(io.BytesIO(downloader(event['catalog_pdf_source']))) as pdf:
+                headers=parse_catalog_headers(pdf)
+            if len(headers)!=event['expected_catalog_headers']:
+                raise ValueError('Historical NRHA catalog header count changed')
+            for hip,supplement in event.get('reviewed_catalog_supplements',{}).items():
+                from scripts.nrha_history import normalized
+                header=headers.get(hip,{})
+                if normalized(header.get('name'))!=normalized(supplement['expected_name']) or header.get('year')!=supplement['year'] or header.get('page')!=supplement['source_page']:
+                    raise ValueError('Reviewed NRHA supplement identity changed')
+                catalog[hip]=dict(name=header['name'],catalog_url=event['catalog_pdf_source']+f"#page={header['page']}",consignor=None,**{k:v for k,v in supplement.items() if k not in {'expected_name','source_page'}})
+            records=parse_2025_csv(downloader(event['results_source']).decode('utf-8-sig'),event['results_source'],catalog,headers)
+        if len(records)!=event['expected_result_count']:
+            raise ValueError('Historical NRHA result count changed; review source')
+        gross=sum(r['amount_usd'] or 0 for r in records.values() if not r['rna'] and not r['withdrawn'])
+        if gross!=event['expected_sold_gross_usd']:
+            raise ValueError('Historical NRHA sold total changed; review source')
+        return records
     if event['source_kind']=='nrha_csv':
         return parse_nrha_csv(downloader(event['results_source']).decode('utf-8-sig'),event['results_source'],event['year'])
     if event['source_kind']=='buckle_pdf':

@@ -71,5 +71,70 @@
     "seller_commission_source": "https://rubybuckle.thesalecompany.org/",
     "seller_commission_note": "2026 consignment agreement: 8% sales commission, plus a $750 consignment fee. Also lists an 8% repurchase fee. Estimates cover sold-lot commission only; consignment fees, repurchase fees, and other charges are excluded.",
     "consignment_fee_usd": 750
+  },
+  {
+    "id": "nrha-2024",
+    "series": "NRHA Markel",
+    "name": "NRHA Markel Futurity Sales",
+    "year": 2024,
+    "discipline": "Reining",
+    "source": "https://nrha.com/breeders/",
+    "file": "nrha-2024-sale.json",
+    "refresh_status": "complete",
+    "source_kind": "nrha_2024_pdf",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2337&uid=0c2ca117-c7e3-4be6-8ae3-d985447d657b",
+    "catalog_title": "2024 NRHA/Markel Futurity Sales",
+    "required_fields": [
+      "name",
+      "consignor"
+    ],
+    "expected_result_count": 268,
+    "expected_sold_gross_usd": 5323900,
+    "results_source": "https://nrha.com/wp-content/uploads/2025/08/2024_NRHA_Markel_Futurity_Sale_Results.pdf",
+    "coverage_status": "catalog-reconciled",
+    "coverage_note": "268 horse/embryo lots from official results; donated stallion breedings excluded. 195 sold for $5,323,900, matching NRHA’s published annual summary. Split PDF halves are joined only after verifying table counts and row geometry. Presale catalog enrichment requires matching hip and parents. Historical seller commission has not been verified."
+  },
+  {
+    "id": "nrha-2025",
+    "series": "NRHA Markel",
+    "name": "NRHA Markel Futurity Sales",
+    "year": 2025,
+    "discipline": "Reining",
+    "source": "https://nrha.com/breeders/",
+    "file": "nrha-2025-sale.json",
+    "refresh_status": "complete",
+    "source_kind": "nrha_2025_csv",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2682&uid=",
+    "catalog_title": "2025 NRHA/Markel Futurity Sales",
+    "required_fields": [
+      "name",
+      "consignor"
+    ],
+    "expected_result_count": 231,
+    "expected_sold_gross_usd": 4400700,
+    "results_source": "https://docs.google.com/spreadsheets/d/1VcDoGsW6KK8jBICOnhCg-1jil0SjlQuDeJ8THbGTF3U/export?format=csv&gid=0",
+    "catalog_pdf_source": "https://catalogs.robinglenn.com/Support/2682/SalePDF/NRHA_Futurity_2025_Sales.pdf",
+    "expected_catalog_headers": 231,
+    "coverage_status": "source-discrepancy",
+    "coverage_note": "231 horse/embryo lots from NRHA’s linked final results sheet; donated stallion breedings excluded. Source discrepancy: the 136 sold rows total $4,400,700, which is $15,000 above the $4,385,700 sold total in NRHA’s 2025 Year In Review. Individual published prices are retained; no lot is changed to force the totals to agree. Birth years come from verified catalog headers; embryos have no inferred birth year. Historical seller commission has not been verified.",
+    "reconciliation": {
+      "sold_count": 136,
+      "lot_result_total_usd": 4400700,
+      "annual_summary_total_usd": 4385700,
+      "difference_usd": 15000,
+      "summary_source": "https://nrha.com/wp-content/uploads/2026/02/2025_Year_In_Review-3.pdf"
+    },
+    "reviewed_catalog_supplements": {
+      "508": {
+        "expected_name": "HF Good Vibrations",
+        "year": 2024,
+        "sire": "SG Frozen Enterprize",
+        "dam": "Shock Star Groupie",
+        "dam_sire": "Jacs Electric Spark",
+        "color": "Bay",
+        "sex": "mare",
+        "source_page": 299
+      }
+    }
   }
 ]
