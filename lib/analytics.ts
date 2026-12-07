@@ -71,3 +71,68 @@ export function commissionStats(horses:Horse[]){
  const total=proceeds.reduce((a,b)=>a+b,0);
  return {sold:sold.length,covered:covered.length,unknown:sold.length-covered.length,gross:covered.reduce((a,h)=>a+h.horse.amount_usd!,0),commission:covered.reduce((a,h)=>a+h.commission,0),proceeds:total,average:proceeds.length?total/proceeds.length:null,median:proceeds.length?(proceeds[Math.floor((proceeds.length-1)/2)]+proceeds[Math.floor(proceeds.length/2)])/2:null};
 }
+
+export const comparisonPriceBands=[{label:'Under $10k',low:0,high:10000},{label:'$10k–25k',low:10000,high:25000},{label:'$25k–50k',low:25000,high:50000},{label:'$50k–100k',low:50000,high:100000},{label:'$100k–250k',low:100000,high:250000},{label:'$250k+',low:250000,high:Infinity}];
+/** Keep empty selected events visible; every denominator belongs to that event. */
+export function saleComparisonMetrics(horses:Horse[],eventIds:string[]){
+ return eventIds.map(eventId=>{
+  const rows=horses.filter(h=>h.event_id===eventId),summary=stats(rows);
+  const prices=rows.filter(h=>status(h)==='Sold').map(h=>h.amount_usd!).sort((a,b)=>a-b);
+  const quartile=(p:number)=>{if(!prices.length)return null;const i=(prices.length-1)*p,lo=Math.floor(i);return prices[lo]+(prices[Math.ceil(i)]-prices[lo])*(i-lo)};
+  const withdrawn=rows.filter(h=>h.withdrawn).length,unreported=rows.filter(h=>status(h)==='Unreported').length;
+  return {eventId,lots:rows.length,...summary,withdrawn,unreported,q25:quartile(.25),q75:quartile(.75),
+   soldShare:rows.length?summary.sold/rows.length*100:null,
+   coverage:rows.length-withdrawn?summary.reported/(rows.length-withdrawn)*100:null,
+   bands:comparisonPriceBands.map(b=>{const count=prices.filter(p=>p>=b.low&&p<b.high).length;return {count,share:prices.length?count/prices.length*100:null}})};
+ });
+}
+/** Descriptive shared cohorts; never present catalog mix differences as a price effect. */
+export function matchedSaleCohorts(horses:Horse[],referenceId:string,eventIds:string[],minimum:number){
+ const cohort=(h:Horse)=>{const a=age(h);return /^\d+$/.test(a)&&h.sex&&h.discipline?JSON.stringify([a,h.sex,h.discipline]):null};
+ const indexed=new Map<string,Map<string,Horse[]>>();
+ for(const horse of horses){
+  const key=cohort(horse);if(!key||!horse.event_id)continue;
+  let event=indexed.get(horse.event_id);if(!event){event=new Map();indexed.set(horse.event_id,event)}
+  const rows=event.get(key)||[];rows.push(horse);event.set(key,rows);
+ }
+ const reference=indexed.get(referenceId)||new Map<string,Horse[]>();
+ const summaries=new Map([...reference].map(([key,rows])=>[key,stats(rows)]));
+ const threshold=Math.max(1,Math.floor(minimum)||1);
+ return eventIds.filter(id=>id!==referenceId).flatMap(eventId=>[...summaries].flatMap(([key,base])=>{
+  const other=stats(indexed.get(eventId)?.get(key)||[]);
+  if(base.sold<threshold||other.sold<threshold)return [];
+  const [age,sex,discipline]=JSON.parse(key) as string[];
+  return [{eventId,age,sex,discipline,baseSold:base.sold,sold:other.sold,baseMedian:base.median,median:other.median,
+   difference:other.median-base.median,change:base.median?(other.median/base.median-1)*100:null}];
+ }));
+}
+
+const registeredName=(name:string|null|undefined)=>name?.trim().replace(/\s+/g,' ').toUpperCase()||'';
+export function horseSaleHistory(subject:Horse,horses:Horse[]){
+ const name=registeredName(subject.name);
+ const identifiable=name&&!/^(?:(?:NAME\s+)?PENDING\b|UNNAMED\b|UNKNOWN$|EMBRYO\b|FOAL IN UTERO\b)/.test(name)&&age(subject)!=='Embryo';
+ if(!identifiable)return {identifiable:false,appearances:[subject],conflicts:[] as {horse:Horse;fields:string[]}[],change:null};
+ const byId=new Map(horses.filter(h=>registeredName(h.name)===name&&age(h)!=='Embryo').map(h=>[horseKey(h),h]));
+ byId.set(horseKey(subject),subject);
+ const candidates=[...byId.values()];
+ const fields=['year','sire','dam'] as const;
+ const normalized=(h:Horse,field:typeof fields[number])=>field==='year'?(h.year===null?'':String(h.year)):registeredName(h[field]);
+ const inconsistent=new Set(fields.filter(field=>new Set(candidates.map(h=>normalized(h,field)).filter(Boolean)).size>1));
+ const conflicts:{horse:Horse;fields:string[]}[]=[];
+ const appearances=candidates.filter(h=>{
+  if(horseKey(h)===horseKey(subject))return true;
+  const disagreement=fields.filter(field=>{
+   const a=normalized(subject,field),b=normalized(h,field);
+   return a&&b?a!==b:!a&&inconsistent.has(field);
+  });
+  if(disagreement.length){conflicts.push({horse:h,fields:disagreement.map(f=>f==='year'?'Birth year':f==='sire'?'Sire':'Dam')});return false}
+  return true;
+ }).sort((a,b)=>(a.sale_year??Infinity)-(b.sale_year??Infinity)||horseKey(a).localeCompare(horseKey(b),undefined,{numeric:true}));
+ const sold=appearances.filter(h=>status(h)==='Sold'&&h.sale_year!==undefined);
+ const first=sold[0],last=sold.at(-1);
+ // A year alone cannot establish the order of two sales within that year.
+ const change=first&&last&&first.sale_year!<last.sale_year!&&first.amount_usd!>0&&
+  sold.filter(h=>h.sale_year===first.sale_year).length===1&&sold.filter(h=>h.sale_year===last.sale_year).length===1?
+  {first,last,amount:last.amount_usd!-first.amount_usd!,percent:(last.amount_usd!/first.amount_usd!-1)*100}:null;
+ return {identifiable:true,appearances,conflicts,change};
+}
