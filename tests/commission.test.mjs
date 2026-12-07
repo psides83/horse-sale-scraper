@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
 import {commissionEstimate,commissionStats} from '../lib/analytics.ts';
 const horse=(amount_usd,extra={})=>({amount_usd,rna:false,withdrawn:false,seller_commission_rate:.08,...extra});
 test('8% commission on a $100,000 sale leaves $92,000 seller proceeds',()=>{
@@ -17,4 +18,15 @@ test('empty samples, zero commission and invalid rates are handled without fabri
  assert.equal(commissionEstimate(horse(100,{seller_commission_rate:0})).proceeds,100);
  for(const rate of [-.1,1.1,NaN,Infinity])assert.equal(commissionEstimate(horse(100,{seller_commission_rate:rate})),null);
  assert.equal(commissionEstimate(horse(100.99)).commission,8.08);
+});
+test('verified non-Western sales retain their rates and sources through future imports',()=>{
+ const registry=JSON.parse(readFileSync(new URL('../data/sales.json',import.meta.url)));
+ const manifest=JSON.parse(readFileSync(new URL('../scripts/additional_sales.json',import.meta.url)));
+ for(const id of ['nrha-2026','pink-buckle-2026','ruby-buckle-2026']){
+  const event=registry.find(e=>e.id===id),definition=manifest.find(e=>e.id===id);
+  assert.equal(event.seller_commission_rate,.08);
+  assert.match(event.seller_commission_source,/^https:\/\//);
+  for(const field of ['seller_commission_rate','seller_commission_source','seller_commission_note','consignment_fee_usd'])assert.equal(event[field],definition[field]);
+  assert.equal(commissionEstimate(horse(100000,{seller_commission_rate:event.seller_commission_rate})).proceeds,92000);
+ }
 });

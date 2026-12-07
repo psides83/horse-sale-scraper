@@ -60,7 +60,8 @@ Open http://127.0.0.1:3000. Node.js 22+ recommended.
 Age is 2026 minus birth year, following January 1 horse age conventions. Embryos
 are separate. Sold statistics exclude RNA bids, withdrawals, and unreported lots.
 Clearance is sold / (sold + RNA), so it reflects reported outcomes only. Data is a
-snapshot, not a live feed. No buyer fees or commissions are included.
+snapshot, not a live feed. Market prices are gross. Separate seller proceeds
+estimates deduct configured commissions, before consignment fees and other expenses.
 
 The scraper now extracts descriptions and pedigrees from their own HTML elements
 to avoid confusing consignor numbers or parenthesized agent names with horse data.
@@ -302,7 +303,7 @@ These commands have already populated `data/` for 2026. Imported snapshots are r
 - `$0` with PASS OUT is unsold, represented as RNA with no published bid amount. OUT OF SALE means withdrawn. No `$0` sold transactions are inferred. Original result fields and outcome text are retained.
 - QData catalogs enrich missing pedigree and color only when the lot name and available parent names agree with final results. Final results take priority; conflicting presale data remain available under `catalog_fields`. Missing dams, maternal grandsires, and birth years remain unknown. DOB `9999` is treated as a placeholder. Foals in utero have explicit embryo classification, even when a source labels them mare or assigns the current sale year.
 - Ruby Buckle 2026 hip 45 is the explicitly reviewed replacement **Que Paso**. The withdrawn **R Diva** entry is preserved in `superseded_lots`. The exception checks both names and outcomes; all other duplicate hips fail the import.
-- Commission rates are sale-specific. The 8% Western Bloodstock seller commission is **not** applied automatically to NRHA or either Buckle event.
+- Commission rates are sale-specific and verified independently. For 2026, [NRHA’s official sale information](https://nrha.com/breeders/) lists 8% commission across all four horse-sale sessions plus a $600 consignment fee. The [Pink Buckle](https://pinkbuckle.thesalecompany.org/) and [Ruby Buckle](https://rubybuckle.thesalecompany.org/) 2026 consignment agreements each list 8% sales commission plus a $750 consignment fee, and separately list an 8% repurchase fee. These three events now have `seller_commission_rate: 0.08`, with source URLs, fee metadata, and explanatory notes in both the registry and import manifest. Proceeds estimates deduct sold-lot commission only; flat consignment fees, repurchase fees, and other expenses are excluded. Rates were checked December 6, 2026; do not carry them into another year without checking that year’s terms.
 
 Official sources: [NRHA Markel](https://nrhafuturity.com/sales/), [Pink Buckle results](https://pinkbuckle.com/horse-sale/1499/sale-results-by-hip), [Ruby Buckle results](https://therubybuckle.com/horse-sale/SOS/1414/sale-results-by-hip).
 

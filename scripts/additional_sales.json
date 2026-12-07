@@ -14,7 +14,11 @@
       "name",
       "consignor"
     ],
-    "coverage_note": "Horse-sale sessions only; donated stallion breeding services excluded. Dam sire and color are not published in the results export."
+    "coverage_note": "Horse-sale sessions only; donated stallion breeding services excluded. Dam sire and color are not published in the results export.",
+    "seller_commission_rate": 0.08,
+    "seller_commission_source": "https://nrha.com/breeders/",
+    "seller_commission_note": "2026 NRHA Markel Futurity Sales: 8% seller commission in all four horse-sale sessions, plus a $600 consignment fee. Estimates deduct commission only; consignment fees and other charges are excluded.",
+    "consignment_fee_usd": 600
   },
   {
     "id": "pink-buckle-2026",
@@ -33,7 +37,11 @@
       "consignor"
     ],
     "coverage_note": "Official results take precedence over presale catalog. PASS OUT is unsold; OUT OF SALE is withdrawn. Pedigree enrichment requires matching identity and parents.",
-    "catalog_title": "Pink Buckle Sale 2026"
+    "catalog_title": "Pink Buckle Sale 2026",
+    "seller_commission_rate": 0.08,
+    "seller_commission_source": "https://pinkbuckle.thesalecompany.org/",
+    "seller_commission_note": "2026 consignment agreement: 8% sales commission, plus a $750 consignment fee. Also lists an 8% repurchase fee. Estimates cover sold-lot commission only; consignment fees, repurchase fees, and other charges are excluded.",
+    "consignment_fee_usd": 750
   },
   {
     "id": "ruby-buckle-2026",
@@ -58,6 +66,10 @@
         "replacement_name": "Que Paso"
       }
     },
-    "catalog_title": "Ruby Buckle Select Sale 2026"
+    "catalog_title": "Ruby Buckle Select Sale 2026",
+    "seller_commission_rate": 0.08,
+    "seller_commission_source": "https://rubybuckle.thesalecompany.org/",
+    "seller_commission_note": "2026 consignment agreement: 8% sales commission, plus a $750 consignment fee. Also lists an 8% repurchase fee. Estimates cover sold-lot commission only; consignment fees, repurchase fees, and other charges are excluded.",
+    "consignment_fee_usd": 750
   }
 ]
