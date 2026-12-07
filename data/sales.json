@@ -8,7 +8,8 @@
     "source": "https://westernbloodstock.com/consignor-fut/",
     "file": "ncha-2026-sale.json",
     "last_scraped": "2026-12-07T01:58:59+00:00",
-    "refresh_status": "active"
+    "refresh_status": "active",
+    "seller_commission_rate": 0.08
   },
   {
     "id": "nrcha-2026",
@@ -19,6 +20,7 @@
     "source": "https://westernbloodstock.com/consignor-nrc/",
     "file": "nrcha-2026-sale.json",
     "last_scraped": "2026-12-05",
-    "refresh_status": "complete"
+    "refresh_status": "complete",
+    "seller_commission_rate": 0.08
   }
 ]

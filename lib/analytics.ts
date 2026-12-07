@@ -1,4 +1,4 @@
-export type Horse = {id:string; sale:string; event_id?:string; sale_year?:number; discipline?:string; name:string|null; consignor:string|null; catalog_url:string|null; description:string|null; year:number|null; color:string|null; sex:string|null; pedigree:string|null; sire:string|null; dam:string|null; dam_sire:string|null; sale_result:string|null; amount_usd:number|null; rna:boolean; withdrawn:boolean; card_text:string};
+export type Horse = {id:string; sale:string; event_id?:string; sale_year?:number; discipline?:string; seller_commission_rate?:number; name:string|null; consignor:string|null; catalog_url:string|null; description:string|null; year:number|null; color:string|null; sex:string|null; pedigree:string|null; sire:string|null; dam:string|null; dam_sire:string|null; sale_result:string|null; amount_usd:number|null; rna:boolean; withdrawn:boolean; card_text:string};
 export const status=(h:Horse)=>h.withdrawn?'Withdrawn':h.rna?'RNA':h.amount_usd!==null?'Sold':'Unreported';
 export const age=(h:Horse)=>h.name?.toUpperCase()==='EMBRYO'?'Embryo':h.year===null?'Unknown':h.year>(h.sale_year??2026)?'Unknown':String((h.sale_year??2026)-h.year);
 export const money=(v:number)=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(v);
@@ -54,4 +54,19 @@ export function comparableCandidates(subject:Horse,horses:Horse[],criteria:Compa
   return (Object.keys(criteria) as (keyof ComparableCriteria)[]).every(k=>!criteria[k]||matches[k]);
  }).map(h=>{const matches=comparableTraits(subject,h);return {horse:h,matches,score:Object.values(matches).filter(Boolean).length}})
  .sort((a,b)=>b.score-a.score||horseKey(a.horse).localeCompare(horseKey(b.horse),undefined,{numeric:true}));
+}
+
+/** Estimates apply only to completed sales with an explicitly configured rate. */
+export function commissionEstimate(h:Horse){
+ const rate=h.seller_commission_rate;
+ if(status(h)!=='Sold'||rate===undefined||!Number.isFinite(rate)||rate<0||rate>1)return null;
+ const commission=Math.round(h.amount_usd!*rate*100)/100;
+ return {rate,commission,proceeds:Math.round((h.amount_usd!-commission)*100)/100};
+}
+export function commissionStats(horses:Horse[]){
+ const sold=horses.filter(h=>status(h)==='Sold');
+ const covered=sold.flatMap(h=>{const estimate=commissionEstimate(h);return estimate?[{horse:h,...estimate}]:[]});
+ const proceeds=covered.map(h=>h.proceeds).sort((a,b)=>a-b);
+ const total=proceeds.reduce((a,b)=>a+b,0);
+ return {sold:sold.length,covered:covered.length,unknown:sold.length-covered.length,gross:covered.reduce((a,h)=>a+h.horse.amount_usd!,0),commission:covered.reduce((a,h)=>a+h.commission,0),proceeds:total,average:proceeds.length?total/proceeds.length:null,median:proceeds.length?(proceeds[Math.floor((proceeds.length-1)/2)]+proceeds[Math.floor(proceeds.length/2)])/2:null};
 }
