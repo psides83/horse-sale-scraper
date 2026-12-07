@@ -53,6 +53,9 @@ class SaleSelectionTests(unittest.TestCase):
             with patch("scripts.refresh_sales.ROOT", root), patch("scripts.refresh_sales.fetch", return_value=html) as fetch, patch("sys.argv", ["refresh_sales.py", "--event", "all-active"]):
                 main()
             fetch.assert_called_once_with(events[0]["source"])
+            refreshed = json.loads((data / 'ncha-2026.json').read_text())
+            self.assertEqual(refreshed['ncha-2026:1']['hip'], '1')
+            self.assertEqual(refreshed['ncha-2026:1']['event_id'], 'ncha-2026')
             self.assertEqual((data / "nrcha-2026.json").read_text(), original)
             updated = json.loads((data / "sales.json").read_text())
             self.assertEqual(updated[1], events[1])

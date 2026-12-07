@@ -1,0 +1,149 @@
+[
+  {
+    "id": "ncha-2024",
+    "series": "NCHA",
+    "name": "NCHA Futurity Sales",
+    "year": 2024,
+    "discipline": "Cutting",
+    "source": "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+    "file": "ncha-2024-sale.json",
+    "refresh_status": "complete",
+    "seller_commission_rate": 0.08,
+    "source_kind": "qhn_historical",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2342&uid=58ed3665-e01f-435f-97e9-51b139c4b7a8",
+    "catalog_capture_file": "history-ncha24-catalog.html",
+    "expected_catalog_count": 1047,
+    "expected_result_count": 1047,
+    "articles": [
+      {
+        "capture_file": "qhn-ncha24-cutting.html",
+        "url": "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+        "title": "RESULTS: 2024 Western Bloodstock NCHA Futurity Cutting Horse Sale"
+      },
+      {
+        "capture_file": "qhn-ncha24-preferred-i.html",
+        "url": "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-i/",
+        "title": "RESULTS: 2024 Western Bloodstock NCHA Futurity Preferred Breeders Sale Session I"
+      },
+      {
+        "capture_file": "qhn-ncha24-preferred-ii.html",
+        "url": "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-ii-rocking-p-production-sale/",
+        "title": "RESULTS: 2024 Western Bloodstock NCHA Futurity Preferred Breeders Sale Session II & Rocking P Production Sale"
+      },
+      {
+        "capture_file": "qhn-ncha24-preferred-iii.html",
+        "url": "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-iii/",
+        "title": "RESULTS: 2024 Western Bloodstock NCHA Futurity Preferred Breeders Sale Session III"
+      },
+      {
+        "capture_file": "qhn-ncha24-preferred-iv.html",
+        "url": "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-iv/",
+        "title": "RESULTS: 2024 Western Bloodstock NCHA Futurity Preferred Breeders Sale Session IV"
+      },
+      {
+        "capture_file": "qhn-ncha24-two-year-i.html",
+        "url": "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-2-year-old-sales-session-i/",
+        "title": "RESULTS: 2024 Western Bloodstock NCHA Futurity 2-Year-Old Sales Session I"
+      },
+      {
+        "capture_file": "qhn-ncha24-two-year-ii.html",
+        "url": "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-2-year-old-sales-session-ii/",
+        "title": "RESULTS: 2024 Western Bloodstock NCHA Futurity 2-Year-Old Sales Session II"
+      }
+    ]
+  },
+  {
+    "id": "nrcha-2024",
+    "series": "NRCHA",
+    "name": "NRCHA Snaffle Bit Futurity Sales",
+    "year": 2024,
+    "discipline": "Reined cow horse",
+    "source": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
+    "file": "nrcha-2024-sale.json",
+    "refresh_status": "complete",
+    "seller_commission_rate": 0.08,
+    "source_kind": "qhn_historical",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2316&uid=",
+    "catalog_capture_file": "history-nrcha24-catalog.html",
+    "expected_catalog_count": 256,
+    "expected_result_count": 256,
+    "articles": [
+      {
+        "capture_file": "qhn-nrcha24.html",
+        "url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
+        "title": "SALE RESULTS: Western Bloodstock NRCHA Snaffle Bit Futurity Sales 2024"
+      }
+    ]
+  },
+  {
+    "id": "ncha-2025",
+    "series": "NCHA",
+    "name": "NCHA Futurity Sales",
+    "year": 2025,
+    "discipline": "Cutting",
+    "source": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+    "file": "ncha-2025-sale.json",
+    "refresh_status": "complete",
+    "seller_commission_rate": 0.08,
+    "source_kind": "qhn_historical",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2681&uid=",
+    "catalog_capture_file": "history-ncha25",
+    "expected_catalog_count": 1061,
+    "expected_result_count": 1030,
+    "articles": [
+      {
+        "capture_file": "qhn-ncha25-cutting.html",
+        "url": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+        "title": "RESULTS: 2025 Western Bloodstock NCHA Futurity Cutting Horse Sale"
+      },
+      {
+        "capture_file": "qhn-ncha25-preferred-i-ii.html",
+        "url": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-i-and-ii/",
+        "title": "RESULTS: 2025 Western Bloodstock NCHA Futurity Preferred Breeders Sale \u2013 Session I and II"
+      },
+      {
+        "capture_file": "qhn-ncha25-preferred-iii-iv.html",
+        "url": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-iii-and-iv/",
+        "title": "RESULTS: 2025 Western Bloodstock NCHA Futurity Preferred Breeders Sale \u2013 Session III and IV"
+      },
+      {
+        "capture_file": "qhn-ncha25-two-year.html",
+        "url": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-2-year-old-sales/",
+        "title": "RESULTS: 2025 Western Bloodstock NCHA Futurity 2-Year-Old Sales"
+      }
+    ]
+  },
+  {
+    "id": "nrcha-2025",
+    "series": "NRCHA",
+    "name": "NRCHA Snaffle Bit Futurity Sales",
+    "year": 2025,
+    "discipline": "Reined cow horse",
+    "source": "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-futurity-select-2-year-old-sale/",
+    "file": "nrcha-2025-sale.json",
+    "refresh_status": "complete",
+    "seller_commission_rate": 0.08,
+    "source_kind": "qhn_historical",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2654&uid=",
+    "catalog_capture_file": "history-nrcha25-catalog.html",
+    "expected_catalog_count": 251,
+    "expected_result_count": 251,
+    "articles": [
+      {
+        "capture_file": "qhn-nrcha25-select.html",
+        "url": "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-futurity-select-2-year-old-sale/",
+        "title": "RESULTS: 2025 Western Bloodstock NRCHA Snaffle Bit Futurity Select 2-Year-Old Sale"
+      },
+      {
+        "capture_file": "qhn-nrcha25-yearling-i.html",
+        "url": "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-yearling-and-broodmare-sale-session-i/",
+        "title": "RESULTS: 2025 Western Bloodstock NRCHA Snaffle Bit Yearling and Broodmare Sale | Session I"
+      },
+      {
+        "capture_file": "qhn-nrcha25-yearling-ii.html",
+        "url": "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-yearling-and-broodmare-sale-session-ii/",
+        "title": "RESULTS: 2025 Western Bloodstock NRCHA Snaffle Bit Yearling and Broodmare Sale | Session II"
+      }
+    ]
+  }
+]

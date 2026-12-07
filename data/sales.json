@@ -22,5 +22,296 @@
     "last_scraped": "2026-12-05",
     "refresh_status": "complete",
     "seller_commission_rate": 0.08
+  },
+  {
+    "id": "nrha-2026",
+    "series": "NRHA Markel",
+    "name": "NRHA Markel Futurity Sales",
+    "year": 2026,
+    "discipline": "Reining",
+    "source": "https://nrhafuturity.com/sales/",
+    "results_source": "https://docs.google.com/spreadsheets/d/1-6L7hIlJTKo_xhYJofCHPUtcXFiu8eHBVrndt52Kphs/export?format=csv",
+    "source_kind": "nrha_csv",
+    "file": "nrha-2026-sale.json",
+    "refresh_status": "complete",
+    "required_fields": [
+      "name",
+      "consignor"
+    ],
+    "coverage_note": "Horse-sale sessions only; donated stallion breeding services excluded. Dam sire and color are not published in the results export.",
+    "last_scraped": "2026-12-07T02:53:42+00:00"
+  },
+  {
+    "id": "pink-buckle-2026",
+    "series": "Pink Buckle",
+    "name": "Pink Buckle Stallion Owners Select Sale",
+    "year": 2026,
+    "discipline": "Barrel racing",
+    "source": "https://pinkbuckle.com/horse-sale/1499/sale-results-by-hip",
+    "results_source": "https://cdn.pinkbuckle.com/production/page_contents/1791822374_2026-pink-buckle-full-sale-results-final.pdf",
+    "catalog_source": "https://catalogs.robinglenn.com/Account/SalePreview?catID=3064&uid=dc1bb634-6c7c-4436-898a-93e0020c28d7",
+    "source_kind": "buckle_pdf",
+    "file": "pink-buckle-2026-sale.json",
+    "refresh_status": "complete",
+    "required_fields": [
+      "name",
+      "consignor"
+    ],
+    "coverage_note": "Official results take precedence over presale catalog. PASS OUT is unsold; OUT OF SALE is withdrawn. Pedigree enrichment requires matching identity and parents.",
+    "last_scraped": "2026-12-07T02:53:43+00:00",
+    "catalog_title": "Pink Buckle Sale 2026"
+  },
+  {
+    "id": "ruby-buckle-2026",
+    "series": "Ruby Buckle",
+    "name": "Ruby Buckle Stallion Owners Select Sale",
+    "year": 2026,
+    "discipline": "Barrel racing",
+    "source": "https://therubybuckle.com/horse-sale/SOS/1414/sale-results-by-hip",
+    "results_source": "https://cdn.pinkbuckle.com/production/page_contents/1778076272_sale-results-by-hip.pdf",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2910&uid=dc1bb634-6c7c-4436-898a-93e0020c28d71",
+    "source_kind": "buckle_pdf",
+    "file": "ruby-buckle-2026-sale.json",
+    "refresh_status": "complete",
+    "required_fields": [
+      "name",
+      "consignor"
+    ],
+    "coverage_note": "Official results take precedence over presale catalog. Results do not publish dams; unmatched lots retain unknown dam rather than an inferred pedigree. Hip 45 uses replacement Que Paso; withdrawn R Diva is preserved in source history.",
+    "replacements": {
+      "45": {
+        "withdrawn_name": "R Diva",
+        "replacement_name": "Que Paso"
+      }
+    },
+    "last_scraped": "2026-12-07T02:53:45+00:00",
+    "catalog_title": "Ruby Buckle Select Sale 2026"
+  },
+  {
+    "id": "ncha-2024",
+    "series": "NCHA",
+    "name": "NCHA Futurity Sales",
+    "year": 2024,
+    "discipline": "Cutting",
+    "source": "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+    "file": "ncha-2024-sale.json",
+    "refresh_status": "complete",
+    "seller_commission_rate": 0.08,
+    "source_kind": "qhn_historical",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2342&uid=58ed3665-e01f-435f-97e9-51b139c4b7a8",
+    "coverage_status": "catalog-reconciled",
+    "coverage_note": "1,047 published results reconciled against 1,047 catalog entries. Consignor attribution is unknown for 29 lots where the combined consignor/buyer text could not be verified against the catalog. Result articles take precedence over presale catalog names and pedigrees; source text is retained.",
+    "coverage": {
+      "catalog_lots": 1047,
+      "published_results": 1047,
+      "unreported_hips": [],
+      "unknown_consignors": 29
+    },
+    "results_sources": [
+      "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+      "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-i/",
+      "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-ii-rocking-p-production-sale/",
+      "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-iii/",
+      "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-iv/",
+      "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-2-year-old-sales-session-i/",
+      "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-2-year-old-sales-session-ii/"
+    ],
+    "source_captures": [
+      {
+        "url": "https://catalogs.robinglenn.com/account/SalePreview?catID=2342&uid=58ed3665-e01f-435f-97e9-51b139c4b7a8",
+        "sha256": "8ec179ed913ae87c470b9a297b93d1ba8f48a228569bc9eae275c6930660468e"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+        "sha256": "8086fd84bcd79bc4243d8046afaf3d6f84022d1e1d5c9316d464807de3803998"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-i/",
+        "sha256": "b4af7726e02ac44d2c9bd99bf46b2f9113213b8bed6e0c492beff5870b962561"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-ii-rocking-p-production-sale/",
+        "sha256": "267c6be5e0e687ecb7c7a03459ded00948f100780f02daf72bb6b99540639c63"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-iii/",
+        "sha256": "ed68b02515ecf80a38b1160336f6ddaea4562678c20780dcdc60696429875e58"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2025/01/results-2024-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-iv/",
+        "sha256": "8ba007bdaf57eb9d2980ca66b4d08b3f3f0b78e41b8632ee907b55a5ddd4b32f"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-2-year-old-sales-session-i/",
+        "sha256": "3bddbf08ec90f74481eae0139a4a1421f9e9ebbaf973f0ff0a40adb6735e4f30"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2024/12/results-2024-western-bloodstock-ncha-futurity-2-year-old-sales-session-ii/",
+        "sha256": "502053712d681cfa3e2ac9cabbaa859c06be2f11d0e41a6697d85b0226573f4f"
+      }
+    ],
+    "last_scraped": "2026-12-07T03:21:43+00:00"
+  },
+  {
+    "id": "nrcha-2024",
+    "series": "NRCHA",
+    "name": "NRCHA Snaffle Bit Futurity Sales",
+    "year": 2024,
+    "discipline": "Reined cow horse",
+    "source": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
+    "file": "nrcha-2024-sale.json",
+    "refresh_status": "complete",
+    "seller_commission_rate": 0.08,
+    "source_kind": "qhn_historical",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2316&uid=",
+    "coverage_status": "catalog-reconciled",
+    "coverage_note": "256 published results reconciled against 256 catalog entries. Consignor attribution is unknown for 14 lots where the combined consignor/buyer text could not be verified against the catalog. Result articles take precedence over presale catalog names and pedigrees; source text is retained.",
+    "coverage": {
+      "catalog_lots": 256,
+      "published_results": 256,
+      "unreported_hips": [],
+      "unknown_consignors": 14
+    },
+    "results_sources": [
+      "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/"
+    ],
+    "source_captures": [
+      {
+        "url": "https://catalogs.robinglenn.com/account/SalePreview?catID=2316&uid=",
+        "sha256": "80f4eb9cbc41855b9f177796223724b93e6ff85d87a5acd849e18e8490a7ac10"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
+        "sha256": "3420715a965ceda1e1d5400f19d34977bee87a6fc501e65ea3d60c4424b4cc54"
+      }
+    ],
+    "last_scraped": "2026-12-07T03:21:43+00:00"
+  },
+  {
+    "id": "ncha-2025",
+    "series": "NCHA",
+    "name": "NCHA Futurity Sales",
+    "year": 2025,
+    "discipline": "Cutting",
+    "source": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+    "file": "ncha-2025-sale.json",
+    "refresh_status": "complete",
+    "seller_commission_rate": 0.08,
+    "source_kind": "qhn_historical",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2681&uid=",
+    "coverage_status": "partial",
+    "coverage_note": "1,030 published results reconciled against 1,061 catalog entries. Partial results: 31 catalog-only lots have unknown outcomes and birth years. Totals and year-over-year comparisons are incomplete. Result articles take precedence over presale catalog names and pedigrees; source text is retained.",
+    "coverage": {
+      "catalog_lots": 1061,
+      "published_results": 1030,
+      "unreported_hips": [
+        "2100",
+        "2101",
+        "2102",
+        "2103",
+        "2104",
+        "2105",
+        "2106",
+        "2107",
+        "2108",
+        "2109",
+        "2110",
+        "2111",
+        "2112",
+        "2113",
+        "2114",
+        "2115",
+        "2116",
+        "2117",
+        "2118",
+        "2119",
+        "2120",
+        "2121",
+        "2122",
+        "2123",
+        "2124",
+        "2125",
+        "2126",
+        "2127",
+        "2128",
+        "2129",
+        "2130"
+      ],
+      "unknown_consignors": 0
+    },
+    "results_sources": [
+      "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+      "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-i-and-ii/",
+      "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-iii-and-iv/",
+      "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-2-year-old-sales/"
+    ],
+    "source_captures": [
+      {
+        "url": "https://catalogs.robinglenn.com/account/SalePreview?catID=2681&uid=",
+        "sha256": "2b8f26431f7fc9d0edd4fe588ac0be6c1622ec919ded82f1db5b49d90268ae1e"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-cutting-horse-sale/",
+        "sha256": "918f242e55e92b67c63c85c5254dfe466df16f2e2efd22a86f4ade6e68b907f4"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-i-and-ii/",
+        "sha256": "c733b0790294fb3644399a086da47aca961c55c0352b7a9b560be135f5b30925"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-preferred-breeders-sale-session-iii-and-iv/",
+        "sha256": "f32a060f7674024aac3672aba80b91802c0ba948fb2915a4a064d2b6ca8b0e9a"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2026/02/results-2025-western-bloodstock-ncha-futurity-2-year-old-sales/",
+        "sha256": "6fc618adba63449a60af47d33b5f31cccc4358b5b3a72ebae6084c424f2511a8"
+      }
+    ],
+    "last_scraped": "2026-12-07T03:21:43+00:00"
+  },
+  {
+    "id": "nrcha-2025",
+    "series": "NRCHA",
+    "name": "NRCHA Snaffle Bit Futurity Sales",
+    "year": 2025,
+    "discipline": "Reined cow horse",
+    "source": "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-futurity-select-2-year-old-sale/",
+    "file": "nrcha-2025-sale.json",
+    "refresh_status": "complete",
+    "seller_commission_rate": 0.08,
+    "source_kind": "qhn_historical",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2654&uid=",
+    "coverage_status": "catalog-reconciled",
+    "coverage_note": "251 published results reconciled against 251 catalog entries. Result articles take precedence over presale catalog names and pedigrees; source text is retained.",
+    "coverage": {
+      "catalog_lots": 251,
+      "published_results": 251,
+      "unreported_hips": [],
+      "unknown_consignors": 0
+    },
+    "results_sources": [
+      "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-futurity-select-2-year-old-sale/",
+      "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-yearling-and-broodmare-sale-session-i/",
+      "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-yearling-and-broodmare-sale-session-ii/"
+    ],
+    "source_captures": [
+      {
+        "url": "https://catalogs.robinglenn.com/account/SalePreview?catID=2654&uid=",
+        "sha256": "5f1bf302a2ece7cd26210bf81f0f96858ab806d07676dcaf6c7637314ffbb4ec"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-futurity-select-2-year-old-sale/",
+        "sha256": "4b3f7d824ff4458f063cbafe44d1065f954d7c87704af6dfd6f3f7661fb50a9f"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-yearling-and-broodmare-sale-session-i/",
+        "sha256": "e4c42abbf0c5c7af1dd4131111b6bcd697068c9d0ad4548b5678ffaa678d76cf"
+      },
+      {
+        "url": "https://www.quarterhorsenews.com/2026/11/results-2025-western-bloodstock-nrcha-snaffle-bit-yearling-and-broodmare-sale-session-ii/",
+        "sha256": "bc1b0cdd6848abb9f440e7468c571a35e55598553430f482aa0c46bbc7ffb6c1"
+      }
+    ],
+    "last_scraped": "2026-12-07T03:21:44+00:00"
   }
 ]

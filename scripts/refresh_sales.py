@@ -12,6 +12,8 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from scrape import parse_catalog
+from scripts.sale_adapters import scrape_external
+from record_ids import identify_records
 
 
 def select_events(events, selection):
@@ -52,7 +54,7 @@ def fetch(url):
                 browser.close()
 
 
-def validate(records, previous):
+def validate(records, previous, required_fields=None):
     if not records:
         raise ValueError("Refusing an empty catalog")
     if previous and len(records) < len(previous) * .8:
@@ -60,7 +62,8 @@ def validate(records, previous):
     for lot_id, horse in records.items():
         if horse["id"] != lot_id:
             raise ValueError("Lot ID mismatch")
-        missing = [k for k in ("name", "consignor", "description", "pedigree", "year") if not horse.get(k)]
+        required = required_fields if required_fields is not None else ("name", "consignor", "description", "pedigree", "year")
+        missing = [k for k in required if not horse.get(k)]
         if not horse["withdrawn"] and missing:
             raise ValueError(f"Missing core fields on hip {lot_id}: {', '.join(missing)}")
     old_results = sum(h.get("sale_result") is not None for h in previous.values())
@@ -76,8 +79,11 @@ def main():
     args = parser.parse_args()
     registry_path = ROOT / "data" / "sales.json"
     events = json.loads(registry_path.read_text())
+    candidates_path = ROOT / 'scripts' / 'additional_sales.json'
+    candidates = json.loads(candidates_path.read_text()) if candidates_path.exists() else []
+    new_event = next((e for e in candidates if e['id'] == args.event and not any(old['id'] == e['id'] for old in events)), None)
     try:
-        chosen = select_events(events, args.event)
+        chosen = [new_event] if new_event else select_events(events, args.event)
     except ValueError as error:
         parser.error(str(error))
     if not chosen:
@@ -93,6 +99,14 @@ def main():
             raise ValueError("Invalid data filename")
         destination = ROOT / "data" / event["file"]
         previous = json.loads(destination.read_text()) if destination.exists() else {}
+        if event.get('source_kind'):
+            if new_event and destination.exists():
+                raise ValueError('New event destination already exists; refusing to overwrite an unregistered historical file')
+            records = identify_records(scrape_external(event), event['id'])
+            validate(records, previous, event.get('required_fields'))
+            updates.append((destination, records))
+            print(f"Validated {event['id']}: {len(records)} lots")
+            continue
         html = fetch(event["source"])
         # The rolling source URL must still describe the registered sale year.
         class TextCollector(HTMLParser):
@@ -105,7 +119,7 @@ def main():
         source_year = re.search(r"Browse\s+the\s+(\d{4})\s+consignments", " ".join(collector.parts), re.I)
         if not source_year or int(source_year[1]) != event["year"]:
             raise ValueError(f"Source year does not match {event['id']}; preserve historical files and register the new event separately")
-        records = parse_catalog(html, event["source"])
+        records = identify_records(parse_catalog(html, event["source"]), event['id'])
         validate(records, previous)
         updates.append((destination, records))
         print(f"Validated {event['id']}: {len(records)} lots")
@@ -113,6 +127,8 @@ def main():
     stamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
     for event in chosen:
         event["last_scraped"] = stamp
+    if new_event:
+        events.append(new_event)
     for destination, records in updates:
         temporary = destination.with_suffix(".json.tmp")
         temporary.write_text(json.dumps(records, indent=2, ensure_ascii=False) + "\n")

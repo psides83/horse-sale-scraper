@@ -1,0 +1,63 @@
+[
+  {
+    "id": "nrha-2026",
+    "series": "NRHA Markel",
+    "name": "NRHA Markel Futurity Sales",
+    "year": 2026,
+    "discipline": "Reining",
+    "source": "https://nrhafuturity.com/sales/",
+    "results_source": "https://docs.google.com/spreadsheets/d/1-6L7hIlJTKo_xhYJofCHPUtcXFiu8eHBVrndt52Kphs/export?format=csv",
+    "source_kind": "nrha_csv",
+    "file": "nrha-2026-sale.json",
+    "refresh_status": "complete",
+    "required_fields": [
+      "name",
+      "consignor"
+    ],
+    "coverage_note": "Horse-sale sessions only; donated stallion breeding services excluded. Dam sire and color are not published in the results export."
+  },
+  {
+    "id": "pink-buckle-2026",
+    "series": "Pink Buckle",
+    "name": "Pink Buckle Stallion Owners Select Sale",
+    "year": 2026,
+    "discipline": "Barrel racing",
+    "source": "https://pinkbuckle.com/horse-sale/1499/sale-results-by-hip",
+    "results_source": "https://cdn.pinkbuckle.com/production/page_contents/1791822374_2026-pink-buckle-full-sale-results-final.pdf",
+    "catalog_source": "https://catalogs.robinglenn.com/Account/SalePreview?catID=3064&uid=dc1bb634-6c7c-4436-898a-93e0020c28d7",
+    "source_kind": "buckle_pdf",
+    "file": "pink-buckle-2026-sale.json",
+    "refresh_status": "complete",
+    "required_fields": [
+      "name",
+      "consignor"
+    ],
+    "coverage_note": "Official results take precedence over presale catalog. PASS OUT is unsold; OUT OF SALE is withdrawn. Pedigree enrichment requires matching identity and parents.",
+    "catalog_title": "Pink Buckle Sale 2026"
+  },
+  {
+    "id": "ruby-buckle-2026",
+    "series": "Ruby Buckle",
+    "name": "Ruby Buckle Stallion Owners Select Sale",
+    "year": 2026,
+    "discipline": "Barrel racing",
+    "source": "https://therubybuckle.com/horse-sale/SOS/1414/sale-results-by-hip",
+    "results_source": "https://cdn.pinkbuckle.com/production/page_contents/1778076272_sale-results-by-hip.pdf",
+    "catalog_source": "https://catalogs.robinglenn.com/account/SalePreview?catID=2910&uid=dc1bb634-6c7c-4436-898a-93e0020c28d71",
+    "source_kind": "buckle_pdf",
+    "file": "ruby-buckle-2026-sale.json",
+    "refresh_status": "complete",
+    "required_fields": [
+      "name",
+      "consignor"
+    ],
+    "coverage_note": "Official results take precedence over presale catalog. Results do not publish dams; unmatched lots retain unknown dam rather than an inferred pedigree. Hip 45 uses replacement Que Paso; withdrawn R Diva is preserved in source history.",
+    "replacements": {
+      "45": {
+        "withdrawn_name": "R Diva",
+        "replacement_name": "Que Paso"
+      }
+    },
+    "catalog_title": "Ruby Buckle Select Sale 2026"
+  }
+]

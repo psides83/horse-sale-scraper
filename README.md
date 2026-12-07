@@ -11,8 +11,9 @@ python3 scrape.py --url https://westernbloodstock.com/consignor-nrc/
 The first command saves `data/ncha-2026-sale.json`; the second saves
 `data/nrcha-2026-sale.json`.
 
-The JSON is an object keyed by hip/lot number. Each record also has that number
-as its string `id`. Fields include consignor, horse name, catalog link, description,
+The JSON is an object keyed by a globally unique sale-record ID, such as
+`ncha-2025:1001`. Each record stores that same string as `id`, its source lot
+number as `hip` (for example, `1001`), and its sale as `event_id`. Fields include consignor, horse name, catalog link, description,
 year, color, sex, full pedigree, sire, dam, dam's sire, original sale result,
 numeric USD amount, RNA flag, withdrawal flag, and the original card text.
 Video/photo badges and media are omitted. Missing values are `null`; an RNA flag
@@ -83,8 +84,14 @@ Requested GitHub repository name: `wester-performance-horse-sales`.
 
 Register each event in `data/sales.json` with a unique `id`, stable `series`,
 `name`, `year`, `discipline`, `source`, JSON `file`, and `last_scraped` date.
-The site loads every registered file automatically. IDs inside each JSON stay
-as hip numbers; browser identity includes the event ID to avoid collisions.
+The site loads every registered file automatically. Record IDs combine the event
+ID and hip, so the same hip in another sale or year cannot collide. IDs are stable
+across refreshes and name/result corrections. They identify sale appearances, not
+the horse across its lifetime. Tables, search, and dialogs use `hip`; CSV exports
+include both `id` and `hip`. Source parsers reconcile by hip internally, and all
+export commands apply `record_ids.identify_records` before saving. Superseded
+replacement entries have separate IDs ending in `:superseded:1`, etc. The new IDs
+match the previous browser keys, preserving existing favorites and comparisons.
 The age formula uses each event's sale year. Other providers may require a new
 HTML parser; registration alone supports the current Western Bloodstock format.
 
@@ -272,3 +279,62 @@ it. If they are incomplete, it tries the rendered browser response and validates
 that too. Validation errors list the missing fields and affected hip. No selected
 dataset is replaced until every selected sale passes validation. Workflow setup
 actions use v7 (Node 24 runtime) to avoid the Node 20 deprecation warning.
+
+## Additional sale sources
+
+The site now includes NRHA Markel Futurity Sales (reining), Pink Buckle, and Ruby Buckle (barrel racing), each as a separate 2026 event. The original Western Bloodstock events remain unchanged. New source adapters live in `scripts/sale_adapters.py`; annual source definitions live in `scripts/additional_sales.json`.
+
+Install scraper dependencies with `python -m pip install playwright pdfplumber==0.11.9`.
+To import an **unregistered** event once, run:
+
+```sh
+python scripts/refresh_sales.py --event nrha-2026
+python scripts/refresh_sales.py --event pink-buckle-2026
+python scripts/refresh_sales.py --event ruby-buckle-2026
+```
+
+These commands have already populated `data/` for 2026. Imported snapshots are registered as complete, so rerunning them fails without changing the saved data. `all-active` and the GitHub Actions dropdown continue to update only active sales; completed events are excluded. For a new annual sale, add a new event ID and year-specific source URLs, never reuse a historical event ID. `--dry-run` previews selection without fetching. A reviewed correction to a completed event requires explicitly setting its registry `refresh_status` to `active`, running that event alone, then marking it complete again.
+
+### Parsing and outcome rules
+
+- NRHA uses its publicly linked results CSV, preserves the horse-sale session and source fields, and excludes the NRHyA donation auction of stallion breeding services. Hip suffixes such as `482 A` normalize to `482A`. RNA prices remain unsold bids; OUT means withdrawn.
+- Buckle results use official, year-specific PDF files. Prices are extracted in PDF drawing order because long names overlap adjacent price cells. Imports must reconcile calculated sold gross against the PDF's published total. Displayed averages and medians are calculated from individual lots, rather than copied from source summary rows.
+- `$0` with PASS OUT is unsold, represented as RNA with no published bid amount. OUT OF SALE means withdrawn. No `$0` sold transactions are inferred. Original result fields and outcome text are retained.
+- QData catalogs enrich missing pedigree and color only when the lot name and available parent names agree with final results. Final results take priority; conflicting presale data remain available under `catalog_fields`. Missing dams, maternal grandsires, and birth years remain unknown. DOB `9999` is treated as a placeholder. Foals in utero have explicit embryo classification, even when a source labels them mare or assigns the current sale year.
+- Ruby Buckle 2026 hip 45 is the explicitly reviewed replacement **Que Paso**. The withdrawn **R Diva** entry is preserved in `superseded_lots`. The exception checks both names and outcomes; all other duplicate hips fail the import.
+- Commission rates are sale-specific. The 8% Western Bloodstock seller commission is **not** applied automatically to NRHA or either Buckle event.
+
+Official sources: [NRHA Markel](https://nrhafuturity.com/sales/), [Pink Buckle results](https://pinkbuckle.com/horse-sale/1499/sale-results-by-hip), [Ruby Buckle results](https://therubybuckle.com/horse-sale/SOS/1414/sale-results-by-hip).
+
+### Next source candidates (not included in dashboard totals)
+
+| Sale | Discipline | Source assessment |
+| --- | --- | --- |
+| [The Horse Sale at Rancho Rio](https://thehorsesaleatranchorio.com/results) | Team roping | Official archive links CCI results. Its 2026 CCI page lists 65 amounts totaling $3,577,000, whereas the organizer reports 46 sold and roughly $2.77M. Do not interpret every CCI amount as a completed sale; lot-level sold/RNA reconciliation is still needed. |
+| [Old West Futurities](https://www.oldwest.com/pages/2026-horse-sale-results) | Rope-horse prospects | Publishes totals separately for sold and owner-retained horses across Guthrie, Heber City and Amarillo. Lot-level outcomes must be obtained and matched to catalogs; owner-retained bids must not become gross sales. |
+| [Full House Horse Sale](https://fullhousehorsesale.com/results) | Team roping, tie-down/breakaway, barrels, ranch | Publishes 2026 results as an image. Requires reviewed OCR and catalog joins before reliable lot-level ingestion. |
+| [Triangle Horse Sales](https://trianglehorsesales.net/category/news/) | Mixed western performance / rope horses | Official catalog and sale summaries found. Still need complete lot-level outcome files rather than selecting only high sellers from recap articles. |
+
+These are candidate sources, not claims of equivalent market coverage or a ranking of sale size. Calf/tie-down-specific coverage is still outstanding; mixed-event horses should not be labeled calf horses without an explicit per-lot discipline source.
+
+### Historical NCHA and NRCHA results
+
+Completed 2024 and 2025 events are registered separately from the current sales. The importer and source manifest are `scripts/historical_sales.py` and `scripts/historical_sales.json`. Quarter Horse News hip-by-hip results are reconciled by hip against the corresponding QData catalogs. Article titles must identify the sale year, all result rows must parse, duplicate hips are rejected, and expected catalog/result counts must match before any selected event is written. High-seller rows recover two lots omitted from the main lists; overlapping highlight prices must agree with the main results.
+
+| Event | Catalog lots | Published result rows | Coverage |
+| --- | ---: | ---: | --- |
+| NCHA 2024 | 1,047 | 1,047 | All catalog hips reconciled |
+| NRCHA 2024 | 256 | 256 | All catalog hips reconciled |
+| NCHA 2025 | 1,061 | 1,030 | Partial: hips 2100–2130 have catalog details but no retrieved results |
+| NRCHA 2025 | 251 | 251 | All catalog hips reconciled |
+
+Catalog reconciliation means every catalog hip has a published row; it does not independently certify the auctioneer's final settlement records. Original result text, per-lot source URLs, catalog fields, and SHA-256 hashes of the retrieved source captures are retained. Historical buyer/consignor fields share a column in some sources: consignor attribution is populated only when the catalog horse name and parents match; ambiguous attribution stays unknown. Published result names and pedigrees take precedence over the presale catalog. Malformed birth years remain unknown. NCHA 2025's 31 missing outcomes remain **Unreported**, with null prices and birth years, rather than inferred sales or withdrawals. Its gross and year-over-year comparisons are incomplete; the dashboard displays the coverage warning.
+
+One-time import (never overwrites an existing completed event):
+
+```sh
+python3 scripts/historical_sales.py --event ncha-2024 --dry-run
+python3 scripts/historical_sales.py --event ncha-2024
+```
+
+The article host may reject automated HTTP requests. If so, open the public articles normally and save their article HTML plus the catalog HTML under the capture filenames in the manifest. Supply that directory with `--source-dir /path/to/captures`. Validation is identical for saved captures and direct downloads; blocked requests fail without changing data. Full copyrighted articles are not stored in the repository. Completed historical events are excluded from the annual refresh workflow.

@@ -8,6 +8,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlparse
 from urllib.request import Request, urlopen
+from record_ids import identify_records
 
 URL = "https://westernbloodstock.com/consignor-fut/"
 OUTPUT_NAMES = {
@@ -176,6 +177,7 @@ def main():
     ap.add_argument("--url", default=URL)
     ap.add_argument("--html", type=Path, help="Parse a saved HTML page instead of fetching the website")
     ap.add_argument("--output", type=Path, help="Destination JSON path; defaults to the sale-specific filename in data/")
+    ap.add_argument("--event-id", help="Stable registry event ID; defaults to the output filename without -sale.json")
     args = ap.parse_args()
     if args.output is None:
         filename = OUTPUT_NAMES.get(urlparse(args.url).path.rstrip("/"), "consignments.json")
@@ -186,7 +188,10 @@ def main():
         request = Request(args.url, headers={"User-Agent": "HorseSaleScraper/1.0", "Accept": "text/html"})
         with urlopen(request, timeout=60) as response:
             html = response.read().decode(response.headers.get_content_charset() or "utf-8")
-    records = parse_catalog(html, args.url)
+    event_id = args.event_id or args.output.stem.removesuffix('-sale')
+    if not args.event_id and not re.fullmatch(r'.+-\d{4}', event_id):
+        ap.error('Supply --event-id when the output filename does not identify a sale and year')
+    records = identify_records(parse_catalog(html, args.url), event_id)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.output.with_suffix(".json.tmp")
     temporary.write_text(json.dumps(records, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
