@@ -1,5 +1,6 @@
 """Stable identities for sale appearances, separate from source hip numbers."""
 import re
+from name_formatting import normalize_record_names
 
 
 def identify_records(records, event_id):
@@ -21,5 +22,5 @@ def identify_records(records, event_id):
         if row.get('superseded_lots'):
             row['superseded_lots'] = [dict(old, id=f'{record_id}:superseded:{index}', hip=hip, event_id=event_id)
                                       for index, old in enumerate(row['superseded_lots'], 1)]
-        identified[record_id] = row
+        identified[record_id] = normalize_record_names(row)
     return identified

@@ -4,7 +4,11 @@ export const age=(h:Horse)=>h.lot_type==='embryo'||h.name?.toUpperCase()==='EMBR
 export const money=(v:number)=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(v);
 export const compact=(v:number)=>new Intl.NumberFormat('en-US',{notation:'compact',maximumFractionDigits:1}).format(v);
 export function stats(horses:Horse[]){ const sold=horses.filter(h=>status(h)==='Sold'); const prices=sold.map(h=>h.amount_usd!).sort((a,b)=>a-b); const total=prices.reduce((a,b)=>a+b,0); const rna=horses.filter(h=>status(h)==='RNA').length; return {sold:sold.length,rna,total,average:prices.length?total/prices.length:0,median:prices.length?(prices[Math.floor((prices.length-1)/2)]+prices[Math.floor(prices.length/2)])/2:0,top:prices.at(-1)||0,clearance:sold.length+rna?sold.length/(sold.length+rna)*100:0,reported:sold.length+rna}; }
-export function groups(horses:Horse[],key:(h:Horse)=>string){const map=new Map<string,Horse[]>(); for(const h of horses){const k=key(h);map.set(k,[...(map.get(k)||[]),h]);}return [...map].map(([name,rows])=>({name,lots:rows.length,...stats(rows)}));}
+/** Formatting is presentation; name identity never depends on capitalization. */
+export const normalizeName=(value:string|null|undefined)=>value?.trim().replace(/\s+/g,' ').toUpperCase()||'';
+export const namesMatch=(a:string|null|undefined,b:string|null|undefined)=>!!normalizeName(a)&&normalizeName(a)===normalizeName(b);
+export function uniqueNames(values:(string|null|undefined)[]){const map=new Map<string,string>();for(const value of values){const key=normalizeName(value);if(key&&!map.has(key))map.set(key,value!.trim().replace(/\s+/g,' '))}return [...map.values()].sort((a,b)=>a.localeCompare(b));}
+export function groups(horses:Horse[],key:(h:Horse)=>string){const map=new Map<string,{name:string;rows:Horse[]}>();for(const h of horses){const label=key(h).trim().replace(/\s+/g,' '),k=normalizeName(label);let group=map.get(k);if(!group){group={name:label,rows:[]};map.set(k,group)}group.rows.push(h)}return [...map.values()].map(({name,rows})=>({name,lots:rows.length,...stats(rows)}));}
 
 // Migrated IDs equal the previous browser keys; legacy in-memory rows still work.
 export const horseKey=(h:Horse)=>h.hip?h.id:`${h.event_id||`${h.sale}-${h.sale_year??2026}`}:${h.id}`;

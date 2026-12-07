@@ -1,8 +1,8 @@
 {
   "nrcha-2024:1001": {
     "id": "nrcha-2024:1001",
-    "consignor": "Ty Benson, Agent for Cudd Quarter Horses LLC",
-    "name": "WHIZ CAT",
+    "consignor": "Ty Benson, Agent For Cudd Quarter Horses LLC",
+    "name": "Whiz Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152285&wv=1&catID=2316",
     "description": "2022 Bay stallion",
     "year": 2022,
@@ -40,8 +40,8 @@
   },
   "nrcha-2024:1002": {
     "id": "nrcha-2024:1002",
-    "consignor": "Johnston Performance Horses, Agent for Brent Steward/Rocking Bs Ranch",
-    "name": "RBS SHINELIKETHEBOON",
+    "consignor": "Johnston Performance Horses, Agent For Brent Steward/Rocking BS Ranch",
+    "name": "RBS Shineliketheboon",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152468&wv=1&catID=2316",
     "description": "2022 Bay mare",
     "year": 2022,
@@ -79,8 +79,8 @@
   },
   "nrcha-2024:1003": {
     "id": "nrcha-2024:1003",
-    "consignor": "Jojo Lemond, Agent for Heather Hankins",
-    "name": "TWO TYME PEPTO",
+    "consignor": "Jojo Lemond, Agent For Heather Hankins",
+    "name": "Two Tyme Pepto",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152340&wv=1&catID=2316",
     "description": "2022 Palomino stallion",
     "year": 2022,
@@ -120,15 +120,15 @@
   "nrcha-2024:1004": {
     "id": "nrcha-2024:1004",
     "consignor": "D&S Performance Horses",
-    "name": "SANNREYA",
+    "name": "Sannreya",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152287&wv=1&catID=2316",
     "description": "2022 Red Roan mare",
     "year": 2022,
     "color": "Red Roan",
     "sex": "mare",
-    "pedigree": "(Sannman x DMAC Dr Hip, by Hickorys Indian Pep)",
+    "pedigree": "(Sannman x Dmac Dr Hip, by Hickorys Indian Pep)",
     "sire": "Sannman",
-    "dam": "DMAC Dr Hip",
+    "dam": "Dmac Dr Hip",
     "dam_sire": "Hickorys Indian Pep",
     "sale_result": "$11,000",
     "amount_usd": 11000.0,
@@ -160,7 +160,7 @@
   "nrcha-2024:1005": {
     "id": "nrcha-2024:1005",
     "consignor": "Roger Terry",
-    "name": "REYZIN THE STARS",
+    "name": "Reyzin The Stars",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152476&wv=1&catID=2316",
     "description": "2022 Sorrel mare",
     "year": 2022,
@@ -200,7 +200,7 @@
   "nrcha-2024:1006": {
     "id": "nrcha-2024:1006",
     "consignor": "Moncrief Quarter Horses LLC",
-    "name": "WOOD SHE BE A CAT",
+    "name": "Wood She Be A Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152353&wv=1&catID=2316",
     "description": "2022 Sorrel mare",
     "year": 2022,
@@ -240,7 +240,7 @@
   "nrcha-2024:1007": {
     "id": "nrcha-2024:1007",
     "consignor": "Lee & Holly Francois",
-    "name": "MISTA STEAL YO GIRL",
+    "name": "Mista Steal Yo Girl",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152302&wv=1&catID=2316",
     "description": "2022 Red Roan gelding",
     "year": 2022,
@@ -279,8 +279,8 @@
   },
   "nrcha-2024:1008": {
     "id": "nrcha-2024:1008",
-    "consignor": "Johnston Performance Horses, Agent for Brent Steward/Rocking Bs Ranch",
-    "name": "RBS SMOOTH OPERATOR",
+    "consignor": "Johnston Performance Horses, Agent For Brent Steward/Rocking BS Ranch",
+    "name": "RBS Smooth Operator",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152467&wv=1&catID=2316",
     "description": "2022 Sorrel gelding",
     "year": 2022,
@@ -319,7 +319,7 @@
   "nrcha-2024:1009": {
     "id": "nrcha-2024:1009",
     "consignor": "Salvador Cabral",
-    "name": "DUAL BAR REY",
+    "name": "Dual Bar Rey",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152263&wv=1&catID=2316",
     "description": "2022 Sorrel gelding",
     "year": 2022,
@@ -358,8 +358,8 @@
   },
   "nrcha-2024:1010": {
     "id": "nrcha-2024:1010",
-    "consignor": "Ty Benson, Agent for Ty Smith",
-    "name": "SPARKLET",
+    "consignor": "Ty Benson, Agent For Ty Smith",
+    "name": "Sparklet",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152432&wv=1&catID=2316",
     "description": "2022 Sorrel mare",
     "year": 2022,
@@ -397,8 +397,8 @@
   },
   "nrcha-2024:1011": {
     "id": "nrcha-2024:1011",
-    "consignor": "Pake Bell, Agent for Spence Bell",
-    "name": "VINO MYO",
+    "consignor": "Pake Bell, Agent For Spence Bell",
+    "name": "Vino Myo",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152259&wv=1&catID=2316",
     "description": "2022 Bay stallion",
     "year": 2022,
@@ -437,8 +437,8 @@
   },
   "nrcha-2024:1012": {
     "id": "nrcha-2024:1012",
-    "consignor": "Jojo Lemond, Agent for Heather Hankins",
-    "name": "ALL TALK",
+    "consignor": "Jojo Lemond, Agent For Heather Hankins",
+    "name": "All Talk",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152339&wv=1&catID=2316",
     "description": "2022 Sorrel gelding",
     "year": 2022,
@@ -478,7 +478,7 @@
   "nrcha-2024:1013": {
     "id": "nrcha-2024:1013",
     "consignor": "Tyler Oliver",
-    "name": "SJR MISTS STYLISHREY",
+    "name": "SJR Mists Stylishrey",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152357&wv=1&catID=2316",
     "description": "2022 Bay stallion",
     "year": 2022,
@@ -518,7 +518,7 @@
   "nrcha-2024:1014": {
     "id": "nrcha-2024:1014",
     "consignor": "D&S Performance Horses",
-    "name": "LIL TEXAS ROYALTY",
+    "name": "Lil Texas Royalty",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152288&wv=1&catID=2316",
     "description": "2022 Bay mare",
     "year": 2022,
@@ -558,7 +558,7 @@
   "nrcha-2024:1015": {
     "id": "nrcha-2024:1015",
     "consignor": "Cory & Casey Deel",
-    "name": "GOODNESS GREYCIOUSS",
+    "name": "Goodness Greyciouss",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152289&wv=1&catID=2316",
     "description": "2022 Red Roan mare",
     "year": 2022,
@@ -597,8 +597,8 @@
   },
   "nrcha-2024:1016": {
     "id": "nrcha-2024:1016",
-    "consignor": "Cain Eaton/Ricky Nicolazzi, Agent for Rogers Heaven Sent Ranch",
-    "name": "HSR CAPTIN BOOMERANG",
+    "consignor": "Cain Eaton/Ricky Nicolazzi, Agent For Rogers Heaven Sent Ranch",
+    "name": "Hsr Captin Boomerang",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152377&wv=1&catID=2316",
     "description": "2022 Bay gelding",
     "year": 2022,
@@ -636,8 +636,8 @@
   },
   "nrcha-2024:1017": {
     "id": "nrcha-2024:1017",
-    "consignor": "Lance Johnston, Agent for Gretchen Lemoine",
-    "name": "ROSES FROM STEVIE",
+    "consignor": "Lance Johnston, Agent For Gretchen Lemoine",
+    "name": "Roses From Stevie",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152325&wv=1&catID=2316",
     "description": "2022 Red Roan mare",
     "year": 2022,
@@ -677,7 +677,7 @@
   "nrcha-2024:1018": {
     "id": "nrcha-2024:1018",
     "consignor": "Christopher Glass",
-    "name": "SUPER PSYCHEDELIC",
+    "name": "Super Psychedelic",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152310&wv=1&catID=2316",
     "description": "2022 Chestnut mare",
     "year": 2022,
@@ -717,7 +717,7 @@
   "nrcha-2024:1019": {
     "id": "nrcha-2024:1019",
     "consignor": "The Cowhorse Coalition",
-    "name": "RBR RUMOR HAS IT",
+    "name": "Rbr Rumor Has It",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152282&wv=1&catID=2316",
     "description": "2022 Palomino mare",
     "year": 2022,
@@ -757,7 +757,7 @@
   "nrcha-2024:1020": {
     "id": "nrcha-2024:1020",
     "consignor": "Teton Ridge",
-    "name": "HOT JULE",
+    "name": "Hot Jule",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152480&wv=1&catID=2316",
     "description": "2020 Sorrel stallion",
     "year": 2020,
@@ -797,7 +797,7 @@
   "nrcha-2024:1021": {
     "id": "nrcha-2024:1021",
     "consignor": "Emily Kirchenschlager",
-    "name": "MATES BLU BOON",
+    "name": "Mates Blu Boon",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152507&wv=1&catID=2316",
     "description": "2021 Red Roan gelding",
     "year": 2021,
@@ -837,7 +837,7 @@
   "nrcha-2024:1022": {
     "id": "nrcha-2024:1022",
     "consignor": "Kit Hall",
-    "name": "PEARLLESENCE",
+    "name": "Pearllesence",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152312&wv=1&catID=2316",
     "description": "2021 Chestnut mare",
     "year": 2021,
@@ -877,7 +877,7 @@
   "nrcha-2024:1023": {
     "id": "nrcha-2024:1023",
     "consignor": "Rod Fielding/Fieldcrest Farms LLC",
-    "name": "SMOKE YA",
+    "name": "Smoke Ya",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152294&wv=1&catID=2316",
     "description": "2021 Blue Roan gelding",
     "year": 2021,
@@ -917,7 +917,7 @@
   "nrcha-2024:1024": {
     "id": "nrcha-2024:1024",
     "consignor": "Trystan Crow",
-    "name": "REY CAT TRACKS",
+    "name": "Rey Cat Tracks",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152284&wv=1&catID=2316",
     "description": "2021 Chestnut mare",
     "year": 2021,
@@ -957,7 +957,7 @@
   "nrcha-2024:1025": {
     "id": "nrcha-2024:1025",
     "consignor": "Bradley Rogers",
-    "name": "NAKED LIES",
+    "name": "Naked Lies",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152376&wv=1&catID=2316",
     "description": "2017 Bay mare",
     "year": 2017,
@@ -997,7 +997,7 @@
   "nrcha-2024:1026": {
     "id": "nrcha-2024:1026",
     "consignor": "Emily Kirchenschlager",
-    "name": "MO JONEZ",
+    "name": "MO Jonez",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152508&wv=1&catID=2316",
     "description": "2021 Bay gelding",
     "year": 2021,
@@ -1037,7 +1037,7 @@
   "nrcha-2024:1027": {
     "id": "nrcha-2024:1027",
     "consignor": "Jeremy Barwick",
-    "name": "ONE TIME DONA",
+    "name": "One Time Dona",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152252&wv=1&catID=2316",
     "description": "2009 Chestnut mare",
     "year": 2009,
@@ -1077,7 +1077,7 @@
   "nrcha-2024:1028": {
     "id": "nrcha-2024:1028",
     "consignor": "Wagonhound Land & Livestock",
-    "name": "TIME TO BE WOODY",
+    "name": "Time To Be Woody",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152486&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -1116,8 +1116,8 @@
   },
   "nrcha-2024:1029": {
     "id": "nrcha-2024:1029",
-    "consignor": "Evan Moffitt, Agent for Levisay Farms LLC",
-    "name": "MELITA",
+    "consignor": "Evan Moffitt, Agent For Levisay Farms LLC",
+    "name": "Melita",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152341&wv=1&catID=2316",
     "description": "2023 Bay Roan mare",
     "year": 2023,
@@ -1156,7 +1156,7 @@
   "nrcha-2024:1030": {
     "id": "nrcha-2024:1030",
     "consignor": "San Juan Ranch",
-    "name": "SJR XQUISITLY MIST",
+    "name": "SJR Xquisitly Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152381&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -1196,7 +1196,7 @@
   "nrcha-2024:1031": {
     "id": "nrcha-2024:1031",
     "consignor": "Gina Roidopoulos",
-    "name": "SHINEY MISS WOODY",
+    "name": "Shiney Miss Woody",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152380&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -1236,7 +1236,7 @@
   "nrcha-2024:1032": {
     "id": "nrcha-2024:1032",
     "consignor": "Cannon Quarter Horses/Michelle Cannon",
-    "name": "CINDERELLA OUTLAW",
+    "name": "Cinderella Outlaw",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152268&wv=1&catID=2316",
     "description": "2023 Palomino mare",
     "year": 2023,
@@ -1275,8 +1275,8 @@
   },
   "nrcha-2024:1033": {
     "id": "nrcha-2024:1033",
-    "consignor": "JC Sale Fitting, Agent for Beechfork Ranch",
-    "name": "DAISY JANE",
+    "consignor": "JC Sale Fitting, Agent For Beechfork Ranch",
+    "name": "Daisy Jane",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152258&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -1314,8 +1314,8 @@
   },
   "nrcha-2024:1034": {
     "id": "nrcha-2024:1034",
-    "consignor": "Moffitt Equine LLC, Agent for Lil Equine LLC",
-    "name": "LE SHARPER IMAGE",
+    "consignor": "Moffitt Equine LLC, Agent For Lil Equine LLC",
+    "name": "Le Sharper Image",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152342&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -1354,7 +1354,7 @@
   "nrcha-2024:1035": {
     "id": "nrcha-2024:1035",
     "consignor": "Solo Select Horses LLC",
-    "name": "SAVVAGE",
+    "name": "Savvage",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152440&wv=1&catID=2316",
     "description": "2023 Bay Roan mare",
     "year": 2023,
@@ -1394,7 +1394,7 @@
   "nrcha-2024:1036": {
     "id": "nrcha-2024:1036",
     "consignor": "San Juan Ranch",
-    "name": "SJR WHISKEY MIST",
+    "name": "SJR Whiskey Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152395&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -1434,7 +1434,7 @@
   "nrcha-2024:1037": {
     "id": "nrcha-2024:1037",
     "consignor": "Rick Smith",
-    "name": "COOL RIZZ",
+    "name": "Cool Rizz",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152429&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -1473,8 +1473,8 @@
   },
   "nrcha-2024:1038": {
     "id": "nrcha-2024:1038",
-    "consignor": "Justin Cunningham, Agent for Joshua Santa",
-    "name": "A METALLIC SMOKE",
+    "consignor": "Justin Cunningham, Agent For Joshua Santa",
+    "name": "A Metallic Smoke",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152286&wv=1&catID=2316",
     "description": "2023 Black stallion",
     "year": 2023,
@@ -1513,7 +1513,7 @@
   "nrcha-2024:1039": {
     "id": "nrcha-2024:1039",
     "consignor": "Cows & Horses Etc.",
-    "name": "TIZZY KAT",
+    "name": "Tizzy Kat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152283&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -1552,8 +1552,8 @@
   },
   "nrcha-2024:1040": {
     "id": "nrcha-2024:1040",
-    "consignor": "Solo Select Horses LLC, Agent for Bob Tonkin",
-    "name": "HICKORY SMOKKED",
+    "consignor": "Solo Select Horses LLC, Agent For Bob Tonkin",
+    "name": "Hickory Smokked",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152459&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -1593,7 +1593,7 @@
   "nrcha-2024:1041": {
     "id": "nrcha-2024:1041",
     "consignor": "San Juan Ranch",
-    "name": "SJR MISTS SHOW TIME",
+    "name": "SJR Mists Show Time",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152389&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -1632,8 +1632,8 @@
   },
   "nrcha-2024:1042": {
     "id": "nrcha-2024:1042",
-    "consignor": "Elizabeth Horve Clark, Agent for Red Arrow Ranch LLC",
-    "name": "SKOOTOVER",
+    "consignor": "Elizabeth Horve Clark, Agent For Red Arrow Ranch LLC",
+    "name": "Skootover",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152369&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -1672,7 +1672,7 @@
   "nrcha-2024:1043": {
     "id": "nrcha-2024:1043",
     "consignor": "Barbara Allsup",
-    "name": "MS KA BOON",
+    "name": "Ms KA Boon",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152242&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -1712,7 +1712,7 @@
   "nrcha-2024:1044": {
     "id": "nrcha-2024:1044",
     "consignor": null,
-    "name": "UNPAINTED OUTLAW",
+    "name": "Unpainted Outlaw",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 mare",
     "year": 2023,
@@ -1753,7 +1753,7 @@
   "nrcha-2024:1045": {
     "id": "nrcha-2024:1045",
     "consignor": "Allen Hershberger",
-    "name": "DUAL TUFF WOODY",
+    "name": "Dual Tuff Woody",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152318&wv=1&catID=2316",
     "description": "2023 Chestnut stallion",
     "year": 2023,
@@ -1792,8 +1792,8 @@
   },
   "nrcha-2024:1046": {
     "id": "nrcha-2024:1046",
-    "consignor": "Solo Select Horses LLC, Agent for Brooks Jobe",
-    "name": "LOOKOUT LIL SISTER",
+    "consignor": "Solo Select Horses LLC, Agent For Brooks Jobe",
+    "name": "Lookout Lil Sister",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152448&wv=1&catID=2316",
     "description": "2023 Black mare",
     "year": 2023,
@@ -1833,7 +1833,7 @@
   "nrcha-2024:1047": {
     "id": "nrcha-2024:1047",
     "consignor": "Barwick/Galyean",
-    "name": "LU SEA LU",
+    "name": "LU Sea LU",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152253&wv=1&catID=2316",
     "description": "2012 Sorrel mare",
     "year": 2012,
@@ -1873,7 +1873,7 @@
   "nrcha-2024:1048": {
     "id": "nrcha-2024:1048",
     "consignor": "Wagonhound Land & Livestock",
-    "name": "SHINEY NU LOOKER",
+    "name": "Shiney NU Looker",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152487&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -1913,7 +1913,7 @@
   "nrcha-2024:1049": {
     "id": "nrcha-2024:1049",
     "consignor": "San Juan Ranch",
-    "name": "SJR MISTS GONE CATIN",
+    "name": "SJR Mists Gone Catin",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152393&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -1952,8 +1952,8 @@
   },
   "nrcha-2024:1050": {
     "id": "nrcha-2024:1050",
-    "consignor": "Solo Select Horses LLC, Agent for Clyde Rb Enterprises",
-    "name": "REYZD TUFF",
+    "consignor": "Solo Select Horses LLC, Agent For Clyde RB Enterprises",
+    "name": "Reyzd Tuff",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152444&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -1993,7 +1993,7 @@
   "nrcha-2024:1051": {
     "id": "nrcha-2024:1051",
     "consignor": null,
-    "name": "PENDING",
+    "name": "Pending",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 mare",
     "year": 2023,
@@ -2034,7 +2034,7 @@
   "nrcha-2024:1052": {
     "id": "nrcha-2024:1052",
     "consignor": "Dan Heath",
-    "name": "SCOOTERS LEGEND",
+    "name": "Scooters Legend",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152315&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -2074,7 +2074,7 @@
   "nrcha-2024:1053": {
     "id": "nrcha-2024:1053",
     "consignor": "Perry Corder",
-    "name": "LC TRINITY STEEL",
+    "name": "LC Trinity Steel",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152280&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -2114,7 +2114,7 @@
   "nrcha-2024:1054": {
     "id": "nrcha-2024:1054",
     "consignor": "San Juan Ranch",
-    "name": "SJR LIGHTING MIST",
+    "name": "SJR Lighting Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152399&wv=1&catID=2316",
     "description": "2023 Gray mare",
     "year": 2023,
@@ -2154,7 +2154,7 @@
   "nrcha-2024:1055": {
     "id": "nrcha-2024:1055",
     "consignor": "Eric Freitas",
-    "name": "SCOOTERS DIAMONDGIRL",
+    "name": "Scooters Diamondgirl",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152303&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -2194,7 +2194,7 @@
   "nrcha-2024:1056": {
     "id": "nrcha-2024:1056",
     "consignor": null,
-    "name": "PENDING",
+    "name": "Pending",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 stallion",
     "year": 2023,
@@ -2234,8 +2234,8 @@
   },
   "nrcha-2024:1057": {
     "id": "nrcha-2024:1057",
-    "consignor": "Elizabeth Horve Clark, Agent for Red Arrow Ranch LLC",
-    "name": "TAGGINCATZ",
+    "consignor": "Elizabeth Horve Clark, Agent For Red Arrow Ranch LLC",
+    "name": "Taggincatz",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152373&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -2274,7 +2274,7 @@
   "nrcha-2024:1058": {
     "id": "nrcha-2024:1058",
     "consignor": "San Juan Ranch",
-    "name": "SJR DIAMOND TANGO",
+    "name": "SJR Diamond Tango",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152391&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -2314,7 +2314,7 @@
   "nrcha-2024:1059": {
     "id": "nrcha-2024:1059",
     "consignor": "Wagonhound Land & Livestock",
-    "name": "TIME TO FIDDLE",
+    "name": "Time To Fiddle",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152488&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -2354,7 +2354,7 @@
   "nrcha-2024:1060": {
     "id": "nrcha-2024:1060",
     "consignor": "Karhan Ranch/Jim & Gay Karhan",
-    "name": "KR SHE B A TALKER",
+    "name": "KR She B A Talker",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152327&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -2394,7 +2394,7 @@
   "nrcha-2024:1061": {
     "id": "nrcha-2024:1061",
     "consignor": "Ray Shell Ranch LLC",
-    "name": "RSR WAZZ UP DOX",
+    "name": "Rsr Wazz Up Dox",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152413&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -2434,7 +2434,7 @@
   "nrcha-2024:1062": {
     "id": "nrcha-2024:1062",
     "consignor": "Jeremy Barwick",
-    "name": "CAUSEOFCONVERSATION",
+    "name": "Causeofconversation",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152246&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -2474,7 +2474,7 @@
   "nrcha-2024:1063": {
     "id": "nrcha-2024:1063",
     "consignor": "San Juan Ranch",
-    "name": "SJR COALBY MIST",
+    "name": "SJR Coalby Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152392&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -2514,7 +2514,7 @@
   "nrcha-2024:1064": {
     "id": "nrcha-2024:1064",
     "consignor": "Perry Corder",
-    "name": "LC STEEL PLAYER",
+    "name": "LC Steel Player",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152281&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -2553,8 +2553,8 @@
   },
   "nrcha-2024:1065": {
     "id": "nrcha-2024:1065",
-    "consignor": "Solo Select Horses LLC, Agent for Corrie Mauldin",
-    "name": "PEPPAA PIG",
+    "consignor": "Solo Select Horses LLC, Agent For Corrie Mauldin",
+    "name": "Peppaa Pig",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152449&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -2594,7 +2594,7 @@
   "nrcha-2024:1066": {
     "id": "nrcha-2024:1066",
     "consignor": "Ray Shell Ranch LLC",
-    "name": "RSR TIME ISA TWISTIN",
+    "name": "Rsr Time Isa Twistin",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152412&wv=1&catID=2316",
     "description": "2023 Blue Roan mare",
     "year": 2023,
@@ -2634,7 +2634,7 @@
   "nrcha-2024:1067": {
     "id": "nrcha-2024:1067",
     "consignor": "Barwick/Simpson/Nail",
-    "name": "LIGHTHOUSE KEEPER",
+    "name": "Lighthouse Keeper",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152256&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -2674,7 +2674,7 @@
   "nrcha-2024:1068": {
     "id": "nrcha-2024:1068",
     "consignor": "Cindy Dockter & Julie Bowden",
-    "name": "STEVIES BUCKLE BUNNY",
+    "name": "Stevies Buckle Bunny",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152290&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -2713,8 +2713,8 @@
   },
   "nrcha-2024:1069": {
     "id": "nrcha-2024:1069",
-    "consignor": "Solo Select Horses LLC, Agent for Geoffrey Porges",
-    "name": "SHIRLEY SHESA BOON",
+    "consignor": "Solo Select Horses LLC, Agent For Geoffrey Porges",
+    "name": "Shirley Shesa Boon",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152452&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -2754,7 +2754,7 @@
   "nrcha-2024:1070": {
     "id": "nrcha-2024:1070",
     "consignor": "Cannon Quarter Horses/Michelle Cannon",
-    "name": "SPARKTELES",
+    "name": "Sparkteles",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152272&wv=1&catID=2316",
     "description": "2023 Palomino stallion",
     "year": 2023,
@@ -2794,7 +2794,7 @@
   "nrcha-2024:1071": {
     "id": "nrcha-2024:1071",
     "consignor": "Gina Roidopoulos",
-    "name": "WOODY WOULD YA",
+    "name": "Woody Would Ya",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152378&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -2834,7 +2834,7 @@
   "nrcha-2024:1072": {
     "id": "nrcha-2024:1072",
     "consignor": "Dan Heath",
-    "name": "METELES FROSTYNIC",
+    "name": "Meteles Frostynic",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152313&wv=1&catID=2316",
     "description": "2023 Bay Roan stallion",
     "year": 2023,
@@ -2874,7 +2874,7 @@
   "nrcha-2024:1073": {
     "id": "nrcha-2024:1073",
     "consignor": "Monica Duflock",
-    "name": "OHCAYLITTLEMISSREGAL",
+    "name": "Ohcaylittlemissregal",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152291&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -2913,8 +2913,8 @@
   },
   "nrcha-2024:1074": {
     "id": "nrcha-2024:1074",
-    "consignor": "Solo Select Horses LLC, Agent for Renee Cudd/Cudd Quarter Horses",
-    "name": "BLUISH CAT",
+    "consignor": "Solo Select Horses LLC, Agent For Renee Cudd/Cudd Quarter Horses",
+    "name": "Bluish Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152446&wv=1&catID=2316",
     "description": "2023 Blue Roan stallion",
     "year": 2023,
@@ -2954,7 +2954,7 @@
   "nrcha-2024:1075": {
     "id": "nrcha-2024:1075",
     "consignor": "San Juan Ranch",
-    "name": "SJR RHAENYRA MIST",
+    "name": "SJR Rhaenyra Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152398&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -2994,7 +2994,7 @@
   "nrcha-2024:1076": {
     "id": "nrcha-2024:1076",
     "consignor": "Cannon Quarter Horses/Michelle Cannon",
-    "name": "LONG LIV THE KING",
+    "name": "Long Liv The King",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152264&wv=1&catID=2316",
     "description": "2023 Buckskin stallion",
     "year": 2023,
@@ -3033,8 +3033,8 @@
   },
   "nrcha-2024:1077": {
     "id": "nrcha-2024:1077",
-    "consignor": "Elizabeth Horve Clark, Agent for Red Arrow Ranch LLC",
-    "name": "CALL ME TUFFF",
+    "consignor": "Elizabeth Horve Clark, Agent For Red Arrow Ranch LLC",
+    "name": "Call Me Tufff",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152368&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -3073,7 +3073,7 @@
   "nrcha-2024:1078": {
     "id": "nrcha-2024:1078",
     "consignor": "Monica Duflock",
-    "name": "MORETHANJUSALILOHCAY",
+    "name": "Morethanjusalilohcay",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152292&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -3112,8 +3112,8 @@
   },
   "nrcha-2024:1079": {
     "id": "nrcha-2024:1079",
-    "consignor": "Solo Select Horses LLC, Agent for Kacey Mowery",
-    "name": "VUDU CHIC",
+    "consignor": "Solo Select Horses LLC, Agent For Kacey Mowery",
+    "name": "Vudu Chic",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152451&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -3153,7 +3153,7 @@
   "nrcha-2024:1080": {
     "id": "nrcha-2024:1080",
     "consignor": "R. Jeffrey Simpson/Simpson Quarter Horses",
-    "name": "REYZIN SUGAR",
+    "name": "Reyzin Sugar",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152417&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -3193,7 +3193,7 @@
   "nrcha-2024:1081": {
     "id": "nrcha-2024:1081",
     "consignor": "San Juan Ranch",
-    "name": "SJR SHINING MIST",
+    "name": "SJR Shining Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152397&wv=1&catID=2316",
     "description": "2023 Palomino stallion",
     "year": 2023,
@@ -3233,7 +3233,7 @@
   "nrcha-2024:1082": {
     "id": "nrcha-2024:1082",
     "consignor": "Lee & Holly Francois",
-    "name": "FLASH THOSE BEADS",
+    "name": "Flash Those Beads",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152301&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -3273,7 +3273,7 @@
   "nrcha-2024:1083": {
     "id": "nrcha-2024:1083",
     "consignor": "Eric Freitas Or Justin Wright",
-    "name": "YELLOW JACKAT",
+    "name": "Yellow Jackat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152304&wv=1&catID=2316",
     "description": "2023 Palomino stallion",
     "year": 2023,
@@ -3312,8 +3312,8 @@
   },
   "nrcha-2024:1084": {
     "id": "nrcha-2024:1084",
-    "consignor": "Gina Roidopolous/Rb Quarter Horses LLC",
-    "name": "LOOKING TO MITCH",
+    "consignor": "Gina Roidopolous/RB Quarter Horses LLC",
+    "name": "Looking To Mitch",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152379&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -3352,7 +3352,7 @@
   "nrcha-2024:1085": {
     "id": "nrcha-2024:1085",
     "consignor": null,
-    "name": "TUFFIN UP BUTTERCUP",
+    "name": "Tuffin Up Buttercup",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 mare",
     "year": 2023,
@@ -3393,7 +3393,7 @@
   "nrcha-2024:1086": {
     "id": "nrcha-2024:1086",
     "consignor": "San Juan Ranch",
-    "name": "SJR BAY CAT MIST",
+    "name": "SJR Bay Cat Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152386&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -3433,7 +3433,7 @@
   "nrcha-2024:1087": {
     "id": "nrcha-2024:1087",
     "consignor": "Jeremy Barwick",
-    "name": "LAST SEASON PRADA",
+    "name": "Last Season Prada",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152250&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -3473,7 +3473,7 @@
   "nrcha-2024:1088": {
     "id": "nrcha-2024:1088",
     "consignor": "Cannon Quarter Horses/Michelle Cannon",
-    "name": "GIRLS LOVE OUTLAWS",
+    "name": "Girls Love Outlaws",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152266&wv=1&catID=2316",
     "description": "2023 Buckskin stallion",
     "year": 2023,
@@ -3513,7 +3513,7 @@
   "nrcha-2024:1089": {
     "id": "nrcha-2024:1089",
     "consignor": "Diane Edwards",
-    "name": "TBR CANT TOUCH THIS",
+    "name": "Tbr Cant Touch This",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152293&wv=1&catID=2316",
     "description": "2023 Palomino stallion",
     "year": 2023,
@@ -3553,7 +3553,7 @@
   "nrcha-2024:1090": {
     "id": "nrcha-2024:1090",
     "consignor": "R. Jeffrey Simpson/Simpson Quarter Horses",
-    "name": "DIAMOND ARROW",
+    "name": "Diamond Arrow",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152419&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -3592,8 +3592,8 @@
   },
   "nrcha-2024:1091": {
     "id": "nrcha-2024:1091",
-    "consignor": "Solo Select Horses LLC, Agent for Luke & Casey Holland",
-    "name": "WOOD SHE MECUM BLUE",
+    "consignor": "Solo Select Horses LLC, Agent For Luke & Casey Holland",
+    "name": "Wood She Mecum Blue",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152447&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -3633,7 +3633,7 @@
   "nrcha-2024:1092": {
     "id": "nrcha-2024:1092",
     "consignor": "Jeremy Barwick",
-    "name": "STARTED WITHA WHISPA",
+    "name": "Started Witha Whispa",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152247&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -3673,7 +3673,7 @@
   "nrcha-2024:1093": {
     "id": "nrcha-2024:1093",
     "consignor": "San Juan Ranch",
-    "name": "SJR MISTS ECLIPSE",
+    "name": "SJR Mists Eclipse",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152388&wv=1&catID=2316",
     "description": "2023 Gray mare",
     "year": 2023,
@@ -3713,7 +3713,7 @@
   "nrcha-2024:1094": {
     "id": "nrcha-2024:1094",
     "consignor": "Wagonhound Land & Livestock",
-    "name": "STEEL THE COOL CAT",
+    "name": "Steel The Cool Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152494&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -3753,7 +3753,7 @@
   "nrcha-2024:1095": {
     "id": "nrcha-2024:1095",
     "consignor": "R. Jeffrey Simpson/Simpson Quarter Horses",
-    "name": "TINSEL TOWN STYLE",
+    "name": "Tinsel Town Style",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152512&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -3792,8 +3792,8 @@
   },
   "nrcha-2024:1096": {
     "id": "nrcha-2024:1096",
-    "consignor": "Solo Select Horses LLC, Agent for Redgie Probst",
-    "name": "LITTLE MISS PURRFECT",
+    "consignor": "Solo Select Horses LLC, Agent For Redgie Probst",
+    "name": "Little Miss Purrfect",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152453&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -3833,7 +3833,7 @@
   "nrcha-2024:1097": {
     "id": "nrcha-2024:1097",
     "consignor": "Jeremy Barwick",
-    "name": "RED REDINGTON",
+    "name": "Red Redington",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152249&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -3873,7 +3873,7 @@
   "nrcha-2024:1098": {
     "id": "nrcha-2024:1098",
     "consignor": "San Juan Ranch",
-    "name": "SJR SUNRISE MIST",
+    "name": "SJR Sunrise Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152510&wv=1&catID=2316",
     "description": "2023 Gray mare",
     "year": 2023,
@@ -3912,8 +3912,8 @@
   },
   "nrcha-2024:1099": {
     "id": "nrcha-2024:1099",
-    "consignor": "Spahn Land & Cattle Co LLC",
-    "name": "REYZIN CASH ON BELLA",
+    "consignor": "Spahn Land & Cattle CO LLC",
+    "name": "Reyzin Cash On Bella",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152462&wv=1&catID=2316",
     "description": "2023 Chestnut mare",
     "year": 2023,
@@ -3953,7 +3953,7 @@
   "nrcha-2024:1100": {
     "id": "nrcha-2024:1100",
     "consignor": "Eric Freitas Or Justin Wright",
-    "name": "SCOOTIN LOU BLUE",
+    "name": "Scootin Lou Blue",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152305&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -3993,7 +3993,7 @@
   "nrcha-2024:2001": {
     "id": "nrcha-2024:2001",
     "consignor": "Jeremy Barwick",
-    "name": "SHINEY MY BAY",
+    "name": "Shiney My Bay",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152251&wv=1&catID=2316",
     "description": "2010 Bay mare",
     "year": 2010,
@@ -4033,7 +4033,7 @@
   "nrcha-2024:2002": {
     "id": "nrcha-2024:2002",
     "consignor": "Wagonhound Land & Livestock",
-    "name": "STRESSIN METAL",
+    "name": "Stressin Metal",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152491&wv=1&catID=2316",
     "description": "2023 Blue Roan stallion",
     "year": 2023,
@@ -4073,7 +4073,7 @@
   "nrcha-2024:2003": {
     "id": "nrcha-2024:2003",
     "consignor": "Jeffrey & Jennifer Foland",
-    "name": "HISSTORICOLE",
+    "name": "Hisstoricole",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152297&wv=1&catID=2316",
     "description": "2023 Chestnut stallion",
     "year": 2023,
@@ -4112,8 +4112,8 @@
   },
   "nrcha-2024:2004": {
     "id": "nrcha-2024:2004",
-    "consignor": "Solo Select Horses LLC, Agent for Scott Wagner",
-    "name": "MISTEVIOUS",
+    "consignor": "Solo Select Horses LLC, Agent For Scott Wagner",
+    "name": "Mistevious",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152460&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -4152,7 +4152,7 @@
   "nrcha-2024:2005": {
     "id": "nrcha-2024:2005",
     "consignor": "San Juan Ranch",
-    "name": "SJR COMMANDER MIST",
+    "name": "SJR Commander Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152382&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -4192,7 +4192,7 @@
   "nrcha-2024:2006": {
     "id": "nrcha-2024:2006",
     "consignor": "Teton Ridge",
-    "name": "FUND REYZERR",
+    "name": "Fund Reyzerr",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152477&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -4232,7 +4232,7 @@
   "nrcha-2024:2007": {
     "id": "nrcha-2024:2007",
     "consignor": "Alan Chappell",
-    "name": "LOWKEY",
+    "name": "Lowkey",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152278&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -4272,7 +4272,7 @@
   "nrcha-2024:2008": {
     "id": "nrcha-2024:2008",
     "consignor": null,
-    "name": "PENDING",
+    "name": "Pending",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 stallion",
     "year": 2023,
@@ -4312,8 +4312,8 @@
   },
   "nrcha-2024:2009": {
     "id": "nrcha-2024:2009",
-    "consignor": "Marty Powers, Agent for Howard Spradlin",
-    "name": "WC BE TUFF JANIE",
+    "consignor": "Marty Powers, Agent For Howard Spradlin",
+    "name": "WC Be Tuff Janie",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152364&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -4353,7 +4353,7 @@
   "nrcha-2024:2010": {
     "id": "nrcha-2024:2010",
     "consignor": "Lee & Holly Francois",
-    "name": "STRIPPIN GEARZ",
+    "name": "Strippin Gearz",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152300&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -4392,8 +4392,8 @@
   },
   "nrcha-2024:2011": {
     "id": "nrcha-2024:2011",
-    "consignor": "Fults Ranch Ltd.",
-    "name": "DUECE VON",
+    "consignor": "Fults Ranch LTD.",
+    "name": "Duece Von",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152308&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -4433,7 +4433,7 @@
   "nrcha-2024:2012": {
     "id": "nrcha-2024:2012",
     "consignor": null,
-    "name": "RSR CHARDONREY",
+    "name": "Rsr Chardonrey",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 mare",
     "year": 2023,
@@ -4473,8 +4473,8 @@
   },
   "nrcha-2024:2013": {
     "id": "nrcha-2024:2013",
-    "consignor": "Pro Fit Equine, Agent for Diane Mesmer",
-    "name": "TURN N SMOKE",
+    "consignor": "Pro Fit Equine, Agent For Diane Mesmer",
+    "name": "Turn N Smoke",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152349&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -4512,8 +4512,8 @@
   },
   "nrcha-2024:2014": {
     "id": "nrcha-2024:2014",
-    "consignor": "Cooper Smith, Agent for Justin McBride",
-    "name": "WOODFORD ON THE ROX",
+    "consignor": "Cooper Smith, Agent For Justin McBride",
+    "name": "Woodford On The Rox",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152426&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -4552,8 +4552,8 @@
   },
   "nrcha-2024:2015": {
     "id": "nrcha-2024:2015",
-    "consignor": "Sharra Sage, Agent for Brent Steward/Rocking Bs Ranch",
-    "name": "RBS CLEOCATRA",
+    "consignor": "Sharra Sage, Agent For Brent Steward/Rocking BS Ranch",
+    "name": "RBS Cleocatra",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152469&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -4592,8 +4592,8 @@
   },
   "nrcha-2024:2016": {
     "id": "nrcha-2024:2016",
-    "consignor": "Deacon Equine, Agent for Joey & Leeann Slipher",
-    "name": "STEVIE NIX LEGS",
+    "consignor": "Deacon Equine, Agent For Joey & Leeann Slipher",
+    "name": "Stevie Nix Legs",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152422&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -4632,7 +4632,7 @@
   "nrcha-2024:2017": {
     "id": "nrcha-2024:2017",
     "consignor": "Moncrief Quarter Horses LLC",
-    "name": "HIGH ON CHER",
+    "name": "High On Cher",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152352&wv=1&catID=2316",
     "description": "2023 Chestnut mare",
     "year": 2023,
@@ -4672,7 +4672,7 @@
   "nrcha-2024:2018": {
     "id": "nrcha-2024:2018",
     "consignor": "Teton Ridge",
-    "name": "SASS TALKIN CAT",
+    "name": "Sass Talkin Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152481&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -4712,7 +4712,7 @@
   "nrcha-2024:2019": {
     "id": "nrcha-2024:2019",
     "consignor": "Leea Arnold/Dudley Caraway",
-    "name": "ROAN BARBIE",
+    "name": "Roan Barbie",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152244&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -4752,7 +4752,7 @@
   "nrcha-2024:2020": {
     "id": "nrcha-2024:2020",
     "consignor": "Jeremy Barwick",
-    "name": "SOUND OF MADNESS",
+    "name": "Sound Of Madness",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152248&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -4792,7 +4792,7 @@
   "nrcha-2024:2021": {
     "id": "nrcha-2024:2021",
     "consignor": "Wagonhound Land & Livestock",
-    "name": "STRESSIN METALLIC",
+    "name": "Stressin Metallic",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152492&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -4832,7 +4832,7 @@
   "nrcha-2024:2022": {
     "id": "nrcha-2024:2022",
     "consignor": "Sarco Creek Ranch",
-    "name": "SCR COOL CAT REY",
+    "name": "Scr Cool Cat Rey",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152403&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -4871,8 +4871,8 @@
   },
   "nrcha-2024:2023": {
     "id": "nrcha-2024:2023",
-    "consignor": "Solo Select Horses LLC, Agent for Shane Boston",
-    "name": "ONE SPARKIN HELLCAT",
+    "consignor": "Solo Select Horses LLC, Agent For Shane Boston",
+    "name": "One Sparkin Hellcat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152443&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -4912,7 +4912,7 @@
   "nrcha-2024:2024": {
     "id": "nrcha-2024:2024",
     "consignor": "Ashley Reeves",
-    "name": "MYKITTYHASYOURREMEDY",
+    "name": "Mykittyhasyourremedy",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152374&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -4952,7 +4952,7 @@
   "nrcha-2024:2025": {
     "id": "nrcha-2024:2025",
     "consignor": "San Juan Ranch",
-    "name": "SJR MISTS ESCAPADE",
+    "name": "SJR Mists Escapade",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152383&wv=1&catID=2316",
     "description": "2023 Buckskin mare",
     "year": 2023,
@@ -4992,7 +4992,7 @@
   "nrcha-2024:2026": {
     "id": "nrcha-2024:2026",
     "consignor": "Simpson Quarter Horses",
-    "name": "DULCES BELLE STARR",
+    "name": "Dulces Belle Starr",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152513&wv=1&catID=2316",
     "description": "2008 Palomino mare",
     "year": 2008,
@@ -5031,8 +5031,8 @@
   },
   "nrcha-2024:2027": {
     "id": "nrcha-2024:2027",
-    "consignor": "Sdp Buffalo Ranch",
-    "name": "SDP ROCKETMANN",
+    "consignor": "SDP Buffalo Ranch",
+    "name": "SDP Rocketmann",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152407&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -5072,7 +5072,7 @@
   "nrcha-2024:2028": {
     "id": "nrcha-2024:2028",
     "consignor": "Loren Booth Living Trust",
-    "name": "HIGH CLASS TRASH",
+    "name": "High Class Trash",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152261&wv=1&catID=2316",
     "description": "2015 Sorrel mare",
     "year": 2015,
@@ -5112,7 +5112,7 @@
   "nrcha-2024:2029": {
     "id": "nrcha-2024:2029",
     "consignor": "R. Jeffrey Simpson/Simpson Quarter Horses",
-    "name": "STYLISH BOBCAT",
+    "name": "Stylish Bobcat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152418&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -5144,7 +5144,7 @@
       "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152418&wv=1&catID=2316"
     },
     "consignor_attribution": "Matched archived catalog name and parents; source combined consignor/buyer text retained.",
-    "buyer_name": "David Mcelyea",
+    "buyer_name": "David McElyea",
     "results_source": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "hip": "2029",
     "event_id": "nrcha-2024"
@@ -5152,7 +5152,7 @@
   "nrcha-2024:2030": {
     "id": "nrcha-2024:2030",
     "consignor": "Dan & Toni Heath",
-    "name": "SMART EDDIE METELES",
+    "name": "Smart Eddie Meteles",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152317&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -5192,7 +5192,7 @@
   "nrcha-2024:2031": {
     "id": "nrcha-2024:2031",
     "consignor": "Jim Gauthier",
-    "name": "VON CAJUN",
+    "name": "Von Cajun",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152309&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -5232,7 +5232,7 @@
   "nrcha-2024:2032": {
     "id": "nrcha-2024:2032",
     "consignor": null,
-    "name": "HEATHENN",
+    "name": "Heathenn",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 stallion",
     "year": 2023,
@@ -5273,7 +5273,7 @@
   "nrcha-2024:2033": {
     "id": "nrcha-2024:2033",
     "consignor": "Alan Chappell",
-    "name": "WRITIN HOT CHECKS",
+    "name": "Writin Hot Checks",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152279&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -5313,7 +5313,7 @@
   "nrcha-2024:2034": {
     "id": "nrcha-2024:2034",
     "consignor": "Cooper Smith",
-    "name": "WON HUNDRED PROOF",
+    "name": "Won Hundred Proof",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152424&wv=1&catID=2316",
     "description": "2023 Chestnut stallion",
     "year": 2023,
@@ -5352,8 +5352,8 @@
   },
   "nrcha-2024:2035": {
     "id": "nrcha-2024:2035",
-    "consignor": "Pro Fit Equine, Agent for Diane Mesmer",
-    "name": "GITT R DONE",
+    "consignor": "Pro Fit Equine, Agent For Diane Mesmer",
+    "name": "Gitt R Done",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152347&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -5392,7 +5392,7 @@
   "nrcha-2024:2036": {
     "id": "nrcha-2024:2036",
     "consignor": "Cannon Quarter Horses/Michelle Cannon",
-    "name": "TELES BOUT THEM LEGS",
+    "name": "Teles Bout Them Legs",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152265&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -5431,8 +5431,8 @@
   },
   "nrcha-2024:2037": {
     "id": "nrcha-2024:2037",
-    "consignor": "Sharra Sage, Agent for Brent Steward/Rocking Bs Ranch",
-    "name": "RBS SHOTOFBOONSHINE",
+    "consignor": "Sharra Sage, Agent For Brent Steward/Rocking BS Ranch",
+    "name": "RBS Shotofboonshine",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152515&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -5470,8 +5470,8 @@
   },
   "nrcha-2024:2038": {
     "id": "nrcha-2024:2038",
-    "consignor": "Solo Select Horses LLC, Agent for Southern Ranches",
-    "name": "REYPUBLICAN",
+    "consignor": "Solo Select Horses LLC, Agent For Southern Ranches",
+    "name": "Reypublican",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152455&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -5510,8 +5510,8 @@
   },
   "nrcha-2024:2039": {
     "id": "nrcha-2024:2039",
-    "consignor": "Spahn Land & Cattle Co LLC",
-    "name": "THIS CATS DESIREYBLE",
+    "consignor": "Spahn Land & Cattle CO LLC",
+    "name": "This Cats Desireyble",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152514&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -5551,7 +5551,7 @@
   "nrcha-2024:2040": {
     "id": "nrcha-2024:2040",
     "consignor": "Dan Heath",
-    "name": "HOLLY TIME MERADA",
+    "name": "Holly Time Merada",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152314&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -5591,7 +5591,7 @@
   "nrcha-2024:2041": {
     "id": "nrcha-2024:2041",
     "consignor": "Moncrief Quarter Horses LLC",
-    "name": "IMA ROYAL FLETCH",
+    "name": "Ima Royal Fletch",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152354&wv=1&catID=2316",
     "description": "2023 Chestnut stallion",
     "year": 2023,
@@ -5630,8 +5630,8 @@
   },
   "nrcha-2024:2042": {
     "id": "nrcha-2024:2042",
-    "consignor": "JC Sale Fitting, Agent for Home Ranch Performance Horses LLC",
-    "name": "DETHRONED",
+    "consignor": "JC Sale Fitting, Agent For Home Ranch Performance Horses LLC",
+    "name": "Dethroned",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152320&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -5670,7 +5670,7 @@
   "nrcha-2024:2043": {
     "id": "nrcha-2024:2043",
     "consignor": "Billy Wolf",
-    "name": "TUFF HALOS",
+    "name": "Tuff Halos",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152501&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -5709,8 +5709,8 @@
   },
   "nrcha-2024:2044": {
     "id": "nrcha-2024:2044",
-    "consignor": "Marty Powers, Agent for Howard Spradlin",
-    "name": "WC ONE TIME BLU BOON",
+    "consignor": "Marty Powers, Agent For Howard Spradlin",
+    "name": "WC One Time Blu Boon",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152365&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -5750,7 +5750,7 @@
   "nrcha-2024:2045": {
     "id": "nrcha-2024:2045",
     "consignor": "San Juan Ranch",
-    "name": "SJR IMA MIST",
+    "name": "SJR Ima Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152396&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -5789,8 +5789,8 @@
   },
   "nrcha-2024:2046": {
     "id": "nrcha-2024:2046",
-    "consignor": "Sdp Buffalo Ranch",
-    "name": "SDP QUAILIFIED CAT",
+    "consignor": "SDP Buffalo Ranch",
+    "name": "SDP Quailified Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152406&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -5830,7 +5830,7 @@
   "nrcha-2024:2047": {
     "id": "nrcha-2024:2047",
     "consignor": "Xit Ranch",
-    "name": "XIT COOLEY",
+    "name": "Xit Cooley",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152506&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -5870,7 +5870,7 @@
   "nrcha-2024:2048": {
     "id": "nrcha-2024:2048",
     "consignor": "Ray Shell Ranch LLC",
-    "name": "FRENCHIE LA FEVRE",
+    "name": "Frenchie La Fevre",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152414&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -5910,7 +5910,7 @@
   "nrcha-2024:2049": {
     "id": "nrcha-2024:2049",
     "consignor": "Linda Fielhaber",
-    "name": "SF LLUMINATI CAT",
+    "name": "SF Lluminati Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152296&wv=1&catID=2316",
     "description": "2023 Chestnut stallion",
     "year": 2023,
@@ -5950,7 +5950,7 @@
   "nrcha-2024:2050": {
     "id": "nrcha-2024:2050",
     "consignor": "Dan Heath",
-    "name": "SWEET DAISY MAY",
+    "name": "Sweet Daisy May",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152316&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -5989,8 +5989,8 @@
   },
   "nrcha-2024:2051": {
     "id": "nrcha-2024:2051",
-    "consignor": "Foster Johnston, Agent for Mary Wade Martin",
-    "name": "SHADOW DANCER",
+    "consignor": "Foster Johnston, Agent For Mary Wade Martin",
+    "name": "Shadow Dancer",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152324&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -6029,8 +6029,8 @@
   },
   "nrcha-2024:2052": {
     "id": "nrcha-2024:2052",
-    "consignor": "Sharra Sage, Agent for Brent Steward/Rocking Bs Ranch",
-    "name": "RBS BOONSHEBA",
+    "consignor": "Sharra Sage, Agent For Brent Steward/Rocking BS Ranch",
+    "name": "RBS Boonsheba",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152470&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -6069,7 +6069,7 @@
   "nrcha-2024:2053": {
     "id": "nrcha-2024:2053",
     "consignor": "Cooper Smith",
-    "name": "MEOWISH",
+    "name": "Meowish",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152427&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -6109,7 +6109,7 @@
   "nrcha-2024:2054": {
     "id": "nrcha-2024:2054",
     "consignor": "Alan Chappell",
-    "name": "REBELLIN FOREVER",
+    "name": "Rebellin Forever",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152276&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -6148,8 +6148,8 @@
   },
   "nrcha-2024:2055": {
     "id": "nrcha-2024:2055",
-    "consignor": "Solo Select Horses LLC, Agent for Southern Ranches",
-    "name": "SHE WOOD SHINE",
+    "consignor": "Solo Select Horses LLC, Agent For Southern Ranches",
+    "name": "She Wood Shine",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152456&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -6189,7 +6189,7 @@
   "nrcha-2024:2056": {
     "id": "nrcha-2024:2056",
     "consignor": "San Juan Ranch",
-    "name": "SJR MAGIC REY VON",
+    "name": "SJR Magic Rey Von",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152385&wv=1&catID=2316",
     "description": "2023 Palomino mare",
     "year": 2023,
@@ -6229,7 +6229,7 @@
   "nrcha-2024:2057": {
     "id": "nrcha-2024:2057",
     "consignor": "Teton Ridge",
-    "name": "TALKIN DESIRES",
+    "name": "Talkin Desires",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152482&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -6269,7 +6269,7 @@
   "nrcha-2024:2058": {
     "id": "nrcha-2024:2058",
     "consignor": "Jeffrey & Jennifer Foland",
-    "name": "TEXAS TWO STEP",
+    "name": "Texas Two Step",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152298&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -6309,7 +6309,7 @@
   "nrcha-2024:2059": {
     "id": "nrcha-2024:2059",
     "consignor": null,
-    "name": "EMBRYO",
+    "name": "Embryo",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2025 embryo",
     "year": 2025,
@@ -6351,15 +6351,15 @@
   "nrcha-2024:2060": {
     "id": "nrcha-2024:2060",
     "consignor": "Barwick/Galyean",
-    "name": "SKIP TO MY LU",
+    "name": "Skip To My LU",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152254&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
     "color": "Sorrel",
     "sex": "stallion",
-    "pedigree": "(The Animal x Lu Sea Lu, by Smart Mate)",
+    "pedigree": "(The Animal x LU Sea LU, by Smart Mate)",
     "sire": "The Animal",
-    "dam": "Lu Sea Lu",
+    "dam": "LU Sea LU",
     "dam_sire": "Smart Mate",
     "sale_result": "$11,000",
     "amount_usd": 11000.0,
@@ -6391,7 +6391,7 @@
   "nrcha-2024:2061": {
     "id": "nrcha-2024:2061",
     "consignor": "Ken & Renee Jones",
-    "name": "THE QUEENS ENGLISH",
+    "name": "The Queens English",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152326&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -6431,7 +6431,7 @@
   "nrcha-2024:2062": {
     "id": "nrcha-2024:2062",
     "consignor": "Cannon Quarter Horses/Michelle Cannon",
-    "name": "STAR STRUCK OUTLAW",
+    "name": "Star Struck Outlaw",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152271&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -6471,7 +6471,7 @@
   "nrcha-2024:2063": {
     "id": "nrcha-2024:2063",
     "consignor": "Cooper Smith",
-    "name": "BADRISING SKY",
+    "name": "Badrising Sky",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152428&wv=1&catID=2316",
     "description": "2023 Blue Roan stallion",
     "year": 2023,
@@ -6510,8 +6510,8 @@
   },
   "nrcha-2024:2064": {
     "id": "nrcha-2024:2064",
-    "consignor": "Alan Chappell, Agent for Jamieson Performance Horses/Sheri Jamieson",
-    "name": "WR BOSSMAN",
+    "consignor": "Alan Chappell, Agent For Jamieson Performance Horses/Sheri Jamieson",
+    "name": "WR Bossman",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152323&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -6550,7 +6550,7 @@
   "nrcha-2024:2065": {
     "id": "nrcha-2024:2065",
     "consignor": "Leea Arnold/Dudley Caraway",
-    "name": "RARE ROAN BLEND",
+    "name": "Rare Roan Blend",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152243&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -6590,7 +6590,7 @@
   "nrcha-2024:2066": {
     "id": "nrcha-2024:2066",
     "consignor": "Billy Wolf",
-    "name": "DEALIN KITTENS",
+    "name": "Dealin Kittens",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152498&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -6629,8 +6629,8 @@
   },
   "nrcha-2024:2067": {
     "id": "nrcha-2024:2067",
-    "consignor": "Solo Select Horses LLC, Agent for Jon Stangeland & Natalie Larson",
-    "name": "REYZIN KITTYS ROMEO",
+    "consignor": "Solo Select Horses LLC, Agent For Jon Stangeland & Natalie Larson",
+    "name": "Reyzin Kittys Romeo",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152457&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -6669,8 +6669,8 @@
   },
   "nrcha-2024:2068": {
     "id": "nrcha-2024:2068",
-    "consignor": "Fulton Quien Sabe Ranches Lp",
-    "name": "QS TRAVELIN IN STYLE",
+    "consignor": "Fulton Quien Sabe Ranches LP",
+    "name": "QS Travelin In Style",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152307&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -6710,7 +6710,7 @@
   "nrcha-2024:2069": {
     "id": "nrcha-2024:2069",
     "consignor": "Ray Shell Ranch LLC",
-    "name": "RSR TIME FOR A STAR",
+    "name": "Rsr Time For A Star",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152415&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -6750,7 +6750,7 @@
   "nrcha-2024:2070": {
     "id": "nrcha-2024:2070",
     "consignor": "Barwick/Simpson/Burleson",
-    "name": "INDIAN POW WOW",
+    "name": "Indian Pow Wow",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152255&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -6790,15 +6790,15 @@
   "nrcha-2024:2071": {
     "id": "nrcha-2024:2071",
     "consignor": "Wagonhound Land & Livestock",
-    "name": "BOONS SHINEY NU CAT",
+    "name": "Boons Shiney NU Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152493&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
     "color": "Red Roan",
     "sex": "stallion",
-    "pedigree": "(WR This Cats Smart x Shiney Nu And Blu, by Once In A Blu Boon)",
+    "pedigree": "(WR This Cats Smart x Shiney NU And Blu, by Once In A Blu Boon)",
     "sire": "WR This Cats Smart",
-    "dam": "Shiney Nu And Blu",
+    "dam": "Shiney NU And Blu",
     "dam_sire": "Once In A Blu Boon",
     "sale_result": "$47,000",
     "amount_usd": 47000.0,
@@ -6830,7 +6830,7 @@
   "nrcha-2024:2072": {
     "id": "nrcha-2024:2072",
     "consignor": "Moncrief Quarter Horses LLC",
-    "name": "IM ONE TUFF CAT",
+    "name": "Im One Tuff Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152355&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -6870,7 +6870,7 @@
   "nrcha-2024:2073": {
     "id": "nrcha-2024:2073",
     "consignor": "San Juan Ranch",
-    "name": "SJR COCO MIST",
+    "name": "SJR Coco Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152387&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -6909,8 +6909,8 @@
   },
   "nrcha-2024:2074": {
     "id": "nrcha-2024:2074",
-    "consignor": "Pro Fit Equine, Agent for Diane Mesmer",
-    "name": "TIMELESS DESIGN",
+    "consignor": "Pro Fit Equine, Agent For Diane Mesmer",
+    "name": "Timeless Design",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152348&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -6949,7 +6949,7 @@
   "nrcha-2024:2075": {
     "id": "nrcha-2024:2075",
     "consignor": "Xit Ranch",
-    "name": "XIT RED BLUFFS",
+    "name": "Xit Red Bluffs",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152504&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -6988,8 +6988,8 @@
   },
   "nrcha-2024:2076": {
     "id": "nrcha-2024:2076",
-    "consignor": "Marty Powers, Agent for Howard Spradlin",
-    "name": "PG STARLIGHT",
+    "consignor": "Marty Powers, Agent For Howard Spradlin",
+    "name": "PG Starlight",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152366&wv=1&catID=2316",
     "description": "2023 Gray stallion",
     "year": 2023,
@@ -7029,7 +7029,7 @@
   "nrcha-2024:2077": {
     "id": "nrcha-2024:2077",
     "consignor": null,
-    "name": "IM REYLY TUFF",
+    "name": "Im Reyly Tuff",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 mare",
     "year": 2023,
@@ -7069,8 +7069,8 @@
   },
   "nrcha-2024:2078": {
     "id": "nrcha-2024:2078",
-    "consignor": "Moffitt Equine LLC, Agent for Lil Equine LLC",
-    "name": "BREAK ON ME",
+    "consignor": "Moffitt Equine LLC, Agent For Lil Equine LLC",
+    "name": "Break On Me",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152343&wv=1&catID=2316",
     "description": "2013 Sorrel mare",
     "year": 2013,
@@ -7109,7 +7109,7 @@
   "nrcha-2024:2079": {
     "id": "nrcha-2024:2079",
     "consignor": "Lee & Holly Francois",
-    "name": "DESIRES ONE TIME",
+    "name": "Desires One Time",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152299&wv=1&catID=2316",
     "description": "2011 Red Roan mare",
     "year": 2011,
@@ -7148,8 +7148,8 @@
   },
   "nrcha-2024:2080": {
     "id": "nrcha-2024:2080",
-    "consignor": "Elizabeth Horve Clark, Agent for Red Arrow Ranch LLC",
-    "name": "HELLO REBYL",
+    "consignor": "Elizabeth Horve Clark, Agent For Red Arrow Ranch LLC",
+    "name": "Hello Rebyl",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152372&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -7188,7 +7188,7 @@
   "nrcha-2024:2081": {
     "id": "nrcha-2024:2081",
     "consignor": "Stevenson's Quarter Horses/Bill Stevenson",
-    "name": "CALL ME MELODY",
+    "name": "Call Me Melody",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152465&wv=1&catID=2316",
     "description": "2023 Bay Roan mare",
     "year": 2023,
@@ -7228,7 +7228,7 @@
   "nrcha-2024:2082": {
     "id": "nrcha-2024:2082",
     "consignor": null,
-    "name": "EMBRYO",
+    "name": "Embryo",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2025 embryo",
     "year": 2025,
@@ -7270,7 +7270,7 @@
   "nrcha-2024:2083": {
     "id": "nrcha-2024:2083",
     "consignor": "Teton Ridge",
-    "name": "SPEAK TO MY SOUL",
+    "name": "Speak To My Soul",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152479&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -7310,7 +7310,7 @@
   "nrcha-2024:2084": {
     "id": "nrcha-2024:2084",
     "consignor": "T Bar K Cutting Horses",
-    "name": "STRAIGHTOUTACOMPTON",
+    "name": "Straightoutacompton",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152475&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -7349,8 +7349,8 @@
   },
   "nrcha-2024:2085": {
     "id": "nrcha-2024:2085",
-    "consignor": "Solo Select Horses LLC, Agent for Ty Smith",
-    "name": "MAKE EM ACT RIGHT",
+    "consignor": "Solo Select Horses LLC, Agent For Ty Smith",
+    "name": "Make EM Act Right",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152454&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -7390,7 +7390,7 @@
   "nrcha-2024:2086": {
     "id": "nrcha-2024:2086",
     "consignor": "Alan & Allison Chappell",
-    "name": "SUGAR RIMMED MARTINI",
+    "name": "Sugar Rimmed Martini",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152277&wv=1&catID=2316",
     "description": "2019 Red Roan mare",
     "year": 2019,
@@ -7430,7 +7430,7 @@
   "nrcha-2024:2087": {
     "id": "nrcha-2024:2087",
     "consignor": "San Juan Ranch",
-    "name": "SJR MISTS REYLYNN",
+    "name": "SJR Mists Reylynn",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152400&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -7470,7 +7470,7 @@
   "nrcha-2024:2088": {
     "id": "nrcha-2024:2088",
     "consignor": "Cynthia Patty",
-    "name": "LET THE BEAT DROP",
+    "name": "Let The Beat Drop",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152361&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -7510,7 +7510,7 @@
   "nrcha-2024:2089": {
     "id": "nrcha-2024:2089",
     "consignor": null,
-    "name": "SMOKETILION",
+    "name": "Smoketilion",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 stallion",
     "year": 2023,
@@ -7550,8 +7550,8 @@
   },
   "nrcha-2024:2090": {
     "id": "nrcha-2024:2090",
-    "consignor": "Elizabeth Horve Clark, Agent for Red Arrow Ranch LLC",
-    "name": "KATZMEIFYOUCAN",
+    "consignor": "Elizabeth Horve Clark, Agent For Red Arrow Ranch LLC",
+    "name": "Katzmeifyoucan",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152371&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -7589,8 +7589,8 @@
   },
   "nrcha-2024:2091": {
     "id": "nrcha-2024:2091",
-    "consignor": "William & Carla Mcelligott",
-    "name": "REYZIN YOU 55",
+    "consignor": "William & Carla McElligott",
+    "name": "Reyzin You 55",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152345&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -7629,8 +7629,8 @@
   },
   "nrcha-2024:2092": {
     "id": "nrcha-2024:2092",
-    "consignor": "Cooper Smith, Agent for Neal & Jody Wanless",
-    "name": "PRINCE HARY",
+    "consignor": "Cooper Smith, Agent For Neal & Jody Wanless",
+    "name": "Prince Hary",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152425&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -7669,8 +7669,8 @@
   },
   "nrcha-2024:2093": {
     "id": "nrcha-2024:2093",
-    "consignor": "Sharra Sage, Agent for Brent Steward/Rocking Bs Ranch",
-    "name": "RBS MACHO NACHO MAN",
+    "consignor": "Sharra Sage, Agent For Brent Steward/Rocking BS Ranch",
+    "name": "RBS Macho Nacho Man",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152472&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -7709,7 +7709,7 @@
   "nrcha-2024:2094": {
     "id": "nrcha-2024:2094",
     "consignor": null,
-    "name": "SMOKE N METAL",
+    "name": "Smoke N Metal",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 stallion",
     "year": 2023,
@@ -7750,7 +7750,7 @@
   "nrcha-2024:2095": {
     "id": "nrcha-2024:2095",
     "consignor": "Scott & Melissa Weis",
-    "name": "MONEY REBEL",
+    "name": "Money Rebel",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152503&wv=1&catID=2316",
     "description": "2019 Red Roan mare",
     "year": 2019,
@@ -7790,7 +7790,7 @@
   "nrcha-2024:2096": {
     "id": "nrcha-2024:2096",
     "consignor": "Teton Ridge",
-    "name": "FOREVER TALKIN TRASH",
+    "name": "Forever Talkin Trash",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152483&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -7829,8 +7829,8 @@
   },
   "nrcha-2024:2097": {
     "id": "nrcha-2024:2097",
-    "consignor": "Sueno Horse & Cattle Co LLC",
-    "name": "DIAMOND IN THE SANN",
+    "consignor": "Sueno Horse & Cattle CO LLC",
+    "name": "Diamond In The Sann",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152473&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -7870,7 +7870,7 @@
   "nrcha-2024:2098": {
     "id": "nrcha-2024:2098",
     "consignor": "K & L Phillips",
-    "name": "CINDERELLA SPARKS",
+    "name": "Cinderella Sparks",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152362&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -7910,7 +7910,7 @@
   "nrcha-2024:2099": {
     "id": "nrcha-2024:2099",
     "consignor": "Edward Or Carol Seaton",
-    "name": "HERSHEL DUAL REYISH",
+    "name": "Hershel Dual Reyish",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152408&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -7949,8 +7949,8 @@
   },
   "nrcha-2024:2100": {
     "id": "nrcha-2024:2100",
-    "consignor": "Elizabeth Horve Clark, Agent for Red Arrow Ranch LLC",
-    "name": "SHES BAD N ALL",
+    "consignor": "Elizabeth Horve Clark, Agent For Red Arrow Ranch LLC",
+    "name": "Shes Bad N All",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152370&wv=1&catID=2316",
     "description": "2023 Black mare",
     "year": 2023,
@@ -7988,8 +7988,8 @@
   },
   "nrcha-2024:2101": {
     "id": "nrcha-2024:2101",
-    "consignor": "Holly Millard-Sik/Cutting S Ranch Inc.",
-    "name": "CSR TATUMS MVP",
+    "consignor": "Holly Millard-Sik/Cutting S Ranch INC.",
+    "name": "Csr Tatums MVP",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152350&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -8028,8 +8028,8 @@
   },
   "nrcha-2024:2102": {
     "id": "nrcha-2024:2102",
-    "consignor": "Ed John, Agent for Whispering Willows Ranch LLC",
-    "name": "THIS ONE TIME",
+    "consignor": "Ed John, Agent For Whispering Willows Ranch LLC",
+    "name": "This One Time",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152495&wv=1&catID=2316",
     "description": "2009 Chestnut stallion",
     "year": 2009,
@@ -8068,7 +8068,7 @@
   "nrcha-2024:2103": {
     "id": "nrcha-2024:2103",
     "consignor": "San Juan Ranch",
-    "name": "SJR MISTS LUCKY STAR",
+    "name": "SJR Mists Lucky Star",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152390&wv=1&catID=2316",
     "description": "2023 Buckskin stallion",
     "year": 2023,
@@ -8108,7 +8108,7 @@
   "nrcha-2024:2104": {
     "id": "nrcha-2024:2104",
     "consignor": "Scott Willis",
-    "name": "SPARK ONE TIME",
+    "name": "Spark One Time",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152496&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -8148,7 +8148,7 @@
   "nrcha-2024:2105": {
     "id": "nrcha-2024:2105",
     "consignor": "Jason Parker",
-    "name": "PLL VON MATE",
+    "name": "Pll Von Mate",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152360&wv=1&catID=2316",
     "description": "2023 Bay Roan mare",
     "year": 2023,
@@ -8188,7 +8188,7 @@
   "nrcha-2024:2106": {
     "id": "nrcha-2024:2106",
     "consignor": "Jason Parker",
-    "name": "A REBELS LEGACY",
+    "name": "A Rebels Legacy",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152359&wv=1&catID=2316",
     "description": "2019 Chestnut mare",
     "year": 2019,
@@ -8227,8 +8227,8 @@
   },
   "nrcha-2024:2107": {
     "id": "nrcha-2024:2107",
-    "consignor": "Solo Select Horses LLC, Agent for Jess Merkley",
-    "name": "RANK 34",
+    "consignor": "Solo Select Horses LLC, Agent For Jess Merkley",
+    "name": "Rank 34",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152346&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -8268,7 +8268,7 @@
   "nrcha-2024:2108": {
     "id": "nrcha-2024:2108",
     "consignor": "Birgit Self",
-    "name": "TUFF CRACKIN CHIC",
+    "name": "Tuff Crackin Chic",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152409&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -8308,7 +8308,7 @@
   "nrcha-2024:2109": {
     "id": "nrcha-2024:2109",
     "consignor": "K & L Phillips",
-    "name": "APEROL SPRITZ",
+    "name": "Aperol Spritz",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152363&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -8348,7 +8348,7 @@
   "nrcha-2024:2110": {
     "id": "nrcha-2024:2110",
     "consignor": "Rick Smith",
-    "name": "SMOOTH TERRIFIC",
+    "name": "Smooth Terrific",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152430&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -8388,7 +8388,7 @@
   "nrcha-2024:2111": {
     "id": "nrcha-2024:2111",
     "consignor": "Stevenson's Quarter Horses/Bill Stevenson",
-    "name": "CASH IN THE MELODY",
+    "name": "Cash In The Melody",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152464&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -8428,7 +8428,7 @@
   "nrcha-2024:2112": {
     "id": "nrcha-2024:2112",
     "consignor": "Cannon Quarter Horses/Michelle Cannon",
-    "name": "REYSIN NICKLES",
+    "name": "Reysin Nickles",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152270&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -8468,7 +8468,7 @@
   "nrcha-2024:2113": {
     "id": "nrcha-2024:2113",
     "consignor": "Wyatt Imus",
-    "name": "IR VON JOVI",
+    "name": "IR Von Jovi",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152321&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -8507,8 +8507,8 @@
   },
   "nrcha-2024:2114": {
     "id": "nrcha-2024:2114",
-    "consignor": "Sdp Buffalo Ranch",
-    "name": "SDP NACHOMANN",
+    "consignor": "SDP Buffalo Ranch",
+    "name": "SDP Nachomann",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152404&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -8547,8 +8547,8 @@
   },
   "nrcha-2024:2115": {
     "id": "nrcha-2024:2115",
-    "consignor": "Fulton Quien Sabe Ranches Lp",
-    "name": "GUNNABE REYZIN CASH",
+    "consignor": "Fulton Quien Sabe Ranches LP",
+    "name": "Gunnabe Reyzin Cash",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152306&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -8587,8 +8587,8 @@
   },
   "nrcha-2024:2116": {
     "id": "nrcha-2024:2116",
-    "consignor": "Marty Powers, Agent for Howard Spradlin",
-    "name": "WC HOLLYWOOD CAT",
+    "consignor": "Marty Powers, Agent For Howard Spradlin",
+    "name": "WC Hollywood Cat",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152367&wv=1&catID=2316",
     "description": "2023 Black stallion",
     "year": 2023,
@@ -8627,8 +8627,8 @@
   },
   "nrcha-2024:2117": {
     "id": "nrcha-2024:2117",
-    "consignor": "Bryan Wright, DVM",
-    "name": "TUFF TO REYPLACE",
+    "consignor": "Bryan Wright, Dvm",
+    "name": "Tuff To Reyplace",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152516&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -8668,7 +8668,7 @@
   "nrcha-2024:2118": {
     "id": "nrcha-2024:2118",
     "consignor": "Billy Wolf",
-    "name": "METALLIC REYLINQUISH",
+    "name": "Metallic Reylinquish",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152499&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -8708,7 +8708,7 @@
   "nrcha-2024:2119": {
     "id": "nrcha-2024:2119",
     "consignor": "Sarco Creek Ranch",
-    "name": "SCR CALL ME CANDY",
+    "name": "Scr Call Me Candy",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152402&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -8748,7 +8748,7 @@
   "nrcha-2024:2120": {
     "id": "nrcha-2024:2120",
     "consignor": "Xit Ranch",
-    "name": "XIT PALO DURO",
+    "name": "Xit Palo Duro",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152505&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -8788,7 +8788,7 @@
   "nrcha-2024:2121": {
     "id": "nrcha-2024:2121",
     "consignor": "Wagonhound Land & Livestock",
-    "name": "FIDDLE FOR ME DEAR",
+    "name": "Fiddle For Me Dear",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152489&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -8828,7 +8828,7 @@
   "nrcha-2024:2122": {
     "id": "nrcha-2024:2122",
     "consignor": "San Juan Ranch",
-    "name": "SJR CINNAMON MIST",
+    "name": "SJR Cinnamon Mist",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152384&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -8868,7 +8868,7 @@
   "nrcha-2024:2123": {
     "id": "nrcha-2024:2123",
     "consignor": "Hope Mills",
-    "name": "HES GOT THE JULES",
+    "name": "Hes Got The Jules",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152351&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -8908,7 +8908,7 @@
   "nrcha-2024:2124": {
     "id": "nrcha-2024:2124",
     "consignor": "Hill Ranches",
-    "name": "REBEL IMPACT",
+    "name": "Rebel Impact",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152319&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -8948,15 +8948,15 @@
   "nrcha-2024:2125": {
     "id": "nrcha-2024:2125",
     "consignor": "Sherry Robbins",
-    "name": "COWGURLS GUN",
+    "name": "Cowgurls Gun",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152375&wv=1&catID=2316",
     "description": "2023 Gray mare",
     "year": 2023,
     "color": "Gray",
     "sex": "mare",
-    "pedigree": "(Playgun x CDs Modern Millie, by Little Seabiscuit)",
+    "pedigree": "(Playgun x Cds Modern Millie, by Little Seabiscuit)",
     "sire": "Playgun",
-    "dam": "CDs Modern Millie",
+    "dam": "Cds Modern Millie",
     "dam_sire": "Little Seabiscuit",
     "sale_result": "$49,000",
     "amount_usd": 49000.0,
@@ -8988,7 +8988,7 @@
   "nrcha-2024:2126": {
     "id": "nrcha-2024:2126",
     "consignor": "Moncrief Quarter Horses LLC",
-    "name": "IM TUFF AND STYLISH",
+    "name": "Im Tuff And Stylish",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152356&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -9027,8 +9027,8 @@
   },
   "nrcha-2024:2127": {
     "id": "nrcha-2024:2127",
-    "consignor": "Antonio Sigala, Agent for Jose Sigala",
-    "name": "COINTREAU",
+    "consignor": "Antonio Sigala, Agent For Jose Sigala",
+    "name": "Cointreau",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152416&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -9067,7 +9067,7 @@
   "nrcha-2024:2128": {
     "id": "nrcha-2024:2128",
     "consignor": null,
-    "name": "PENDING",
+    "name": "Pending",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 mare",
     "year": 2023,
@@ -9107,8 +9107,8 @@
   },
   "nrcha-2024:2129": {
     "id": "nrcha-2024:2129",
-    "consignor": "Sueno Horse & Cattle Co LLC",
-    "name": "SANTO SUENO",
+    "consignor": "Sueno Horse & Cattle CO LLC",
+    "name": "Santo Sueno",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152474&wv=1&catID=2316",
     "description": "2023 Chestnut gelding",
     "year": 2023,
@@ -9148,7 +9148,7 @@
   "nrcha-2024:2130": {
     "id": "nrcha-2024:2130",
     "consignor": "Buck Creek Quarter Horses LLC",
-    "name": "BORDERLINE OBSESSED",
+    "name": "Borderline Obsessed",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152262&wv=1&catID=2316",
     "description": "2023 Black stallion",
     "year": 2023,
@@ -9188,7 +9188,7 @@
   "nrcha-2024:2131": {
     "id": "nrcha-2024:2131",
     "consignor": "Wagonhound Land & Livestock",
-    "name": "ONE TUFF TWISTER",
+    "name": "One Tuff Twister",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152490&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -9228,7 +9228,7 @@
   "nrcha-2024:2132": {
     "id": "nrcha-2024:2132",
     "consignor": "Steve & Alicia Billman",
-    "name": "GRAND KINGDOM",
+    "name": "Grand Kingdom",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152260&wv=1&catID=2316",
     "description": "2023 Palomino stallion",
     "year": 2023,
@@ -9268,7 +9268,7 @@
   "nrcha-2024:2133": {
     "id": "nrcha-2024:2133",
     "consignor": "R. Jeffrey Simpson/Simpson Quarter Horses",
-    "name": "DAKOTA BLUE SHINING",
+    "name": "Dakota Blue Shining",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152420&wv=1&catID=2316",
     "description": "2023 Black mare",
     "year": 2023,
@@ -9308,7 +9308,7 @@
   "nrcha-2024:2134": {
     "id": "nrcha-2024:2134",
     "consignor": "Simpson Quarter Horses",
-    "name": "CATLIKE KIT",
+    "name": "Catlike Kit",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152421&wv=1&catID=2316",
     "description": "2006 Sorrel mare",
     "year": 2006,
@@ -9348,7 +9348,7 @@
   "nrcha-2024:2135": {
     "id": "nrcha-2024:2135",
     "consignor": "Billy Wolf",
-    "name": "BLUE BOON BIZNESS",
+    "name": "Blue Boon Bizness",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152500&wv=1&catID=2316",
     "description": "2023 Bay mare",
     "year": 2023,
@@ -9388,7 +9388,7 @@
   "nrcha-2024:2136": {
     "id": "nrcha-2024:2136",
     "consignor": "San Juan Ranch",
-    "name": "SJR CASH N DIAMONDS",
+    "name": "SJR Cash N Diamonds",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152394&wv=1&catID=2316",
     "description": "2023 Palomino stallion",
     "year": 2023,
@@ -9428,7 +9428,7 @@
   "nrcha-2024:2137": {
     "id": "nrcha-2024:2137",
     "consignor": "Samarati Giuseppe",
-    "name": "GREYISH",
+    "name": "Greyish",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152311&wv=1&catID=2316",
     "description": "2023 Gray mare",
     "year": 2023,
@@ -9468,15 +9468,15 @@
   "nrcha-2024:2138": {
     "id": "nrcha-2024:2138",
     "consignor": "Tgr Quarter Horses LLC",
-    "name": "LOVE YA TOMORROW",
+    "name": "Love Ya Tomorrow",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152484&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
     "color": "Sorrel",
     "sex": "mare",
-    "pedigree": "(WR This Cats Smart x Lenas Nu Annie, by Shiners Lena Doc)",
+    "pedigree": "(WR This Cats Smart x Lenas NU Annie, by Shiners Lena Doc)",
     "sire": "WR This Cats Smart",
-    "dam": "Lenas Nu Annie",
+    "dam": "Lenas NU Annie",
     "dam_sire": "Shiners Lena Doc",
     "sale_result": "$25,000",
     "amount_usd": 25000.0,
@@ -9508,7 +9508,7 @@
   "nrcha-2024:2139": {
     "id": "nrcha-2024:2139",
     "consignor": "Cannon Quarter Horses/Michelle Cannon",
-    "name": "TRULY AN OUTLAW",
+    "name": "Truly An Outlaw",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152267&wv=1&catID=2316",
     "description": "2023 Buckskin stallion",
     "year": 2023,
@@ -9548,7 +9548,7 @@
   "nrcha-2024:2140": {
     "id": "nrcha-2024:2140",
     "consignor": "Barwick/Simpson/Nail",
-    "name": "STEREYO TYPE",
+    "name": "Stereyo Type",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152257&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -9587,8 +9587,8 @@
   },
   "nrcha-2024:2141": {
     "id": "nrcha-2024:2141",
-    "consignor": "William & Carla Mcelligott",
-    "name": "WR THIS GUYS SMART",
+    "consignor": "William & Carla McElligott",
+    "name": "WR This Guys Smart",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152344&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -9627,8 +9627,8 @@
   },
   "nrcha-2024:2142": {
     "id": "nrcha-2024:2142",
-    "consignor": "Solo Select Horses LLC, Agent for Shane Boston",
-    "name": "AMERICAN REBELUTION",
+    "consignor": "Solo Select Horses LLC, Agent For Shane Boston",
+    "name": "American Rebelution",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152442&wv=1&catID=2316",
     "description": "2023 Red Roan stallion",
     "year": 2023,
@@ -9668,7 +9668,7 @@
   "nrcha-2024:2143": {
     "id": "nrcha-2024:2143",
     "consignor": "Cooper Smith",
-    "name": "AUTUMNISH",
+    "name": "Autumnish",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152423&wv=1&catID=2316",
     "description": "2023 Bay stallion",
     "year": 2023,
@@ -9707,8 +9707,8 @@
   },
   "nrcha-2024:2144": {
     "id": "nrcha-2024:2144",
-    "consignor": "Sharra Sage, Agent for Brent Steward/Rocking Bs Ranch",
-    "name": "RBS CINNAMON GIRL",
+    "consignor": "Sharra Sage, Agent For Brent Steward/Rocking BS Ranch",
+    "name": "RBS Cinnamon Girl",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152471&wv=1&catID=2316",
     "description": "2023 Red Roan mare",
     "year": 2023,
@@ -9747,7 +9747,7 @@
   "nrcha-2024:2145": {
     "id": "nrcha-2024:2145",
     "consignor": "Linda Fielhaber",
-    "name": "SF FANCY PANTS",
+    "name": "SF Fancy Pants",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152295&wv=1&catID=2316",
     "description": "2023 Chestnut stallion",
     "year": 2023,
@@ -9786,8 +9786,8 @@
   },
   "nrcha-2024:2146": {
     "id": "nrcha-2024:2146",
-    "consignor": "Alan Chappell, Agent for Jamieson Performance Horses/Sheri Jamieson",
-    "name": "WR JAZZMAN",
+    "consignor": "Alan Chappell, Agent For Jamieson Performance Horses/Sheri Jamieson",
+    "name": "WR Jazzman",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152322&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -9826,7 +9826,7 @@
   "nrcha-2024:2147": {
     "id": "nrcha-2024:2147",
     "consignor": null,
-    "name": "VB LITTLE HICKORY",
+    "name": "VB Little Hickory",
     "catalog_url": "https://www.quarterhorsenews.com/2024/10/sale-results-western-bloodstock-nrcha-snaffle-bit-futurity-sales-2024/",
     "description": "2023 stallion",
     "year": 2023,
@@ -9866,8 +9866,8 @@
   },
   "nrcha-2024:2148": {
     "id": "nrcha-2024:2148",
-    "consignor": "Sdp Buffalo Ranch",
-    "name": "SDP RUBY ROSE",
+    "consignor": "SDP Buffalo Ranch",
+    "name": "SDP Ruby Rose",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152405&wv=1&catID=2316",
     "description": "2023 Chestnut mare",
     "year": 2023,
@@ -9907,7 +9907,7 @@
   "nrcha-2024:2149": {
     "id": "nrcha-2024:2149",
     "consignor": "Jason Parker",
-    "name": "MISS TALKIN REYCINE",
+    "name": "Miss Talkin Reycine",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152358&wv=1&catID=2316",
     "description": "2018 Sorrel mare",
     "year": 2018,
@@ -9947,7 +9947,7 @@
   "nrcha-2024:2150": {
     "id": "nrcha-2024:2150",
     "consignor": "Stevenson's Quarter Horses/Bill Stevenson",
-    "name": "DONT TALK BACK",
+    "name": "Dont Talk Back",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152466&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -9987,7 +9987,7 @@
   "nrcha-2024:2151": {
     "id": "nrcha-2024:2151",
     "consignor": "Teton Ridge",
-    "name": "JULES ON MY BUCKLE",
+    "name": "Jules On My Buckle",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152478&wv=1&catID=2316",
     "description": "2023 Palomino mare",
     "year": 2023,
@@ -10026,8 +10026,8 @@
   },
   "nrcha-2024:2152": {
     "id": "nrcha-2024:2152",
-    "consignor": "Solo Select Horses LLC, Agent for Scott Wagner",
-    "name": "HOT BLONDE",
+    "consignor": "Solo Select Horses LLC, Agent For Scott Wagner",
+    "name": "Hot Blonde",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152461&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -10066,7 +10066,7 @@
   "nrcha-2024:2153": {
     "id": "nrcha-2024:2153",
     "consignor": "San Juan Ranch",
-    "name": "SJR MISTS XQUIZITGEM",
+    "name": "SJR Mists Xquizitgem",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152509&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -10106,7 +10106,7 @@
   "nrcha-2024:2154": {
     "id": "nrcha-2024:2154",
     "consignor": "Rick Thompson",
-    "name": "TUFF LIKE STEVIE",
+    "name": "Tuff Like Stevie",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152485&wv=1&catID=2316",
     "description": "2023 Sorrel stallion",
     "year": 2023,
@@ -10146,7 +10146,7 @@
   "nrcha-2024:2155": {
     "id": "nrcha-2024:2155",
     "consignor": "Rick Smith",
-    "name": "ZIP MY REYNGLERS",
+    "name": "Zip My Reynglers",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152431&wv=1&catID=2316",
     "description": "2023 Sorrel mare",
     "year": 2023,
@@ -10186,7 +10186,7 @@
   "nrcha-2024:2156": {
     "id": "nrcha-2024:2156",
     "consignor": "Sprig Haven Farms",
-    "name": "REYZIN THE SHINE",
+    "name": "Reyzin The Shine",
     "catalog_url": "https://catalogs.robinglenn.com/account/RGPCatBTNew.aspx?hid=152463&wv=1&catID=2316",
     "description": "2023 Palomino stallion",
     "year": 2023,

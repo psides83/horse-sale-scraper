@@ -7,7 +7,7 @@ import {BarChart,Bar,XAxis,YAxis,CartesianGrid,Tooltip,LineChart,Line,Legend} fr
 import {X,Download,Search} from 'lucide-react';
 import {consignorLots,consignorUrl} from '@/lib/consignors';
 import type {Horse} from '@/lib/analytics';
-import {age,status,stats,groups,money,compact,horseKey} from '@/lib/analytics';
+import {age,status,stats,groups,money,compact,horseKey,uniqueNames,normalizeName} from '@/lib/analytics';
 import type {SaleEvent} from '@/lib/sales';
 import type {SaleSelection} from '@/lib/sale-selection';
 import {selectedSaleHorses} from '@/lib/sale-selection';
@@ -29,8 +29,8 @@ export default function BloodlineProfile({horses,events,initialKind,initialName,
  const dialog=useRef<HTMLDialogElement>(null);
  useEffect(()=>{if(selected)dialog.current?.showModal();else dialog.current?.close()},[selected]);
  const scoped=useMemo(()=>selectedSaleHorses(horses,saleIds),[horses,saleIds]);
- const names=[...new Set(scoped.map(h=>h[kind]).filter((v):v is string=>!!v))].sort();
- const profileName=name||names[0]||'';
+ const names=uniqueNames(scoped.map(h=>h[kind]));
+ const profileName=names.find(n=>normalizeName(n)===normalizeName(name))||name||names[0]||'';
  const lots=useMemo(()=>kind==='consignor'?consignorLots(scoped,profileName):bloodlineLots(scoped,kind,profileName),[scoped,kind,profileName]);
  const filtered=lots.filter(h=>(ageFilter==='All ages'||age(h)===ageFilter)&&(sex==='All sexes'||h.sex===sex)&&(outcome==='All outcomes'||status(h)===outcome)&&(!query||[h.name,h.hip,h.sire,h.dam,h.consignor].some(v=>v?.toLowerCase().includes(query.toLowerCase()))));
  const s=stats(filtered),sold=filtered.filter(h=>status(h)==='Sold'),unreported=filtered.filter(h=>status(h)==='Unreported').length,withdrawn=filtered.filter(h=>status(h)==='Withdrawn').length;
