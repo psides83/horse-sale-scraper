@@ -342,7 +342,7 @@ The article host may reject automated HTTP requests. If so, open the public arti
 
 ### Focused research sections
 
-Overview shows headline results, commission estimates, market distribution, and links to deeper research. Market Trends owns the historical charts and yearly tables. Bloodlines and Consignors own their respective rankings and profile links. Explore Lots owns the full paginated catalog and horse selection tools; it no longer repeats on every section.
+Overview shows headline results, commission estimates, market distribution, and links to deeper research. Market Trends owns the historical charts and yearly tables. Bloodlines and Consignors own their respective rankings and profile links. The full paginated catalog and horse selection tools are available on Overview and Explore Lots; the other sections keep their specialized analysis.
 
 Sale Comparison keeps selected events separate and requires at least two explicitly selected sales. Choose a reference sale to see median/average price changes and clearance differences (percentage points), plus per-event outcomes and result coverage. Coverage is `(sold + RNA) / (matching lots - withdrawn)`; sold/catalog uses every matching lot. Percentage-based price-range and outcome comparisons account for different sale sizes. Shared cohorts compare calendar age, sex, and discipline, requiring the minimum sold sample on both sides. They are descriptive group comparisons, not repeat-horse returns or evidence that a sale causes a price premium. Incomplete/active results are flagged, and selected events with zero matching lots remain visible with unavailable metrics shown as dashes. Shared research views retain the reference sale.
 
