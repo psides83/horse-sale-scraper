@@ -2824,11 +2824,11 @@
     "sire": "THIRD EDGE",
     "dam": "LADYS DUALIN MERADA",
     "dam_sire": "DUAL SMART REY",
-    "sale_result": "$80,000 RNA",
+    "sale_result": "$80,000",
     "amount_usd": 80000.0,
-    "rna": true,
+    "rna": false,
     "withdrawn": false,
-    "card_text": "2026 Consigned by Torakina Ranch, Agent for Carl Pollard LADYS ON EDGE 2024 red roan mare (THIRD EDGE x LADYS DUALIN MERADA, by DUAL SMART REY) $80,000 RNA"
+    "card_text": "2026 Consigned by Torakina Ranch, Agent for Carl Pollard LADYS ON EDGE 2024 red roan mare (THIRD EDGE x LADYS DUALIN MERADA, by DUAL SMART REY) $80,000"
   },
   "2027": {
     "id": "2027",
@@ -4686,11 +4686,11 @@
     "sire": "DUAL REYISH",
     "dam": "SMART LITTLE PAPRIKA",
     "dam_sire": "SMART LITTLE LENA",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$60,000 RNA",
+    "amount_usd": 60000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3001 Consigned by Alejandro Banuelos Performance Horses PAPI DE REYES 2024 sorrel stallion (DUAL REYISH x SMART LITTLE PAPRIKA, by SMART LITTLE LENA)"
+    "card_text": "3001 Consigned by Alejandro Banuelos Performance Horses PAPI DE REYES 2024 sorrel stallion (DUAL REYISH x SMART LITTLE PAPRIKA, by SMART LITTLE LENA) $60,000 RNA"
   },
   "3002": {
     "id": "3002",
@@ -4705,11 +4705,11 @@
     "sire": "DUAL REYISH",
     "dam": "FANCY WASNT MY NAME",
     "dam_sire": "ONE TIME PEPTO",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$135,000 RNA",
+    "amount_usd": 135000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3002 Consigned by Tyson Benson, Agent for Travis & Rene David SON OF A SINNERR 2024 sorrel stallion (DUAL REYISH x FANCY WASNT MY NAME, by ONE TIME PEPTO)"
+    "card_text": "3002 Consigned by Tyson Benson, Agent for Travis & Rene David SON OF A SINNERR 2024 sorrel stallion (DUAL REYISH x FANCY WASNT MY NAME, by ONE TIME PEPTO) $135,000 RNA"
   },
   "3003": {
     "id": "3003",
@@ -4724,11 +4724,11 @@
     "sire": "METALLICS MVP",
     "dam": "BILLIE SWEET N SASSY",
     "dam_sire": "SWEET LIL PEPTO",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$12,000",
+    "amount_usd": 12000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3003 Consigned by Daniel Blackman, Agent for Gerry & Debbie Gehring SWEET IRON 2024 bay mare (METALLICS MVP x BILLIE SWEET N SASSY, by SWEET LIL PEPTO)"
+    "card_text": "3003 Consigned by Daniel Blackman, Agent for Gerry & Debbie Gehring SWEET IRON 2024 bay mare (METALLICS MVP x BILLIE SWEET N SASSY, by SWEET LIL PEPTO) $12,000"
   },
   "3004": {
     "id": "3004",
@@ -4743,11 +4743,11 @@
     "sire": "METALLIC CAT",
     "dam": "BLACK AND BLU",
     "dam_sire": "ONCE IN A BLU BOON",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$95,000 RNA",
+    "amount_usd": 95000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3004 Consigned by CC Performance Horses, Agent for Carlos Calero SIGRID 2024 red roan mare (METALLIC CAT x BLACK AND BLU, by ONCE IN A BLU BOON)"
+    "card_text": "3004 Consigned by CC Performance Horses, Agent for Carlos Calero SIGRID 2024 red roan mare (METALLIC CAT x BLACK AND BLU, by ONCE IN A BLU BOON) $95,000 RNA"
   },
   "3005": {
     "id": "3005",
@@ -4762,11 +4762,11 @@
     "sire": "STEVIE REY VON",
     "dam": "MY SWEET CAT",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$15,000",
+    "amount_usd": 15000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3005 Consigned by Trent & Julie Jorgensen WATERMELON KRAWL 2024 chestnut mare (STEVIE REY VON x MY SWEET CAT, by HIGH BROW CAT)"
+    "card_text": "3005 Consigned by Trent & Julie Jorgensen WATERMELON KRAWL 2024 chestnut mare (STEVIE REY VON x MY SWEET CAT, by HIGH BROW CAT) $15,000"
   },
   "3006": {
     "id": "3006",
@@ -4781,11 +4781,11 @@
     "sire": "THIRD EDGE",
     "dam": "SMOOTH AS A TWIST",
     "dam_sire": "SMOOTH AS A CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$75,000",
+    "amount_usd": 75000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3006 Consigned by Dea & Nicole Hopper (Charles Dorsey, Agent) A SMOOTH EDGE 2024 bay roan mare (THIRD EDGE x SMOOTH AS A TWIST, by SMOOTH AS A CAT)"
+    "card_text": "3006 Consigned by Dea & Nicole Hopper (Charles Dorsey, Agent) A SMOOTH EDGE 2024 bay roan mare (THIRD EDGE x SMOOTH AS A TWIST, by SMOOTH AS A CAT) $75,000"
   },
   "3007": {
     "id": "3007",
@@ -4800,11 +4800,11 @@
     "sire": "STEVIE REY VON",
     "dam": "KHALEESI KAT",
     "dam_sire": "BET HESA CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$40,000 RNA",
+    "amount_usd": 40000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3007 Consigned by Jose Ortiz Rubio (Jamie Aguilar, Agent) LONG MAY HE REYN 2024 red roan stallion (STEVIE REY VON x KHALEESI KAT, by BET HESA CAT)"
+    "card_text": "3007 Consigned by Jose Ortiz Rubio (Jamie Aguilar, Agent) LONG MAY HE REYN 2024 red roan stallion (STEVIE REY VON x KHALEESI KAT, by BET HESA CAT) $40,000 RNA"
   },
   "3008": {
     "id": "3008",
@@ -4819,11 +4819,11 @@
     "sire": "WOODY BE TUFF",
     "dam": "SHEZ HOT",
     "dam_sire": "GUARDS LAST LEO",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$30,000 RNA",
+    "amount_usd": 30000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3008 Consigned by Christopher & Sunny Glass LK OL RED 2024 sorrel stallion (WOODY BE TUFF x SHEZ HOT, by GUARDS LAST LEO)"
+    "card_text": "3008 Consigned by Christopher & Sunny Glass LK OL RED 2024 sorrel stallion (WOODY BE TUFF x SHEZ HOT, by GUARDS LAST LEO) $30,000 RNA"
   },
   "3009": {
     "id": "3009",
@@ -4838,11 +4838,11 @@
     "sire": "DUAL REYISH",
     "dam": "MY ABRA CHOICE",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$23,000 RNA",
+    "amount_usd": 23000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3009 Consigned by Jay Jensen/Jensen Cattle Co HAVE NO RIGHTS 2024 sorrel gelding (DUAL REYISH x MY ABRA CHOICE, by METALLIC CAT)"
+    "card_text": "3009 Consigned by Jay Jensen/Jensen Cattle Co HAVE NO RIGHTS 2024 sorrel gelding (DUAL REYISH x MY ABRA CHOICE, by METALLIC CAT) $23,000 RNA"
   },
   "3010": {
     "id": "3010",
@@ -4857,11 +4857,11 @@
     "sire": "ONE TIME PEPTO",
     "dam": "LITTLE MISS KIT KAT",
     "dam_sire": "KIT KAT SUGAR",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$70,000 RNA",
+    "amount_usd": 70000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3010 Consigned by Randy Paul, Agent for PVP Horses LLC/Stephenie Bjorkman ONE KIT KAT 2024 sorrel mare (ONE TIME PEPTO x LITTLE MISS KIT KAT, by KIT KAT SUGAR)"
+    "card_text": "3010 Consigned by Randy Paul, Agent for PVP Horses LLC/Stephenie Bjorkman ONE KIT KAT 2024 sorrel mare (ONE TIME PEPTO x LITTLE MISS KIT KAT, by KIT KAT SUGAR) $70,000 RNA"
   },
   "3011": {
     "id": "3011",
@@ -4876,11 +4876,11 @@
     "sire": "METALLIC REY MINK",
     "dam": "CATS SPECIAL 005",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$27,000",
+    "amount_usd": 27000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3011 Consigned by Ernest R. Horn LIL MINK CAT 2024 sorrel mare (METALLIC REY MINK x CATS SPECIAL 005, by HIGH BROW CAT)"
+    "card_text": "3011 Consigned by Ernest R. Horn LIL MINK CAT 2024 sorrel mare (METALLIC REY MINK x CATS SPECIAL 005, by HIGH BROW CAT) $27,000"
   },
   "3012": {
     "id": "3012",
@@ -4895,11 +4895,11 @@
     "sire": "DUAL SMART REY",
     "dam": "METALLIC CUPCAKE",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$45,000 RNA",
+    "amount_usd": 45000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3012 Consigned by Jared Templet, Agent for Geoffrey & Clarice Gibson REYED VELVET 2024 sorrel stallion (DUAL SMART REY x METALLIC CUPCAKE, by METALLIC CAT)"
+    "card_text": "3012 Consigned by Jared Templet, Agent for Geoffrey & Clarice Gibson REYED VELVET 2024 sorrel stallion (DUAL SMART REY x METALLIC CUPCAKE, by METALLIC CAT) $45,000 RNA"
   },
   "3013": {
     "id": "3013",
@@ -4914,11 +4914,11 @@
     "sire": "COUNTIN HOT CHECKS",
     "dam": "METALLIC ALLEY",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$110,000 RNA",
+    "amount_usd": 110000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3013 Consigned by James Bradley Mitchell HOT HYPNOTIQUE 2024 red roan stallion (COUNTIN HOT CHECKS x METALLIC ALLEY, by METALLIC CAT)"
+    "card_text": "3013 Consigned by James Bradley Mitchell HOT HYPNOTIQUE 2024 red roan stallion (COUNTIN HOT CHECKS x METALLIC ALLEY, by METALLIC CAT) $110,000 RNA"
   },
   "3014": {
     "id": "3014",
@@ -4933,11 +4933,11 @@
     "sire": "SANCTUS",
     "dam": "PEPPERMINTS",
     "dam_sire": "ONE TIME PEPTO",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$38,000",
+    "amount_usd": 38000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3014 Consigned by Karen L. Twisselman HOLYMINTS 2024 red roan stallion (SANCTUS x PEPPERMINTS, by ONE TIME PEPTO)"
+    "card_text": "3014 Consigned by Karen L. Twisselman HOLYMINTS 2024 red roan stallion (SANCTUS x PEPPERMINTS, by ONE TIME PEPTO) $38,000"
   },
   "3015": {
     "id": "3015",
@@ -4971,11 +4971,11 @@
     "sire": "DUAL REYISH",
     "dam": "ONE BLU FOX",
     "dam_sire": "ONCE IN A BLU BOON",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$34,000 RNA",
+    "amount_usd": 34000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3016 Consigned by RN Cattle & Performance Horses LLC HOLD ON LOOSE REY 2024 sorrel mare (DUAL REYISH x ONE BLU FOX, by ONCE IN A BLU BOON)"
+    "card_text": "3016 Consigned by RN Cattle & Performance Horses LLC HOLD ON LOOSE REY 2024 sorrel mare (DUAL REYISH x ONE BLU FOX, by ONCE IN A BLU BOON) $34,000 RNA"
   },
   "3017": {
     "id": "3017",
@@ -4990,11 +4990,11 @@
     "sire": "METELES CAT",
     "dam": "MEREYDA",
     "dam_sire": "DUAL REY",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$43,000",
+    "amount_usd": 43000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3017 Consigned by Todd Nelson MEREYDAS TELESIS 2024 bay mare (METELES CAT x MEREYDA, by DUAL REY)"
+    "card_text": "3017 Consigned by Todd Nelson MEREYDAS TELESIS 2024 bay mare (METELES CAT x MEREYDA, by DUAL REY) $43,000"
   },
   "3018": {
     "id": "3018",
@@ -5009,11 +5009,11 @@
     "sire": "CR GOTCHA COVERED",
     "dam": "TOY CATS",
     "dam_sire": "SMOOTH AS A CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$29,000 RNA",
+    "amount_usd": 29000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3018 Consigned by Mark Kennedy COVERED IN CATS 2024 sorrel gelding (CR GOTCHA COVERED x TOY CATS, by SMOOTH AS A CAT)"
+    "card_text": "3018 Consigned by Mark Kennedy COVERED IN CATS 2024 sorrel gelding (CR GOTCHA COVERED x TOY CATS, by SMOOTH AS A CAT) $29,000 RNA"
   },
   "3019": {
     "id": "3019",
@@ -5028,11 +5028,11 @@
     "sire": "HIT THA FLO",
     "dam": "BETSHESA PLAY",
     "dam_sire": "BET HESA CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$19,000",
+    "amount_usd": 19000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3019 Consigned by S Dewey/Southfork Land/Lvstk (Southfork Stables, Agent) QS BETSHESA HIT 2024 bay roan mare (HIT THA FLO x BETSHESA PLAY, by BET HESA CAT)"
+    "card_text": "3019 Consigned by S Dewey/Southfork Land/Lvstk (Southfork Stables, Agent) QS BETSHESA HIT 2024 bay roan mare (HIT THA FLO x BETSHESA PLAY, by BET HESA CAT) $19,000"
   },
   "3020": {
     "id": "3020",
@@ -5047,11 +5047,11 @@
     "sire": "BADBOONARISING",
     "dam": "ALICES FAST CAT",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$53,000",
+    "amount_usd": 53000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3020 Consigned by Ten/27 Ranch LLC FAST CARR 2024 sorrel mare (BADBOONARISING x ALICES FAST CAT, by HIGH BROW CAT)"
+    "card_text": "3020 Consigned by Ten/27 Ranch LLC FAST CARR 2024 sorrel mare (BADBOONARISING x ALICES FAST CAT, by HIGH BROW CAT) $53,000"
   },
   "3021": {
     "id": "3021",
@@ -5066,11 +5066,11 @@
     "sire": "CATOLENA CASHIN IN",
     "dam": "PEPTOS HOUSECAT",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$37,000 RNA",
+    "amount_usd": 37000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3021 Consigned by Sean & LeAnn McIntosh (Ty Ralston, Agent) PEP TALKZ IN 2024 sorrel mare (CATOLENA CASHIN IN x PEPTOS HOUSECAT, by HIGH BROW CAT)"
+    "card_text": "3021 Consigned by Sean & LeAnn McIntosh (Ty Ralston, Agent) PEP TALKZ IN 2024 sorrel mare (CATOLENA CASHIN IN x PEPTOS HOUSECAT, by HIGH BROW CAT) $37,000 RNA"
   },
   "3022": {
     "id": "3022",
@@ -5085,11 +5085,11 @@
     "sire": "METALLIC REY MINK",
     "dam": "SMOOTH LITTLE KITTY",
     "dam_sire": "SMOOTH AS A CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$60,000",
+    "amount_usd": 60000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3022 Consigned by Frontier Rodeo Co. LLC / Clayton Foltyn SMOOTH METALLIC ROSE 2024 chestnut mare (METALLIC REY MINK x SMOOTH LITTLE KITTY, by SMOOTH AS A CAT)"
+    "card_text": "3022 Consigned by Frontier Rodeo Co. LLC / Clayton Foltyn SMOOTH METALLIC ROSE 2024 chestnut mare (METALLIC REY MINK x SMOOTH LITTLE KITTY, by SMOOTH AS A CAT) $60,000"
   },
   "3023": {
     "id": "3023",
@@ -5104,11 +5104,11 @@
     "sire": "DUAL REYISH",
     "dam": "MY LIL CATILLAC",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$60,000",
+    "amount_usd": 60000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3023 Consigned by Justin Wright, Agent for Walter & Mary Vermedahl DUAL BILLY 2024 chestnut stallion (DUAL REYISH x MY LIL CATILLAC, by HIGH BROW CAT)"
+    "card_text": "3023 Consigned by Justin Wright, Agent for Walter & Mary Vermedahl DUAL BILLY 2024 chestnut stallion (DUAL REYISH x MY LIL CATILLAC, by HIGH BROW CAT) $60,000"
   },
   "3024": {
     "id": "3024",
@@ -5123,11 +5123,11 @@
     "sire": "DUAL REYISH",
     "dam": "WOOD SHE B MAGIC",
     "dam_sire": "WOODY BE TUFF",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$58,000",
+    "amount_usd": 58000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3024 Consigned by Travis Stewart, Agent for TSPH Inc GRANDD SLAMM 2024 sorrel stallion (DUAL REYISH x WOOD SHE B MAGIC, by WOODY BE TUFF)"
+    "card_text": "3024 Consigned by Travis Stewart, Agent for TSPH Inc GRANDD SLAMM 2024 sorrel stallion (DUAL REYISH x WOOD SHE B MAGIC, by WOODY BE TUFF) $58,000"
   },
   "3025": {
     "id": "3025",
@@ -5142,30 +5142,30 @@
     "sire": "HOTTISH",
     "dam": "GRENACHE GRAPE",
     "dam_sire": "SIGALA REY",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$64,000 RNA",
+    "amount_usd": 64000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3025 Consigned by Jani Ranch Corp (Francisco Sigala, Agent) HOTTISH GRAPE 2024 sorrel stallion (HOTTISH x GRENACHE GRAPE, by SIGALA REY)"
+    "card_text": "3025 Consigned by Jani Ranch Corp (Francisco Sigala, Agent) HOTTISH GRAPE 2024 sorrel stallion (HOTTISH x GRENACHE GRAPE, by SIGALA REY) $64,000 RNA"
   },
   "3026": {
     "id": "3026",
-    "consignor": "David Slay, Agent for George & Sue Egalite",
-    "name": "DUAL MISS SANNMAN",
-    "catalog_url": "https://westernbloodstock.com/consignor-fut/?HorseID=61",
-    "description": "2024 sorrel mare",
-    "year": 2024,
-    "color": "sorrel",
-    "sex": "mare",
-    "pedigree": "(SANNMAN x DUAL MISS HICKORY, by DUAL REY)",
-    "sire": "SANNMAN",
-    "dam": "DUAL MISS HICKORY",
-    "dam_sire": "DUAL REY",
+    "consignor": null,
+    "name": null,
+    "catalog_url": null,
+    "description": null,
+    "year": null,
+    "color": null,
+    "sex": null,
+    "pedigree": null,
+    "sire": null,
+    "dam": null,
+    "dam_sire": null,
     "sale_result": null,
     "amount_usd": null,
     "rna": false,
-    "withdrawn": false,
-    "card_text": "3026 Consigned by David Slay, Agent for George & Sue Egalite DUAL MISS SANNMAN 2024 sorrel mare (SANNMAN x DUAL MISS HICKORY, by DUAL REY)"
+    "withdrawn": true,
+    "card_text": "3026 WITHDRAWN"
   },
   "3027": {
     "id": "3027",
@@ -5180,11 +5180,11 @@
     "sire": "BADBOONARISING",
     "dam": "BET YER METALLIC",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$44,000 RNA",
+    "amount_usd": 44000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3027 Consigned by Jeff & Griselda Neidhart IRISH SILHOUETTE 2024 black mare (BADBOONARISING x BET YER METALLIC, by METALLIC CAT)"
+    "card_text": "3027 Consigned by Jeff & Griselda Neidhart IRISH SILHOUETTE 2024 black mare (BADBOONARISING x BET YER METALLIC, by METALLIC CAT) $44,000 RNA"
   },
   "3028": {
     "id": "3028",
@@ -5199,11 +5199,11 @@
     "sire": "THIRD EDGE",
     "dam": "REY VON HICAPOO",
     "dam_sire": "STEVIE REY VON",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$75,000",
+    "amount_usd": 75000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3028 Consigned by Elizabeth (Libby) Elliott SAAGER 2024 red roan stallion (THIRD EDGE x REY VON HICAPOO, by STEVIE REY VON)"
+    "card_text": "3028 Consigned by Elizabeth (Libby) Elliott SAAGER 2024 red roan stallion (THIRD EDGE x REY VON HICAPOO, by STEVIE REY VON) $75,000"
   },
   "3029": {
     "id": "3029",
@@ -5218,11 +5218,11 @@
     "sire": "MAGGIC MIKE",
     "dam": "HIGH BOON",
     "dam_sire": "MECOM BLUE",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$30,000",
+    "amount_usd": 30000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3029 Consigned by Sherrerd Perf Horses, Agent for Sherrerd Perf Horse Partners LLC LBR BOOMER 2024 red roan mare (MAGGIC MIKE x HIGH BOON, by MECOM BLUE)"
+    "card_text": "3029 Consigned by Sherrerd Perf Horses, Agent for Sherrerd Perf Horse Partners LLC LBR BOOMER 2024 red roan mare (MAGGIC MIKE x HIGH BOON, by MECOM BLUE) $30,000"
   },
   "3030": {
     "id": "3030",
@@ -5237,11 +5237,11 @@
     "sire": "DUAL REYISH",
     "dam": "BFR SMOOTH CATTITUDE",
     "dam_sire": "SMOOTH AS A CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$26,000",
+    "amount_usd": 26000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3030 Consigned by Bruce A. & Stacey Bebo HES CATTISH 2024 sorrel stallion (DUAL REYISH x BFR SMOOTH CATTITUDE, by SMOOTH AS A CAT)"
+    "card_text": "3030 Consigned by Bruce A. & Stacey Bebo HES CATTISH 2024 sorrel stallion (DUAL REYISH x BFR SMOOTH CATTITUDE, by SMOOTH AS A CAT) $26,000"
   },
   "3031": {
     "id": "3031",
@@ -5256,11 +5256,11 @@
     "sire": "METALLIC REY MINK",
     "dam": "WOOD MISS YOU",
     "dam_sire": "JAZARELL CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$65,000 RNA",
+    "amount_usd": 65000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3031 Consigned by Troy Applegate (Dillon Crumpler, Agent) METALLIC MISS MINK 2024 red roan mare (METALLIC REY MINK x WOOD MISS YOU, by JAZARELL CAT)"
+    "card_text": "3031 Consigned by Troy Applegate (Dillon Crumpler, Agent) METALLIC MISS MINK 2024 red roan mare (METALLIC REY MINK x WOOD MISS YOU, by JAZARELL CAT) $65,000 RNA"
   },
   "3032": {
     "id": "3032",
@@ -5275,11 +5275,11 @@
     "sire": "STEVIE REY VON",
     "dam": "INMYOWNSWEETIME",
     "dam_sire": "ONE TIME PEPTO",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$55,000",
+    "amount_usd": 55000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3032 Consigned by Kelly Mahler SWEET TIME 2024 chestnut mare (STEVIE REY VON x INMYOWNSWEETIME, by ONE TIME PEPTO)"
+    "card_text": "3032 Consigned by Kelly Mahler SWEET TIME 2024 chestnut mare (STEVIE REY VON x INMYOWNSWEETIME, by ONE TIME PEPTO) $55,000"
   },
   "3033": {
     "id": "3033",
@@ -5294,30 +5294,30 @@
     "sire": "DUAL REYISH",
     "dam": "DARLING NIKKI",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$60,000 RNA",
+    "amount_usd": 60000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3033 Consigned by Haven & Shelby Meged (Tanner Gastineau, Agent) DUAL DRE ISH 2024 sorrel mare (DUAL REYISH x DARLING NIKKI, by METALLIC CAT)"
+    "card_text": "3033 Consigned by Haven & Shelby Meged (Tanner Gastineau, Agent) DUAL DRE ISH 2024 sorrel mare (DUAL REYISH x DARLING NIKKI, by METALLIC CAT) $60,000 RNA"
   },
   "3034": {
     "id": "3034",
-    "consignor": "Steven Horton",
-    "name": "REBEL REBA",
-    "catalog_url": "https://westernbloodstock.com/consignor-fut/?HorseID=904",
-    "description": "2024 sorrel mare",
-    "year": 2024,
-    "color": "sorrel",
-    "sex": "mare",
-    "pedigree": "(METALLIC REBEL x BET ON PURDY, by BET HESA CAT)",
-    "sire": "METALLIC REBEL",
-    "dam": "BET ON PURDY",
-    "dam_sire": "BET HESA CAT",
+    "consignor": null,
+    "name": null,
+    "catalog_url": null,
+    "description": null,
+    "year": null,
+    "color": null,
+    "sex": null,
+    "pedigree": null,
+    "sire": null,
+    "dam": null,
+    "dam_sire": null,
     "sale_result": null,
     "amount_usd": null,
     "rna": false,
-    "withdrawn": false,
-    "card_text": "3034 Consigned by Steven Horton REBEL REBA 2024 sorrel mare (METALLIC REBEL x BET ON PURDY, by BET HESA CAT)"
+    "withdrawn": true,
+    "card_text": "3034 WITHDRAWN"
   },
   "3035": {
     "id": "3035",
@@ -5351,11 +5351,11 @@
     "sire": "STEVIE REY VON",
     "dam": "TWO HOT",
     "dam_sire": "SPOTS HOT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$45,000",
+    "amount_usd": 45000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3036 Consigned by Simoneaux Livestock TWO CENTS 2024 sorrel mare (STEVIE REY VON x TWO HOT, by SPOTS HOT)"
+    "card_text": "3036 Consigned by Simoneaux Livestock TWO CENTS 2024 sorrel mare (STEVIE REY VON x TWO HOT, by SPOTS HOT) $45,000"
   },
   "3037": {
     "id": "3037",
@@ -5370,11 +5370,11 @@
     "sire": "ROLLZ ROYCE",
     "dam": "TOYTALLIC",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$50,000",
+    "amount_usd": 50000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3037 Consigned by Terry Green (Beau Galyean, Agent) POPPIN BANDZ 2024 red roan stallion (ROLLZ ROYCE x TOYTALLIC, by METALLIC CAT)"
+    "card_text": "3037 Consigned by Terry Green (Beau Galyean, Agent) POPPIN BANDZ 2024 red roan stallion (ROLLZ ROYCE x TOYTALLIC, by METALLIC CAT) $50,000"
   },
   "3038": {
     "id": "3038",
@@ -5389,11 +5389,11 @@
     "sire": "FIDDLE AND STEEL",
     "dam": "MELODYS PLAYIN SMART",
     "dam_sire": "WR THIS CATS SMART",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$26,000 RNA",
+    "amount_usd": 26000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3038 Consigned by Bo Warren, Agent for Solo Select Horses LLC PURRDY 2024 red roan mare (FIDDLE AND STEEL x MELODYS PLAYIN SMART, by WR THIS CATS SMART)"
+    "card_text": "3038 Consigned by Bo Warren, Agent for Solo Select Horses LLC PURRDY 2024 red roan mare (FIDDLE AND STEEL x MELODYS PLAYIN SMART, by WR THIS CATS SMART) $26,000 RNA"
   },
   "3039": {
     "id": "3039",
@@ -5408,11 +5408,11 @@
     "sire": "DUAL REY",
     "dam": "HIGHBROW NADINE",
     "dam_sire": "HIGH BROW CD",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$20,000",
+    "amount_usd": 20000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3039 Consigned by Kolby Moore, Agent for Jordan & Katie Lesh BED OF ROSESS 2024 sorrel mare (DUAL REY x HIGHBROW NADINE, by HIGH BROW CD)"
+    "card_text": "3039 Consigned by Kolby Moore, Agent for Jordan & Katie Lesh BED OF ROSESS 2024 sorrel mare (DUAL REY x HIGHBROW NADINE, by HIGH BROW CD) $20,000"
   },
   "3040": {
     "id": "3040",
@@ -5427,11 +5427,11 @@
     "sire": "METALLICS MVP",
     "dam": "HOT FROSTED CAT",
     "dam_sire": "HOTTISH",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$200,000",
+    "amount_usd": 200000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3040 Consigned by Shane & Ashley Carlon ITS IN THE SAUCE 2024 sorrel mare (METALLICS MVP x HOT FROSTED CAT, by HOTTISH)"
+    "card_text": "3040 Consigned by Shane & Ashley Carlon ITS IN THE SAUCE 2024 sorrel mare (METALLICS MVP x HOT FROSTED CAT, by HOTTISH) $200,000"
   },
   "3041": {
     "id": "3041",
@@ -5446,11 +5446,11 @@
     "sire": "THIRD EDGE",
     "dam": "PEPTOS OPUS CAT",
     "dam_sire": "PEPTOBOONSMAL",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$132,000",
+    "amount_usd": 132000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3041 Consigned by Tyson Benson, Agent for Ty Smith SKURRRT 2024 red roan stallion (THIRD EDGE x PEPTOS OPUS CAT, by PEPTOBOONSMAL)"
+    "card_text": "3041 Consigned by Tyson Benson, Agent for Ty Smith SKURRRT 2024 red roan stallion (THIRD EDGE x PEPTOS OPUS CAT, by PEPTOBOONSMAL) $132,000"
   },
   "3042": {
     "id": "3042",
@@ -5465,11 +5465,11 @@
     "sire": "THIRD EDGE",
     "dam": "ELLA N STYLE",
     "dam_sire": "SMOOTH TALKIN STYLE",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$97,000",
+    "amount_usd": 97000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3042 Consigned by Silver Spur Operating Co LLC (Colt Moore, Agent) ELLAS MAGIC 2024 sorrel stallion (THIRD EDGE x ELLA N STYLE, by SMOOTH TALKIN STYLE)"
+    "card_text": "3042 Consigned by Silver Spur Operating Co LLC (Colt Moore, Agent) ELLAS MAGIC 2024 sorrel stallion (THIRD EDGE x ELLA N STYLE, by SMOOTH TALKIN STYLE) $97,000"
   },
   "3043": {
     "id": "3043",
@@ -5484,11 +5484,11 @@
     "sire": "IM COUNTIN CHECKS",
     "dam": "FLOGET ME NOT",
     "dam_sire": "SMOOTH AS A CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$62,000",
+    "amount_usd": 62000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3043 Consigned by Patrick Maze GETTIN CHECKS 2024 chestnut mare (IM COUNTIN CHECKS x FLOGET ME NOT, by SMOOTH AS A CAT)"
+    "card_text": "3043 Consigned by Patrick Maze GETTIN CHECKS 2024 chestnut mare (IM COUNTIN CHECKS x FLOGET ME NOT, by SMOOTH AS A CAT) $62,000"
   },
   "3044": {
     "id": "3044",
@@ -5503,11 +5503,11 @@
     "sire": "STEVIE REY VON",
     "dam": "DAISY MAY REY",
     "dam_sire": "DUAL REY",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$55,000 RNA",
+    "amount_usd": 55000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3044 Consigned by Colter Klemm, Agent for Trevor Boatwright HEY LOREYATA 2024 sorrel mare (STEVIE REY VON x DAISY MAY REY, by DUAL REY)"
+    "card_text": "3044 Consigned by Colter Klemm, Agent for Trevor Boatwright HEY LOREYATA 2024 sorrel mare (STEVIE REY VON x DAISY MAY REY, by DUAL REY) $55,000 RNA"
   },
   "3045": {
     "id": "3045",
@@ -5522,11 +5522,11 @@
     "sire": "NRR CAT KING COLE",
     "dam": "PURDY KATZ FLASH",
     "dam_sire": "PURDY BOY FLASH",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$13,000",
+    "amount_usd": 13000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3045 Consigned by Ron Woodhouse BOB BEE SOX 2024 sorrel mare (NRR CAT KING COLE x PURDY KATZ FLASH, by PURDY BOY FLASH)"
+    "card_text": "3045 Consigned by Ron Woodhouse BOB BEE SOX 2024 sorrel mare (NRR CAT KING COLE x PURDY KATZ FLASH, by PURDY BOY FLASH) $13,000"
   },
   "3046": {
     "id": "3046",
@@ -5541,11 +5541,11 @@
     "sire": "CR GOTCHA COVERED",
     "dam": "SWEET LIL SUE",
     "dam_sire": "HIGH BROW CD",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$22,000",
+    "amount_usd": 22000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3046 Consigned by Ray Brazzel ON THE SWEET COVER 2024 red roan mare (CR GOTCHA COVERED x SWEET LIL SUE, by HIGH BROW CD)"
+    "card_text": "3046 Consigned by Ray Brazzel ON THE SWEET COVER 2024 red roan mare (CR GOTCHA COVERED x SWEET LIL SUE, by HIGH BROW CD) $22,000"
   },
   "3047": {
     "id": "3047",
@@ -5560,11 +5560,11 @@
     "sire": "DUAL REYISH",
     "dam": "ANGELS ENVYY",
     "dam_sire": "METALLIC REBEL",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$22,000",
+    "amount_usd": 22000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3047 Consigned by Don Glaser OLD FASHION ANGEL 2024 sorrel mare (DUAL REYISH x ANGELS ENVYY, by METALLIC REBEL)"
+    "card_text": "3047 Consigned by Don Glaser OLD FASHION ANGEL 2024 sorrel mare (DUAL REYISH x ANGELS ENVYY, by METALLIC REBEL) $22,000"
   },
   "3048": {
     "id": "3048",
@@ -5579,11 +5579,11 @@
     "sire": "METALLIC REY MINK",
     "dam": "FOXIE ARISTOCRAT",
     "dam_sire": "SMART ARISTOCRAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$22,000 RNA",
+    "amount_usd": 22000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3048 Consigned by Diamond R Performance Horses (Regan Ropp, Agent) STYLISH MISS MINK 2024 red roan mare (METALLIC REY MINK x FOXIE ARISTOCRAT, by SMART ARISTOCRAT)"
+    "card_text": "3048 Consigned by Diamond R Performance Horses (Regan Ropp, Agent) STYLISH MISS MINK 2024 red roan mare (METALLIC REY MINK x FOXIE ARISTOCRAT, by SMART ARISTOCRAT) $22,000 RNA"
   },
   "3049": {
     "id": "3049",
@@ -5598,11 +5598,11 @@
     "sire": "METALLIC CAT",
     "dam": "BOON SAN SPOON",
     "dam_sire": "HES A PEPTOSPOONFUL",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$37,000 RNA",
+    "amount_usd": 37000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3049 Consigned by Tanguy Saulnier BIG BOON THEORY 2024 red roan mare (METALLIC CAT x BOON SAN SPOON, by HES A PEPTOSPOONFUL)"
+    "card_text": "3049 Consigned by Tanguy Saulnier BIG BOON THEORY 2024 red roan mare (METALLIC CAT x BOON SAN SPOON, by HES A PEPTOSPOONFUL) $37,000 RNA"
   },
   "3050": {
     "id": "3050",
@@ -5617,11 +5617,11 @@
     "sire": "METALLIC CAT",
     "dam": "LITTLE AUTUMN BROWN",
     "dam_sire": "ONCE IN A BLU BOON",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$70,000",
+    "amount_usd": 70000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3050 Consigned by Todd Nelson METALLICAT AUTUMN 2024 brown mare (METALLIC CAT x LITTLE AUTUMN BROWN, by ONCE IN A BLU BOON)"
+    "card_text": "3050 Consigned by Todd Nelson METALLICAT AUTUMN 2024 brown mare (METALLIC CAT x LITTLE AUTUMN BROWN, by ONCE IN A BLU BOON) $70,000"
   },
   "3051": {
     "id": "3051",
@@ -5636,11 +5636,11 @@
     "sire": "STEVIE REY VON",
     "dam": "SB KAY REY",
     "dam_sire": "DUAL SMART REY",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$40,000",
+    "amount_usd": 40000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3051 Consigned by Jared Templet, Agent for Chad & Tosha Mitchell MS PEPPY REY VON 2024 sorrel mare (STEVIE REY VON x SB KAY REY, by DUAL SMART REY)"
+    "card_text": "3051 Consigned by Jared Templet, Agent for Chad & Tosha Mitchell MS PEPPY REY VON 2024 sorrel mare (STEVIE REY VON x SB KAY REY, by DUAL SMART REY) $40,000"
   },
   "3052": {
     "id": "3052",
@@ -5655,11 +5655,11 @@
     "sire": "WOODY BE TUFF",
     "dam": "BEARLY A BET",
     "dam_sire": "BET HESA CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$23,000",
+    "amount_usd": 23000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3052 Consigned by Jorge Andrade BEARLY TUFF ENUFF 2024 sorrel stallion (WOODY BE TUFF x BEARLY A BET, by BET HESA CAT)"
+    "card_text": "3052 Consigned by Jorge Andrade BEARLY TUFF ENUFF 2024 sorrel stallion (WOODY BE TUFF x BEARLY A BET, by BET HESA CAT) $23,000"
   },
   "3053": {
     "id": "3053",
@@ -5674,11 +5674,11 @@
     "sire": "DUAL REYISH",
     "dam": "CHRISTY HUGHES",
     "dam_sire": "THOMAS E HUGHES",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$46,000",
+    "amount_usd": 46000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3053 Consigned by Austin Shepard HUGHES CALLING 2024 sorrel mare (DUAL REYISH x CHRISTY HUGHES, by THOMAS E HUGHES)"
+    "card_text": "3053 Consigned by Austin Shepard HUGHES CALLING 2024 sorrel mare (DUAL REYISH x CHRISTY HUGHES, by THOMAS E HUGHES) $46,000"
   },
   "3054": {
     "id": "3054",
@@ -5693,11 +5693,11 @@
     "sire": "BADBOONARISING",
     "dam": "SUPERCUTE",
     "dam_sire": "HOTTISH",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$135,000 RNA",
+    "amount_usd": 135000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3054 Consigned by Casey & Codie Green SUPERMODELL 2024 sorrel mare (BADBOONARISING x SUPERCUTE, by HOTTISH)"
+    "card_text": "3054 Consigned by Casey & Codie Green SUPERMODELL 2024 sorrel mare (BADBOONARISING x SUPERCUTE, by HOTTISH) $135,000 RNA"
   },
   "3055": {
     "id": "3055",
@@ -5712,11 +5712,11 @@
     "sire": "DUAL REYISH",
     "dam": "BITTERSWEET",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$42,000",
+    "amount_usd": 42000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3055 Consigned by Crown Ranch LP AFROMAN 2024 red roan stallion (DUAL REYISH x BITTERSWEET, by METALLIC CAT)"
+    "card_text": "3055 Consigned by Crown Ranch LP AFROMAN 2024 red roan stallion (DUAL REYISH x BITTERSWEET, by METALLIC CAT) $42,000"
   },
   "3056": {
     "id": "3056",
@@ -5731,11 +5731,11 @@
     "sire": "BADBOONARISING",
     "dam": "HAY U",
     "dam_sire": "THIRD CUTTING",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$100,000",
+    "amount_usd": 100000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3056 Consigned by Kade & Emily Smith U BAD 2024 sorrel stallion (BADBOONARISING x HAY U, by THIRD CUTTING)"
+    "card_text": "3056 Consigned by Kade & Emily Smith U BAD 2024 sorrel stallion (BADBOONARISING x HAY U, by THIRD CUTTING) $100,000"
   },
   "3057": {
     "id": "3057",
@@ -5750,11 +5750,11 @@
     "sire": "COUNTIN HOT CHECKS",
     "dam": "MOR THAN ONCE",
     "dam_sire": "ONCE IN A BLU BOON",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$70,000",
+    "amount_usd": 70000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3057 Consigned by Chappell-Good Partnership MOR HOT CHECKS 2024 sorrel stallion (COUNTIN HOT CHECKS x MOR THAN ONCE, by ONCE IN A BLU BOON)"
+    "card_text": "3057 Consigned by Chappell-Good Partnership MOR HOT CHECKS 2024 sorrel stallion (COUNTIN HOT CHECKS x MOR THAN ONCE, by ONCE IN A BLU BOON) $70,000"
   },
   "3058": {
     "id": "3058",
@@ -5769,11 +5769,11 @@
     "sire": "METALLICS MVP",
     "dam": "COWGIRLBLUZ",
     "dam_sire": "ONCE IN A BLU BOON",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$55,000",
+    "amount_usd": 55000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3058 Consigned by Smokin Ace Equine MY BOURBONSTREETBLUZ 2024 red roan stallion (METALLICS MVP x COWGIRLBLUZ, by ONCE IN A BLU BOON)"
+    "card_text": "3058 Consigned by Smokin Ace Equine MY BOURBONSTREETBLUZ 2024 red roan stallion (METALLICS MVP x COWGIRLBLUZ, by ONCE IN A BLU BOON) $55,000"
   },
   "3059": {
     "id": "3059",
@@ -5788,11 +5788,11 @@
     "sire": "COUNTIN HOT CHECKS",
     "dam": "SOUL SISTA",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$85,000 RNA",
+    "amount_usd": 85000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3059 Consigned by JT III & Sandra Neal HOT LITTLE SISTA 2024 red roan mare (COUNTIN HOT CHECKS x SOUL SISTA, by METALLIC CAT)"
+    "card_text": "3059 Consigned by JT III & Sandra Neal HOT LITTLE SISTA 2024 red roan mare (COUNTIN HOT CHECKS x SOUL SISTA, by METALLIC CAT) $85,000 RNA"
   },
   "3060": {
     "id": "3060",
@@ -5807,11 +5807,11 @@
     "sire": "METALLIC CAT",
     "dam": "REY JAY PLAY",
     "dam_sire": "DUAL REY",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$230,000",
+    "amount_usd": 230000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3060 Consigned by Sherrerd Perf Horses, Agent for Sherrerd Perf Horse Partners LLC PLAY NO GAMES 2024 red roan mare (METALLIC CAT x REY JAY PLAY, by DUAL REY)"
+    "card_text": "3060 Consigned by Sherrerd Perf Horses, Agent for Sherrerd Perf Horse Partners LLC PLAY NO GAMES 2024 red roan mare (METALLIC CAT x REY JAY PLAY, by DUAL REY) $230,000"
   },
   "3061": {
     "id": "3061",
@@ -5845,11 +5845,11 @@
     "sire": "STEVIE REY VON",
     "dam": "FLAT BAROQUE",
     "dam_sire": "PEPTOBOONSMAL",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$50,000",
+    "amount_usd": 50000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3062 Consigned by Caleb Rice, Agent for Honey Rock Quarter Horses LLC MONE MAKER 2024 sorrel mare (STEVIE REY VON x FLAT BAROQUE, by PEPTOBOONSMAL)"
+    "card_text": "3062 Consigned by Caleb Rice, Agent for Honey Rock Quarter Horses LLC MONE MAKER 2024 sorrel mare (STEVIE REY VON x FLAT BAROQUE, by PEPTOBOONSMAL) $50,000"
   },
   "3063": {
     "id": "3063",
@@ -5864,11 +5864,11 @@
     "sire": "METALLIC CAT",
     "dam": "CR SUN REYS",
     "dam_sire": "DUAL REY",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$410,000",
+    "amount_usd": 410000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3063 Consigned by Oxbow Ranch BIG DIFFERENCE 2024 red roan mare (METALLIC CAT x CR SUN REYS, by DUAL REY)"
+    "card_text": "3063 Consigned by Oxbow Ranch BIG DIFFERENCE 2024 red roan mare (METALLIC CAT x CR SUN REYS, by DUAL REY) $410,000"
   },
   "3064": {
     "id": "3064",
@@ -5883,11 +5883,11 @@
     "sire": "METALLIC CAT",
     "dam": "LIL GUNNIN CAT",
     "dam_sire": "PLAYGUN",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$35,000 RNA",
+    "amount_usd": 35000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3064 Consigned by Torakina Ranch, Agent for Carl Pollard LIL METALLIC GYPSY 2024 red roan mare (METALLIC CAT x LIL GUNNIN CAT, by PLAYGUN)"
+    "card_text": "3064 Consigned by Torakina Ranch, Agent for Carl Pollard LIL METALLIC GYPSY 2024 red roan mare (METALLIC CAT x LIL GUNNIN CAT, by PLAYGUN) $35,000 RNA"
   },
   "3065": {
     "id": "3065",
@@ -5902,11 +5902,11 @@
     "sire": "CATOLENA CASHIN IN",
     "dam": "RAMMER JAMMER",
     "dam_sire": "BAMACAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$250,000",
+    "amount_usd": 250000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3065 Consigned by Simoneaux Livestock BROADWAY JAMMER 2024 sorrel mare (CATOLENA CASHIN IN x RAMMER JAMMER, by BAMACAT)"
+    "card_text": "3065 Consigned by Simoneaux Livestock BROADWAY JAMMER 2024 sorrel mare (CATOLENA CASHIN IN x RAMMER JAMMER, by BAMACAT) $250,000"
   },
   "3066": {
     "id": "3066",
@@ -5921,11 +5921,11 @@
     "sire": "METALLIC REBEL",
     "dam": "STEVIA",
     "dam_sire": "KIT KAT SUGAR",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$95,000",
+    "amount_usd": 95000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3066 Consigned by Austin Johnson, Agent for Turnback Pony THEPRODIGAL 2024 sorrel stallion (METALLIC REBEL x STEVIA, by KIT KAT SUGAR)"
+    "card_text": "3066 Consigned by Austin Johnson, Agent for Turnback Pony THEPRODIGAL 2024 sorrel stallion (METALLIC REBEL x STEVIA, by KIT KAT SUGAR) $95,000"
   },
   "3067": {
     "id": "3067",
@@ -5940,11 +5940,11 @@
     "sire": "ROLLZ ROYCE",
     "dam": "SMOOTHNESS",
     "dam_sire": "SMOOTH AS A CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$80,000",
+    "amount_usd": 80000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3067 Consigned by Jeremy Barwick SMOOTH ROLLZ ROYCE 2024 sorrel stallion (ROLLZ ROYCE x SMOOTHNESS, by SMOOTH AS A CAT)"
+    "card_text": "3067 Consigned by Jeremy Barwick SMOOTH ROLLZ ROYCE 2024 sorrel stallion (ROLLZ ROYCE x SMOOTHNESS, by SMOOTH AS A CAT) $80,000"
   },
   "3068": {
     "id": "3068",
@@ -5959,11 +5959,11 @@
     "sire": "METALLICS MVP",
     "dam": "LHR ICHI TIME",
     "dam_sire": "CAT ICHI",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$67,000 RNA",
+    "amount_usd": 67000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3068 Consigned by Ascencion & Alicia Banuelos SHES MY GURL 2024 red roan mare (METALLICS MVP x LHR ICHI TIME, by CAT ICHI)"
+    "card_text": "3068 Consigned by Ascencion & Alicia Banuelos SHES MY GURL 2024 red roan mare (METALLICS MVP x LHR ICHI TIME, by CAT ICHI) $67,000 RNA"
   },
   "3069": {
     "id": "3069",
@@ -5978,11 +5978,11 @@
     "sire": "BADBOONARISING",
     "dam": "METALLIC RABBIT",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$40,000 RNA",
+    "amount_usd": 40000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3069 Consigned by Lindy Thorn, Agent for Jim Haworth BADD BUNNY 2024 bay stallion (BADBOONARISING x METALLIC RABBIT, by METALLIC CAT)"
+    "card_text": "3069 Consigned by Lindy Thorn, Agent for Jim Haworth BADD BUNNY 2024 bay stallion (BADBOONARISING x METALLIC RABBIT, by METALLIC CAT) $40,000 RNA"
   },
   "3070": {
     "id": "3070",
@@ -5997,11 +5997,11 @@
     "sire": "METALLIC CAT",
     "dam": "CR SUN REYS",
     "dam_sire": "DUAL REY",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$46,000",
+    "amount_usd": 46000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3070 Consigned by Rocking P Ranch LLC (Justin Wright, Agent) ALWAYSSUNNYNPHILLY 2024 sorrel mare (METALLIC CAT x CR SUN REYS, by DUAL REY)"
+    "card_text": "3070 Consigned by Rocking P Ranch LLC (Justin Wright, Agent) ALWAYSSUNNYNPHILLY 2024 sorrel mare (METALLIC CAT x CR SUN REYS, by DUAL REY) $46,000"
   },
   "3071": {
     "id": "3071",
@@ -6016,11 +6016,11 @@
     "sire": "STEVIE REY VON",
     "dam": "LIL PEP N TIME",
     "dam_sire": "ONE TIME PEPTO",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$150,000",
+    "amount_usd": 150000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3071 Consigned by Scott Skinkis SRV VODOO CHILD 2024 sorrel mare (STEVIE REY VON x LIL PEP N TIME, by ONE TIME PEPTO)"
+    "card_text": "3071 Consigned by Scott Skinkis SRV VODOO CHILD 2024 sorrel mare (STEVIE REY VON x LIL PEP N TIME, by ONE TIME PEPTO) $150,000"
   },
   "3072": {
     "id": "3072",
@@ -6035,11 +6035,11 @@
     "sire": "COUNTIN HOT CHECKS",
     "dam": "SDP HYDRIVEN HICAPOO",
     "dam_sire": "HYDRIVE CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$57,000",
+    "amount_usd": 57000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3072 Consigned by Cory & Casey Deel COUNTIN ON HICAPOO 2024 bay gelding (COUNTIN HOT CHECKS x SDP HYDRIVEN HICAPOO, by HYDRIVE CAT)"
+    "card_text": "3072 Consigned by Cory & Casey Deel COUNTIN ON HICAPOO 2024 bay gelding (COUNTIN HOT CHECKS x SDP HYDRIVEN HICAPOO, by HYDRIVE CAT) $57,000"
   },
   "3073": {
     "id": "3073",
@@ -6054,11 +6054,11 @@
     "sire": "CATOLENA CASHIN IN",
     "dam": "SCANTLY CLAD",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$260,000",
+    "amount_usd": 260000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3073 Consigned by Travis Stewart, Agent for Kathleen Moore CASH PRICE 2024 sorrel stallion (CATOLENA CASHIN IN x SCANTLY CLAD, by METALLIC CAT)"
+    "card_text": "3073 Consigned by Travis Stewart, Agent for Kathleen Moore CASH PRICE 2024 sorrel stallion (CATOLENA CASHIN IN x SCANTLY CLAD, by METALLIC CAT) $260,000"
   },
   "3074": {
     "id": "3074",
@@ -6073,11 +6073,11 @@
     "sire": "HASHTAGS",
     "dam": "DUAL SMART KITTY",
     "dam_sire": "DUAL SMART REY",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$75,000",
+    "amount_usd": 75000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3074 Consigned by Five Star Farm MR HASHTAG NELSON 2024 bay stallion (HASHTAGS x DUAL SMART KITTY, by DUAL SMART REY)"
+    "card_text": "3074 Consigned by Five Star Farm MR HASHTAG NELSON 2024 bay stallion (HASHTAGS x DUAL SMART KITTY, by DUAL SMART REY) $75,000"
   },
   "3075": {
     "id": "3075",
@@ -6111,11 +6111,11 @@
     "sire": "BOONIFIED",
     "dam": "METALLIC KITTY REY",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$62,000",
+    "amount_usd": 62000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3076 Consigned by Todd Nelson PINKK PONY CLUB 2024 red roan mare (BOONIFIED x METALLIC KITTY REY, by METALLIC CAT)"
+    "card_text": "3076 Consigned by Todd Nelson PINKK PONY CLUB 2024 red roan mare (BOONIFIED x METALLIC KITTY REY, by METALLIC CAT) $62,000"
   },
   "3077": {
     "id": "3077",
@@ -6130,11 +6130,11 @@
     "sire": "STEVIE REY VON",
     "dam": "LIL LENA LONG LEGS",
     "dam_sire": "SMART LITTLE LENA",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$40,000 RNA",
+    "amount_usd": 40000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3077 Consigned by James & Elaine Rohleder LENA VON LONG LEGS 2024 red roan mare (STEVIE REY VON x LIL LENA LONG LEGS, by SMART LITTLE LENA)"
+    "card_text": "3077 Consigned by James & Elaine Rohleder LENA VON LONG LEGS 2024 red roan mare (STEVIE REY VON x LIL LENA LONG LEGS, by SMART LITTLE LENA) $40,000 RNA"
   },
   "3078": {
     "id": "3078",
@@ -6149,11 +6149,11 @@
     "sire": "STEVIE REY VON",
     "dam": "KANDY CRUSH",
     "dam_sire": "KIT KAT SUGAR",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$60,000",
+    "amount_usd": 60000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3078 Consigned by Clay & Kelsey Johnson CANDY ON CHROME 2024 sorrel mare (STEVIE REY VON x KANDY CRUSH, by KIT KAT SUGAR)"
+    "card_text": "3078 Consigned by Clay & Kelsey Johnson CANDY ON CHROME 2024 sorrel mare (STEVIE REY VON x KANDY CRUSH, by KIT KAT SUGAR) $60,000"
   },
   "3079": {
     "id": "3079",
@@ -6168,11 +6168,11 @@
     "sire": "DUAL REYISH",
     "dam": "SHE BE METALLIC",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$50,000",
+    "amount_usd": 50000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3079 Consigned by J Plus Ranches LLC KR SHE B REYISH 2024 sorrel mare (DUAL REYISH x SHE BE METALLIC, by METALLIC CAT)"
+    "card_text": "3079 Consigned by J Plus Ranches LLC KR SHE B REYISH 2024 sorrel mare (DUAL REYISH x SHE BE METALLIC, by METALLIC CAT) $50,000"
   },
   "3080": {
     "id": "3080",
@@ -6187,11 +6187,11 @@
     "sire": "METALLIC REY MINK",
     "dam": "PEPS CALM DOWN",
     "dam_sire": "PEPPYS BOY 895",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$190,000",
+    "amount_usd": 190000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3080 Consigned by Arlan Kannas SON OF A MINK 2024 sorrel stallion (METALLIC REY MINK x PEPS CALM DOWN, by PEPPYS BOY 895)"
+    "card_text": "3080 Consigned by Arlan Kannas SON OF A MINK 2024 sorrel stallion (METALLIC REY MINK x PEPS CALM DOWN, by PEPPYS BOY 895) $190,000"
   },
   "3081": {
     "id": "3081",
@@ -6225,11 +6225,11 @@
     "sire": "DUAL REYISH",
     "dam": "CR DUALIN OUT TUFF",
     "dam_sire": "WOODY BE TUFF",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$40,000",
+    "amount_usd": 40000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3082 Consigned by Zach Rodgers, Agent for Double B Ranch LLP JENNA RAY 2024 chestnut mare (DUAL REYISH x CR DUALIN OUT TUFF, by WOODY BE TUFF)"
+    "card_text": "3082 Consigned by Zach Rodgers, Agent for Double B Ranch LLP JENNA RAY 2024 chestnut mare (DUAL REYISH x CR DUALIN OUT TUFF, by WOODY BE TUFF) $40,000"
   },
   "3083": {
     "id": "3083",
@@ -6244,11 +6244,11 @@
     "sire": "METALLIC BOOM",
     "dam": "MISS CHIQUITA REY",
     "dam_sire": "DUAL REY",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$22,000 RNA",
+    "amount_usd": 22000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3083 Consigned by Kyle Fischer MISS CHIQUITA METAL 2024 red roan mare (METALLIC BOOM x MISS CHIQUITA REY, by DUAL REY)"
+    "card_text": "3083 Consigned by Kyle Fischer MISS CHIQUITA METAL 2024 red roan mare (METALLIC BOOM x MISS CHIQUITA REY, by DUAL REY) $22,000 RNA"
   },
   "3084": {
     "id": "3084",
@@ -6263,11 +6263,11 @@
     "sire": "ONCE IN A BLU BOON",
     "dam": "PURR N CAT",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$22,000 RNA",
+    "amount_usd": 22000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3084 Consigned by Terry Green/Jackpot Ranch (Clayton Foltyn, Agent) LE PURRDY CAT 2024 sorrel mare (ONCE IN A BLU BOON x PURR N CAT, by HIGH BROW CAT)"
+    "card_text": "3084 Consigned by Terry Green/Jackpot Ranch (Clayton Foltyn, Agent) LE PURRDY CAT 2024 sorrel mare (ONCE IN A BLU BOON x PURR N CAT, by HIGH BROW CAT) $22,000 RNA"
   },
   "3085": {
     "id": "3085",
@@ -6282,11 +6282,11 @@
     "sire": "DONT STOPP BELIEVIN",
     "dam": "SNEECHEE",
     "dam_sire": "CAT ICHI",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$50,000",
+    "amount_usd": 50000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3085 Consigned by EE Ranches Inc (Guy Woods, Agent) DONT SNEEZE ON ME 2024 sorrel mare (DONT STOPP BELIEVIN x SNEECHEE, by CAT ICHI)"
+    "card_text": "3085 Consigned by EE Ranches Inc (Guy Woods, Agent) DONT SNEEZE ON ME 2024 sorrel mare (DONT STOPP BELIEVIN x SNEECHEE, by CAT ICHI) $50,000"
   },
   "3086": {
     "id": "3086",
@@ -6301,11 +6301,11 @@
     "sire": "DUAL REYISH",
     "dam": "DESIRES KITTY CAT",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$27,000",
+    "amount_usd": 27000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3086 Consigned by Tyler Troop (Colt Moore, Agent) ROCKIN REYISH 2024 sorrel gelding (DUAL REYISH x DESIRES KITTY CAT, by HIGH BROW CAT)"
+    "card_text": "3086 Consigned by Tyler Troop (Colt Moore, Agent) ROCKIN REYISH 2024 sorrel gelding (DUAL REYISH x DESIRES KITTY CAT, by HIGH BROW CAT) $27,000"
   },
   "3087": {
     "id": "3087",
@@ -6320,11 +6320,11 @@
     "sire": "STEVIE REY VON",
     "dam": "AUTUMN SKY",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$140,000",
+    "amount_usd": 140000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3087 Consigned by Thompson Cutting Horses LLC / Craig & Sasha Thompson AUTUMN FROST 2024 sorrel mare (STEVIE REY VON x AUTUMN SKY, by HIGH BROW CAT)"
+    "card_text": "3087 Consigned by Thompson Cutting Horses LLC / Craig & Sasha Thompson AUTUMN FROST 2024 sorrel mare (STEVIE REY VON x AUTUMN SKY, by HIGH BROW CAT) $140,000"
   },
   "3088": {
     "id": "3088",
@@ -6339,11 +6339,11 @@
     "sire": "DUAL REYISH",
     "dam": "BITTERSWEET",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$45,000",
+    "amount_usd": 45000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3088 Consigned by Crown Ranch LP BITTEREYISH 2024 red roan mare (DUAL REYISH x BITTERSWEET, by METALLIC CAT)"
+    "card_text": "3088 Consigned by Crown Ranch LP BITTEREYISH 2024 red roan mare (DUAL REYISH x BITTERSWEET, by METALLIC CAT) $45,000"
   },
   "3089": {
     "id": "3089",
@@ -6358,11 +6358,11 @@
     "sire": "BADBOONARISING",
     "dam": "WHOLLY REYS",
     "dam_sire": "DUAL REY",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$26,000",
+    "amount_usd": 26000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3089 Consigned by Zeb McLean, Agent for Paul K Smith IN A BAD WAY 2024 bay mare (BADBOONARISING x WHOLLY REYS, by DUAL REY)"
+    "card_text": "3089 Consigned by Zeb McLean, Agent for Paul K Smith IN A BAD WAY 2024 bay mare (BADBOONARISING x WHOLLY REYS, by DUAL REY) $26,000"
   },
   "3090": {
     "id": "3090",
@@ -6377,11 +6377,11 @@
     "sire": "WOODY BE TUFF",
     "dam": "METALLIC SISTER",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$25,000",
+    "amount_usd": 25000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3090 Consigned by Ray Brazzel SISTER IS TUFF 2024 sorrel mare (WOODY BE TUFF x METALLIC SISTER, by METALLIC CAT)"
+    "card_text": "3090 Consigned by Ray Brazzel SISTER IS TUFF 2024 sorrel mare (WOODY BE TUFF x METALLIC SISTER, by METALLIC CAT) $25,000"
   },
   "3091": {
     "id": "3091",
@@ -6396,11 +6396,11 @@
     "sire": "DUAL SMART REY",
     "dam": "METALLIC FEVER",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$35,000",
+    "amount_usd": 35000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3091 Consigned by Kysen Stephensen, Agent for Drew Johnson OUTREYGEOUSLY SMART 2024 red roan mare (DUAL SMART REY x METALLIC FEVER, by METALLIC CAT)"
+    "card_text": "3091 Consigned by Kysen Stephensen, Agent for Drew Johnson OUTREYGEOUSLY SMART 2024 red roan mare (DUAL SMART REY x METALLIC FEVER, by METALLIC CAT) $35,000"
   },
   "3092": {
     "id": "3092",
@@ -6415,11 +6415,11 @@
     "sire": "METALLIC CAT",
     "dam": "SCRATCH ME ONE TIME",
     "dam_sire": "ONE TIME PEPTO",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$850,000",
+    "amount_usd": 850000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3092 Consigned by Colter Klemm, Agent for Shane Turner SCRATCH MY KITTY 2024 red roan mare (METALLIC CAT x SCRATCH ME ONE TIME, by ONE TIME PEPTO)"
+    "card_text": "3092 Consigned by Colter Klemm, Agent for Shane Turner SCRATCH MY KITTY 2024 red roan mare (METALLIC CAT x SCRATCH ME ONE TIME, by ONE TIME PEPTO) $850,000"
   },
   "3093": {
     "id": "3093",
@@ -6434,11 +6434,11 @@
     "sire": "METALLICS MVP",
     "dam": "BAKERS MISS KITTY",
     "dam_sire": "SOPHISTICATED CATT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$300,000",
+    "amount_usd": 300000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3093 Consigned by Pamela Guidry KHROME KITTY 2024 red roan mare (METALLICS MVP x BAKERS MISS KITTY, by SOPHISTICATED CATT)"
+    "card_text": "3093 Consigned by Pamela Guidry KHROME KITTY 2024 red roan mare (METALLICS MVP x BAKERS MISS KITTY, by SOPHISTICATED CATT) $300,000"
   },
   "3094": {
     "id": "3094",
@@ -6453,11 +6453,11 @@
     "sire": "BADBOONARISING",
     "dam": "REBEL WYLSON",
     "dam_sire": "METALLIC REBEL",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$30,000 RNA",
+    "amount_usd": 30000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3094 Consigned by Bo Warren, Agent for Robbie & Paige Richardson REBEL RISING 2024 sorrel mare (BADBOONARISING x REBEL WYLSON, by METALLIC REBEL)"
+    "card_text": "3094 Consigned by Bo Warren, Agent for Robbie & Paige Richardson REBEL RISING 2024 sorrel mare (BADBOONARISING x REBEL WYLSON, by METALLIC REBEL) $30,000 RNA"
   },
   "3095": {
     "id": "3095",
@@ -6491,11 +6491,11 @@
     "sire": "COUNTIN HOT CHECKS",
     "dam": "CATS N REYS",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$27,000 RNA",
+    "amount_usd": 27000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3096 Consigned by Southern Ranches (Jess Valimont, Agent) FREEZE N HOT 2024 sorrel stallion (COUNTIN HOT CHECKS x CATS N REYS, by HIGH BROW CAT)"
+    "card_text": "3096 Consigned by Southern Ranches (Jess Valimont, Agent) FREEZE N HOT 2024 sorrel stallion (COUNTIN HOT CHECKS x CATS N REYS, by HIGH BROW CAT) $27,000 RNA"
   },
   "3097": {
     "id": "3097",
@@ -6548,11 +6548,11 @@
     "sire": "BADBOONARISING",
     "dam": "MORIA METALLICA",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$45,000",
+    "amount_usd": 45000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3099 Consigned by Lindy Ashlock METAL RIZER 2024 chestnut stallion (BADBOONARISING x MORIA METALLICA, by METALLIC CAT)"
+    "card_text": "3099 Consigned by Lindy Ashlock METAL RIZER 2024 chestnut stallion (BADBOONARISING x MORIA METALLICA, by METALLIC CAT) $45,000"
   },
   "3100": {
     "id": "3100",
@@ -6567,11 +6567,11 @@
     "sire": "DUAL REYISH",
     "dam": "SR CHRISTY CAT",
     "dam_sire": "A HOCUS POCUS CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$22,000 RNA",
+    "amount_usd": 22000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3100 Consigned by Gregg Garvie, Agent for Steven C Olson HOT STUFF REYISH 2024 sorrel stallion (DUAL REYISH x SR CHRISTY CAT, by A HOCUS POCUS CAT)"
+    "card_text": "3100 Consigned by Gregg Garvie, Agent for Steven C Olson HOT STUFF REYISH 2024 sorrel stallion (DUAL REYISH x SR CHRISTY CAT, by A HOCUS POCUS CAT) $22,000 RNA"
   },
   "3101": {
     "id": "3101",
@@ -6586,11 +6586,11 @@
     "sire": "ROLLZ ROYCE",
     "dam": "RAZZBERY BERET",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$295,000 RNA",
+    "amount_usd": 295000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3101 Consigned by Thunderbird Ranch COWTOWN ROLLZE 2024 sorrel mare (ROLLZ ROYCE x RAZZBERY BERET, by METALLIC CAT)"
+    "card_text": "3101 Consigned by Thunderbird Ranch COWTOWN ROLLZE 2024 sorrel mare (ROLLZ ROYCE x RAZZBERY BERET, by METALLIC CAT) $295,000 RNA"
   },
   "3102": {
     "id": "3102",
@@ -6605,11 +6605,11 @@
     "sire": "METALLIC REBEL",
     "dam": "JUSTANOTHER SHINE",
     "dam_sire": "SHINE CHIC SHINE",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$42,000 RNA",
+    "amount_usd": 42000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3102 Consigned by Gillit Land & Livestock LP PCC ROBIN HOOD 2024 red roan gelding (METALLIC REBEL x JUSTANOTHER SHINE, by SHINE CHIC SHINE)"
+    "card_text": "3102 Consigned by Gillit Land & Livestock LP PCC ROBIN HOOD 2024 red roan gelding (METALLIC REBEL x JUSTANOTHER SHINE, by SHINE CHIC SHINE) $42,000 RNA"
   },
   "3103": {
     "id": "3103",
@@ -6624,11 +6624,11 @@
     "sire": "DUAL REY",
     "dam": "STARLIGHT ON THE BAY",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$77,000",
+    "amount_usd": 77000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3103 Consigned by Colby Lovell WC DUALING STARLIGHT 2024 sorrel stallion (DUAL REY x STARLIGHT ON THE BAY, by HIGH BROW CAT)"
+    "card_text": "3103 Consigned by Colby Lovell WC DUALING STARLIGHT 2024 sorrel stallion (DUAL REY x STARLIGHT ON THE BAY, by HIGH BROW CAT) $77,000"
   },
   "3104": {
     "id": "3104",
@@ -6643,11 +6643,11 @@
     "sire": "ROLLZ ROYCE",
     "dam": "REYZMEHOT",
     "dam_sire": "HOTTISH",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$650,000",
+    "amount_usd": 650000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3104 Consigned by Pete & Tori Branch REYZEDINAROLLZ 2024 sorrel mare (ROLLZ ROYCE x REYZMEHOT, by HOTTISH)"
+    "card_text": "3104 Consigned by Pete & Tori Branch REYZEDINAROLLZ 2024 sorrel mare (ROLLZ ROYCE x REYZMEHOT, by HOTTISH) $650,000"
   },
   "3105": {
     "id": "3105",
@@ -6662,11 +6662,11 @@
     "sire": "COUNTIN HOT CHECKS",
     "dam": "TELES ABOUT ROSE",
     "dam_sire": "METELES CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$17,000",
+    "amount_usd": 17000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3105 Consigned by Chase & Kadie Hermes TWO DOZN ROSES 2024 sorrel mare (COUNTIN HOT CHECKS x TELES ABOUT ROSE, by METELES CAT)"
+    "card_text": "3105 Consigned by Chase & Kadie Hermes TWO DOZN ROSES 2024 sorrel mare (COUNTIN HOT CHECKS x TELES ABOUT ROSE, by METELES CAT) $17,000"
   },
   "3106": {
     "id": "3106",
@@ -6681,11 +6681,11 @@
     "sire": "MEGICIAN",
     "dam": "RUBYS BOON 16",
     "dam_sire": "ONCE IN A BLU BOON",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$70,000 RNA",
+    "amount_usd": 70000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3106 Consigned by Zeb Corvin, Agent for Gilbert Siqueiros MAKING MAGIC HAPPEN 2024 bay stallion (MEGICIAN x RUBYS BOON 16, by ONCE IN A BLU BOON)"
+    "card_text": "3106 Consigned by Zeb Corvin, Agent for Gilbert Siqueiros MAKING MAGIC HAPPEN 2024 bay stallion (MEGICIAN x RUBYS BOON 16, by ONCE IN A BLU BOON) $70,000 RNA"
   },
   "3107": {
     "id": "3107",
@@ -6700,11 +6700,11 @@
     "sire": "STEVIE REY VON",
     "dam": "SHEZA STYLISH COUGAR",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$42,000 RNA",
+    "amount_usd": 42000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3107 Consigned by Caleb Rice, Agent for Honey Rock Quarter Horses LLC VONNIE REY 2024 red roan mare (STEVIE REY VON x SHEZA STYLISH COUGAR, by HIGH BROW CAT)"
+    "card_text": "3107 Consigned by Caleb Rice, Agent for Honey Rock Quarter Horses LLC VONNIE REY 2024 red roan mare (STEVIE REY VON x SHEZA STYLISH COUGAR, by HIGH BROW CAT) $42,000 RNA"
   },
   "3108": {
     "id": "3108",
@@ -6719,11 +6719,11 @@
     "sire": "DUAL REYISH",
     "dam": "KITTYSWOOD",
     "dam_sire": "WOODY BE TUFF",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$37,000 RNA",
+    "amount_usd": 37000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3108 Consigned by Ricardo Nevarez Portillo (Shaun Strickland, Agent) THIS COWBOYS HAT 7 2024 chestnut stallion (DUAL REYISH x KITTYSWOOD, by WOODY BE TUFF)"
+    "card_text": "3108 Consigned by Ricardo Nevarez Portillo (Shaun Strickland, Agent) THIS COWBOYS HAT 7 2024 chestnut stallion (DUAL REYISH x KITTYSWOOD, by WOODY BE TUFF) $37,000 RNA"
   },
   "3109": {
     "id": "3109",
@@ -6738,11 +6738,11 @@
     "sire": "IM COUNTIN CHECKS",
     "dam": "VR COWGIRL ANNIE",
     "dam_sire": "COWBOY CATTYLAC",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$37,000 RNA",
+    "amount_usd": 37000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3109 Consigned by Philip Trimble, Agent for Lane Rose VISCOUNT CATTYLAC 2024 bay stallion (IM COUNTIN CHECKS x VR COWGIRL ANNIE, by COWBOY CATTYLAC)"
+    "card_text": "3109 Consigned by Philip Trimble, Agent for Lane Rose VISCOUNT CATTYLAC 2024 bay stallion (IM COUNTIN CHECKS x VR COWGIRL ANNIE, by COWBOY CATTYLAC) $37,000 RNA"
   },
   "3110": {
     "id": "3110",
@@ -6757,11 +6757,11 @@
     "sire": "CR GOTCHA COVERED",
     "dam": "REYZIN NU DESIRES",
     "dam_sire": "REYZIN THE CASH",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$34,000",
+    "amount_usd": 34000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3110 Consigned by Blakley Simoneaux GOTCHA REYZIN DESIRE 2024 sorrel mare (CR GOTCHA COVERED x REYZIN NU DESIRES, by REYZIN THE CASH)"
+    "card_text": "3110 Consigned by Blakley Simoneaux GOTCHA REYZIN DESIRE 2024 sorrel mare (CR GOTCHA COVERED x REYZIN NU DESIRES, by REYZIN THE CASH) $34,000"
   },
   "3111": {
     "id": "3111",
@@ -6776,11 +6776,11 @@
     "sire": "STEVIE REY VON",
     "dam": "BELIEVE IN IT",
     "dam_sire": "DONT STOPP BELIEVIN",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$28,000",
+    "amount_usd": 28000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3111 Consigned by Turner Ranch / Kaitlyn Turner VOODOO FORCE 2024 red roan stallion (STEVIE REY VON x BELIEVE IN IT, by DONT STOPP BELIEVIN)"
+    "card_text": "3111 Consigned by Turner Ranch / Kaitlyn Turner VOODOO FORCE 2024 red roan stallion (STEVIE REY VON x BELIEVE IN IT, by DONT STOPP BELIEVIN) $28,000"
   },
   "3112": {
     "id": "3112",
@@ -6795,11 +6795,11 @@
     "sire": "BADBOONARISING",
     "dam": "LA LA LANDD",
     "dam_sire": "SIGALA REY",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$43,000",
+    "amount_usd": 43000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3112 Consigned by Todd Nelson PETRICHHOR 2024 bay mare (BADBOONARISING x LA LA LANDD, by SIGALA REY)"
+    "card_text": "3112 Consigned by Todd Nelson PETRICHHOR 2024 bay mare (BADBOONARISING x LA LA LANDD, by SIGALA REY) $43,000"
   },
   "3113": {
     "id": "3113",
@@ -6814,11 +6814,11 @@
     "sire": "REYZIN THE CASH",
     "dam": "WHEREVER I MAY ROAN",
     "dam_sire": "METALLIC CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$60,000",
+    "amount_usd": 60000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3113 Consigned by Kristin L Morais (Jared Templet, Agent) AMEREYCAN WOMAN 2024 red roan mare (REYZIN THE CASH x WHEREVER I MAY ROAN, by METALLIC CAT)"
+    "card_text": "3113 Consigned by Kristin L Morais (Jared Templet, Agent) AMEREYCAN WOMAN 2024 red roan mare (REYZIN THE CASH x WHEREVER I MAY ROAN, by METALLIC CAT) $60,000"
   },
   "3114": {
     "id": "3114",
@@ -6833,11 +6833,11 @@
     "sire": "MAGGIC MIKE",
     "dam": "LOUELLAS PLAY CAT",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$47,000 RNA",
+    "amount_usd": 47000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3114 Consigned by 1501 Land & Cattle Co LLC MAGGIC AGAIN 2024 chestnut gelding (MAGGIC MIKE x LOUELLAS PLAY CAT, by HIGH BROW CAT)"
+    "card_text": "3114 Consigned by 1501 Land & Cattle Co LLC MAGGIC AGAIN 2024 chestnut gelding (MAGGIC MIKE x LOUELLAS PLAY CAT, by HIGH BROW CAT) $47,000 RNA"
   },
   "3115": {
     "id": "3115",
@@ -6852,11 +6852,11 @@
     "sire": "STEVIE REY VON",
     "dam": "A MERADA STAR",
     "dam_sire": "MERADAS MONEY TALKS",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$30,000 RNA",
+    "amount_usd": 30000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3115 Consigned by Nathan Clawson STAR STRRUCK 2024 bay roan stallion (STEVIE REY VON x A MERADA STAR, by MERADAS MONEY TALKS)"
+    "card_text": "3115 Consigned by Nathan Clawson STAR STRRUCK 2024 bay roan stallion (STEVIE REY VON x A MERADA STAR, by MERADAS MONEY TALKS) $30,000 RNA"
   },
   "3116": {
     "id": "3116",
@@ -6871,11 +6871,11 @@
     "sire": "STEVIE REY VON",
     "dam": "PROWLIN HIGH",
     "dam_sire": "HIGH BROW CAT",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$40,000 RNA",
+    "amount_usd": 40000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3116 Consigned by Jack Logsdon STEVIE VAL REY 2024 red roan mare (STEVIE REY VON x PROWLIN HIGH, by HIGH BROW CAT)"
+    "card_text": "3116 Consigned by Jack Logsdon STEVIE VAL REY 2024 red roan mare (STEVIE REY VON x PROWLIN HIGH, by HIGH BROW CAT) $40,000 RNA"
   },
   "3117": {
     "id": "3117",
@@ -6890,11 +6890,11 @@
     "sire": "SMOOTH TALKIN STYLE",
     "dam": "PRIME TIME DIVA",
     "dam_sire": "ONE TIME PEPTO",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$50,000",
+    "amount_usd": 50000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3117 Consigned by Stella Swanson PERFETO SIETE 2024 sorrel stallion (SMOOTH TALKIN STYLE x PRIME TIME DIVA, by ONE TIME PEPTO)"
+    "card_text": "3117 Consigned by Stella Swanson PERFETO SIETE 2024 sorrel stallion (SMOOTH TALKIN STYLE x PRIME TIME DIVA, by ONE TIME PEPTO) $50,000"
   },
   "3118": {
     "id": "3118",
@@ -6909,11 +6909,11 @@
     "sire": "NRR CAT KING COLE",
     "dam": "NEXT STOPP PARIS",
     "dam_sire": "DONT STOPP BELIEVIN",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$20,000",
+    "amount_usd": 20000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3118 Consigned by Colin Van Den Brink (Glen Beveridge, Agent) BIG BAYLIEVER 2024 brown mare (NRR CAT KING COLE x NEXT STOPP PARIS, by DONT STOPP BELIEVIN)"
+    "card_text": "3118 Consigned by Colin Van Den Brink (Glen Beveridge, Agent) BIG BAYLIEVER 2024 brown mare (NRR CAT KING COLE x NEXT STOPP PARIS, by DONT STOPP BELIEVIN) $20,000"
   },
   "3119": {
     "id": "3119",
@@ -6928,11 +6928,11 @@
     "sire": "STEVIE REY VON",
     "dam": "MOST STYLISH MOM",
     "dam_sire": "DOCS STYLISH OAK",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$45,000 RNA",
+    "amount_usd": 45000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3119 Consigned by Tim Drummond / Drummond Land & Cattle Co. (Justin Chalmers, Agent) MOM GENES 2024 sorrel mare (STEVIE REY VON x MOST STYLISH MOM, by DOCS STYLISH OAK)"
+    "card_text": "3119 Consigned by Tim Drummond / Drummond Land & Cattle Co. (Justin Chalmers, Agent) MOM GENES 2024 sorrel mare (STEVIE REY VON x MOST STYLISH MOM, by DOCS STYLISH OAK) $45,000 RNA"
   },
   "3120": {
     "id": "3120",
@@ -6947,11 +6947,11 @@
     "sire": "THIRD EDGE",
     "dam": "BAYBE BLUE",
     "dam_sire": "ONCE IN A BLU BOON",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$75,000 RNA",
+    "amount_usd": 75000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3120 Consigned by Tyson Benson, Agent for Solo Select/Carpenter TAKEOFFF 2024 red roan mare (THIRD EDGE x BAYBE BLUE, by ONCE IN A BLU BOON)"
+    "card_text": "3120 Consigned by Tyson Benson, Agent for Solo Select/Carpenter TAKEOFFF 2024 red roan mare (THIRD EDGE x BAYBE BLUE, by ONCE IN A BLU BOON) $75,000 RNA"
   },
   "3121": {
     "id": "3121",
@@ -6966,11 +6966,11 @@
     "sire": "METALLIC CAT",
     "dam": "KLC SNAPPY LIL ACRE",
     "dam_sire": "ABRAKADABRACRE",
-    "sale_result": null,
-    "amount_usd": null,
-    "rna": false,
+    "sale_result": "$30,000 RNA",
+    "amount_usd": 30000.0,
+    "rna": true,
     "withdrawn": false,
-    "card_text": "3121 Consigned by Adan Banuelos Perf Horses, Agent for Daniel A Melendez/Orinoco Ranch METALLIC KADABRA KAT 2024 dun stallion (METALLIC CAT x KLC SNAPPY LIL ACRE, by ABRAKADABRACRE)"
+    "card_text": "3121 Consigned by Adan Banuelos Perf Horses, Agent for Daniel A Melendez/Orinoco Ranch METALLIC KADABRA KAT 2024 dun stallion (METALLIC CAT x KLC SNAPPY LIL ACRE, by ABRAKADABRACRE) $30,000 RNA"
   },
   "3122": {
     "id": "3122",
@@ -6985,11 +6985,11 @@
     "sire": "STEVIE REY VON",
     "dam": "DONTT HAPPEN TWICE",
     "dam_sire": "WOODY BE TUFF",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$2,000,000",
+    "amount_usd": 2000000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3122 Consigned by Aledo Horses LLC HYPERNOVA 2024 sorrel mare (STEVIE REY VON x DONTT HAPPEN TWICE, by WOODY BE TUFF)"
+    "card_text": "3122 Consigned by Aledo Horses LLC HYPERNOVA 2024 sorrel mare (STEVIE REY VON x DONTT HAPPEN TWICE, by WOODY BE TUFF) $2,000,000"
   },
   "3123": {
     "id": "3123",
@@ -7004,11 +7004,11 @@
     "sire": "DUAL SMART REY",
     "dam": "CATS SMOOTH SPIRAL",
     "dam_sire": "SMOOTH AS A CAT",
-    "sale_result": null,
-    "amount_usd": null,
+    "sale_result": "$28,000",
+    "amount_usd": 28000.0,
     "rna": false,
     "withdrawn": false,
-    "card_text": "3123 Consigned by Terry Blue AS SMART AS IT GETS 2019 sorrel gelding (DUAL SMART REY x CATS SMOOTH SPIRAL, by SMOOTH AS A CAT)"
+    "card_text": "3123 Consigned by Terry Blue AS SMART AS IT GETS 2019 sorrel gelding (DUAL SMART REY x CATS SMOOTH SPIRAL, by SMOOTH AS A CAT) $28,000"
   },
   "4001": {
     "id": "4001",
@@ -19115,22 +19115,22 @@
   },
   "7113": {
     "id": "7113",
-    "consignor": "Amanda & Rhein Standish",
-    "name": "DESIRE MY REYISH",
-    "catalog_url": "https://westernbloodstock.com/consignor-fut/?HorseID=387",
-    "description": "2025 sorrel stallion",
-    "year": 2025,
-    "color": "sorrel",
-    "sex": "stallion",
-    "pedigree": "(DUAL REYISH x DESIRES CAT, by HIGH BROW CAT)",
-    "sire": "DUAL REYISH",
-    "dam": "DESIRES CAT",
-    "dam_sire": "HIGH BROW CAT",
+    "consignor": null,
+    "name": null,
+    "catalog_url": null,
+    "description": null,
+    "year": null,
+    "color": null,
+    "sex": null,
+    "pedigree": null,
+    "sire": null,
+    "dam": null,
+    "dam_sire": null,
     "sale_result": null,
     "amount_usd": null,
     "rna": false,
-    "withdrawn": false,
-    "card_text": "7113 Consigned by Amanda & Rhein Standish DESIRE MY REYISH 2025 sorrel stallion (DUAL REYISH x DESIRES CAT, by HIGH BROW CAT)"
+    "withdrawn": true,
+    "card_text": "7113 WITHDRAWN"
   },
   "7114": {
     "id": "7114",
