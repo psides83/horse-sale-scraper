@@ -112,6 +112,34 @@ export function matchedSaleCohorts(horses:Horse[],referenceId:string,eventIds:st
 }
 
 const registeredName=(name:string|null|undefined)=>name?.trim().replace(/\s+/g,' ').toUpperCase()||'';
+/** Build disjoint histories before filtering so missing details cannot bridge conflicting identities. */
+export function repeatSaleGroups(horses:Horse[]){
+ const names=new Map<string,Horse[]>();
+ for(const h of new Map(horses.map(h=>[horseKey(h),h])).values()){
+  if(!horseSaleHistory(h,[h]).identifiable)continue;
+  const key=normalizeName(h.name),rows=names.get(key)||[];rows.push(h);names.set(key,rows);
+ }
+ const groups: {key:string;name:string;appearances:Horse[];change:ReturnType<typeof horseSaleHistory>['change']}[]=[];
+ const reviews:{name:string;appearances:Horse[];fields:string[]}[]=[];
+ for(const [name,rows] of names){
+  if(new Set(rows.map(h=>h.event_id||`${h.sale}-${h.sale_year}`)).size<2)continue;
+  const value=(h:Horse,f:'year'|'sire'|'dam')=>f==='year'?String(h.year??''):normalizeName(h[f]);
+  const conflicts=(['year','sire','dam'] as const).filter(f=>new Set(rows.map(h=>value(h,f)).filter(Boolean)).size>1);
+  if(conflicts.length)reviews.push({name,appearances:rows,fields:conflicts.map(f=>f==='year'?'Birth year':f==='sire'?'Sire':'Dam')});
+  const identities=new Map<string,Horse[]>();
+  for(const h of rows){
+   if(conflicts.some(f=>!value(h,f)))continue;
+   const key=JSON.stringify(conflicts.map(f=>value(h,f))),matches=identities.get(key)||[];
+   matches.push(h);identities.set(key,matches);
+  }
+  for(const [identity,matches] of identities){
+   if(new Set(matches.map(h=>h.event_id||`${h.sale}-${h.sale_year}`)).size<2)continue;
+   const history=horseSaleHistory(matches[0],matches);
+   groups.push({key:`${name}:${identity}`,name,appearances:history.appearances,change:history.change});
+  }
+ }
+ return {groups,reviews};
+}
 export function horseSaleHistory(subject:Horse,horses:Horse[]){
  const name=registeredName(subject.name);
  const identifiable=name&&!/^(?:(?:NAME\s+)?PENDING\b|UNNAMED\b|UNKNOWN$|EMBRYO\b|FOAL IN UTERO\b)/.test(name)&&age(subject)!=='Embryo';
